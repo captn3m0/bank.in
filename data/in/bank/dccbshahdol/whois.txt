@@ -1,14 +1,14 @@
 Domain Name: dccbshahdol.bank.in
 Registry Domain ID: DO_e791cceb42460927f8114f4ee2d63abe-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-29T13:20:34.426Z
+Updated Date: 2026-12-13T13:21:01.823Z
 Creation Date: 2025-10-29T13:20:25.881Z
 Registry Expiry Date: 2027-10-29T13:20:25.881Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registry Registrant ID: REDACTED FOR PRIVACY
 Registrant Name: REDACTED FOR PRIVACY
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT SHAHDOL
