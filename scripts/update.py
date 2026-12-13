@@ -5,23 +5,26 @@ import datetime
 import json
 import os
 import re
+import shutil
 import socket
 import subprocess
 import sys
 import tempfile
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SEEDS = ROOT / "seeds"
+OUT = ROOT / "out"
 TLD = "bank.in"
 SHARDS = 7
 RESOLVERS = "1.1.1.1,1.0.0.1,8.8.8.8,8.8.4.4,9.9.9.9"
 HOST_RE = re.compile(r"^(?:[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?\.)+bank\.in$")
 FIELDS = ["domain", "first_seen", "delegated", "registered", "created", "signed", "registrant", "nameservers"]
 WHOIS_SERVER = "whois.nixiregistry.in"
-WHOIS_LIMIT = int(os.environ.get("WHOIS_LIMIT", "300"))
+WHOIS_LIMIT = int(os.environ.get("WHOIS_LIMIT", "450"))
 TMP = Path(tempfile.mkdtemp(prefix="bankin-"))
 
 
@@ -63,7 +66,7 @@ def tool(name, args, stem, timeout):
 def subfinder(domains, stem, timeout):
     src = TMP / f"{stem}.in"
     write_names(src, domains)
-    args = ["-dL", str(src), "-all", "-timeout", "60", "-max-time", "15"]
+    args = ["-dL", str(src), "-all", "-timeout", "45", "-max-time", "5"]
     if os.environ.get("SUBFINDER_PROVIDER_CONFIG_FILE"):
         args += ["-pc", os.environ["SUBFINDER_PROVIDER_CONFIG_FILE"]]
     found = clean(tool("subfinder", args, stem, timeout))
@@ -74,7 +77,7 @@ def subfinder(domains, stem, timeout):
 def dnsx(names, flags, stem):
     src = TMP / f"{stem}.in"
     write_names(src, names)
-    args = ["-l", str(src), *flags, "-json", "-r", RESOLVERS, "-retry", "3", "-t", "50", "-rl", "300"]
+    args = ["-l", str(src), *flags, "-json", "-r", RESOLVERS, "-retry", "3", "-t", "100", "-rl", "500"]
     rows = []
     for line in tool("dnsx", args, stem, 3600):
         try:
@@ -113,22 +116,44 @@ def normalize_whois(text):
     return "\n".join(out) + "\n"
 
 
-def refresh_whois(candidates, day):
-    ordered = sorted(candidates)
+def load_domains():
+    if not (DATA / "domains.csv").exists():
+        return {}
+    with open(DATA / "domains.csv", newline="") as fh:
+        return {r["domain"]: r for r in csv.DictReader(fh)}
+
+
+def today():
+    return datetime.datetime.now(datetime.timezone.utc).date()
+
+
+def discover(index, count):
+    delegated = sorted(d for d, r in load_domains().items() if r.get("delegated") == "yes")
+    due = [d for i, d in enumerate(delegated) if i % SHARDS == today().toordinal() % SHARDS]
+    found = subfinder([TLD], "subfinder-tld", 900) if index == 0 else set()
+    mine = due[index::count]
+    found |= subfinder(mine, f"subfinder-{index}", 1500) if mine else set()
+    OUT.mkdir(exist_ok=True)
+    write_names(OUT / f"names-{index}.txt", found)
+
+
+def refresh_whois(index, count):
+    ordered = sorted(set(load_domains()) | read_names(SEEDS / "domains.txt"))
     missing = [d for d in ordered if not whois_path(d).exists()]
+    day = today().toordinal()
     due = [d for i, d in enumerate(ordered) if i % SHARDS == day % SHARDS and d not in missing]
-    done = failures = 0
-    for domain in (missing + due)[:WHOIS_LIMIT]:
+    available, done, failures = set(), 0, 0
+    for domain in (missing + due)[index::count][:WHOIS_LIMIT]:
         try:
             text = whois_query(domain)
         except OSError:
             text = ""
-        path = whois_path(domain)
         if text.startswith("Domain Name:"):
+            path = OUT / whois_path(domain).relative_to(DATA)
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text)
         elif "available for registration" in text:
-            path.unlink(missing_ok=True)
+            available.add(domain)
         else:
             failures += 1
             if failures >= 5:
@@ -137,7 +162,9 @@ def refresh_whois(candidates, day):
             continue
         done, failures = done + 1, 0
         time.sleep(1)
-    print(f"whois: {done} refreshed, {len(missing)} were missing")
+    OUT.mkdir(exist_ok=True)
+    write_names(OUT / f"available-{index}.txt", available)
+    print(f"whois shard {index}: {done} fetched, {len(available)} unregistered")
 
 
 def whois_fields(domain):
@@ -153,27 +180,31 @@ def whois_fields(domain):
     }
 
 
-def main():
-    today = datetime.datetime.now(datetime.timezone.utc).date()
-    old = {}
-    if (DATA / "domains.csv").exists():
-        with open(DATA / "domains.csv", newline="") as fh:
-            old = {r["domain"]: r for r in csv.DictReader(fh)}
+def merge():
+    old = load_domains()
+    live_domains = [d for d, r in old.items() if r.get("delegated") == "yes"]
     known = read_names(DATA / "hostnames.txt") | read_names(SEEDS / "hostnames.txt")
-
-    live_domains = sorted(d for d, r in old.items() if r.get("delegated") == "yes")
-    shard = [d for i, d in enumerate(live_domains) if i % SHARDS == today.toordinal() % SHARDS]
-    found = subfinder([TLD], "subfinder-tld", 1800)
-    found |= subfinder(shard, "subfinder-shard", 2400) if shard else set()
-    hosts = known | found
+    hosts = set(known)
+    for path in OUT.glob("names-*.txt"):
+        hosts |= read_names(path)
     print(f"hostnames: {len(known)} known, {len(hosts - known)} new")
+    if (OUT / "in").exists():
+        shutil.copytree(OUT / "in", DATA / "in", dirs_exist_ok=True)
+    for path in OUT.glob("available-*.txt"):
+        for domain in read_names(path):
+            whois_path(domain).unlink(missing_ok=True)
 
     candidates = {registrable(h) for h in hosts} | read_names(SEEDS / "domains.txt")
     candidates = {d for d in candidates | set(old) if d.count(".") == 2}
-    ns = {r["host"]: sorted(n.rstrip(".").lower() for n in r["ns"]) for r in dnsx(candidates, ["-ns"], "dnsx-ns") if r.get("ns")}
+    with ThreadPoolExecutor(2) as pool:
+        ns_job = pool.submit(dnsx, candidates, ["-ns"], "dnsx-ns")
+        live_job = pool.submit(dnsx, hosts, ["-a", "-aaaa"], "dnsx-live")
+    ns = {r["host"]: sorted(n.rstrip(".").lower() for n in r["ns"]) for r in ns_job.result() if r.get("ns")}
+    live = clean(r["host"] for r in live_job.result() if r.get("a") or r.get("aaaa"))
     if len(ns) < 0.9 * len(live_domains):
         sys.exit(f"only {len(ns)} of {len(live_domains)} known domains resolved; refusing to write")
-    refresh_whois(candidates, today.toordinal())
+    if len(live) < 0.5 * len(read_names(DATA / "hostnames-live.txt")):
+        sys.exit(f"only {len(live)} hostnames resolved; refusing to write")
 
     with open(DATA / "domains.csv", "w", newline="") as fh:
         writer = csv.DictWriter(fh, FIELDS, lineterminator="\n")
@@ -181,20 +212,28 @@ def main():
         for d in sorted(candidates):
             writer.writerow({
                 "domain": d,
-                "first_seen": old.get(d, {}).get("first_seen") or today.isoformat(),
+                "first_seen": old.get(d, {}).get("first_seen") or today().isoformat(),
                 "delegated": "yes" if d in ns else "no",
                 **whois_fields(d),
                 "nameservers": " ".join(ns.get(d, [])),
             })
     write_names(DATA / "domains.txt", ns)
     write_names(DATA / "hostnames.txt", hosts)
-    print(f"domains: {len(ns)} delegated of {len(candidates)}, {len(set(ns) - set(live_domains))} newly delegated")
-
-    live = clean(r["host"] for r in dnsx(hosts, ["-a", "-aaaa", "-cname"], "dnsx-live") if r.get("a") or r.get("aaaa") or r.get("cname"))
-    if len(live) < 0.5 * len(read_names(DATA / "hostnames-live.txt")):
-        sys.exit(f"only {len(live)} hostnames resolved; refusing to write live list")
     write_names(DATA / "hostnames-live.txt", live)
+    print(f"domains: {len(ns)} delegated of {len(candidates)}, {len(set(ns) - set(live_domains))} newly delegated")
     print(f"live hostnames: {len(live)} of {len(hosts)}")
+
+
+def main():
+    # Usage: update.py [discover|whois INDEX COUNT] | merge | (nothing: run every stage in one process)
+    stage = sys.argv[1] if len(sys.argv) > 1 else "all"
+    index, count = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1)
+    if stage in ("discover", "all"):
+        discover(index, count)
+    if stage in ("whois", "all"):
+        refresh_whois(index, count)
+    if stage in ("merge", "all"):
+        merge()
 
 
 if __name__ == "__main__":

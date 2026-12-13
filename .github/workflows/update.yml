@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
 
 permissions: {}
 
@@ -12,21 +15,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update:
+  discover:
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 30
     permissions:
-      contents: write
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
-      - name: Install subfinder and dnsx
+      - name: Install subfinder
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          scripts/install-tools.sh "$HOME/.local/bin"
+          scripts/install-tools.sh "$HOME/.local/bin" subfinder
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       # Optional: API keys for more passive sources, never required.
@@ -39,8 +46,69 @@ jobs:
             echo "SUBFINDER_PROVIDER_CONFIG_FILE=$RUNNER_TEMP/provider-config.yaml" >> "$GITHUB_ENV"
           fi
 
-      - name: Update dataset
-        run: python3 -u scripts/update.py
+      - name: Discover names
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: python3 -u scripts/update.py discover "$SHARD" 10
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: out-discover-${{ matrix.shard }}
+          path: out/
+          retention-days: 1
+
+  whois:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Fetch WHOIS
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: python3 -u scripts/update.py whois "$SHARD" 6
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: out-whois-${{ matrix.shard }}
+          path: out/
+          retention-days: 1
+
+  merge:
+    needs: [discover, whois]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install dnsx
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          scripts/install-tools.sh "$HOME/.local/bin" dnsx
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: out-*
+          path: out
+          merge-multiple: true
+
+      - name: Merge and resolve
+        run: python3 -u scripts/update.py merge
 
       - name: Commit and push
         env:

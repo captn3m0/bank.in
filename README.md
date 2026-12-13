@@ -13,26 +13,30 @@ tracking post-quantum TLS rollout across Indian banks.
 | `data/domains.csv` | Every candidate domain: `first_seen`, `delegated`, `registered`, `created`, `signed`, `registrant`, `nameservers` |
 | `data/in/bank/NAME/whois.txt` | Registry WHOIS record for `NAME.bank.in` |
 | `data/hostnames.txt` | Every hostname ever seen under `bank.in`; only grows |
-| `data/hostnames-live.txt` | Subset of the above that resolved (A, AAAA or CNAME) on the last run |
+| `data/hostnames-live.txt` | Subset of the above that resolved (A or AAAA) on the last run |
 | `seeds/*.txt` | Hand-maintained additions, merged on every run |
 
 Use raw URLs to consume, for example
-`https://raw.githubusercontent.com/OWNER/REPO/main/data/hostnames-live.txt`.
+`https://raw.githubusercontent.com/captn3m0/bank.in/main/data/hostnames-live.txt`.
 History of any name is in `git log -p data/`.
 
 ## How it updates
 
-`.github/workflows/update.yml` runs `scripts/update.py` daily:
+`.github/workflows/update.yml` runs `scripts/update.py` daily as three
+stages. The first two are sharded with a job matrix and run side by side:
 
-1. `subfinder` on `bank.in`, plus one seventh of the known domains each day,
-   so every domain gets a deeper passive lookup once a week.
-2. New names are unioned into `hostnames.txt`. Names are never removed.
-3. The `X.bank.in` label of every hostname becomes a candidate domain, and
-   `dnsx` checks NS for each one through public resolvers.
-4. WHOIS is fetched from `whois.nixiregistry.in` for domains that have no
-   record yet, then for one seventh of the rest, one query per second. The
-   `registered`, `created`, `signed` and `registrant` columns come from it.
-5. `dnsx` resolves all hostnames to produce `hostnames-live.txt`.
+1. `discover` (10 shards): `subfinder` on `bank.in`, plus one seventh of the
+   known domains each day, so every domain gets a deeper passive lookup
+   once a week.
+2. `whois` (6 shards): fetches `whois.nixiregistry.in` records for domains
+   that have none yet, then for one seventh of the rest, one query per
+   second per shard. Records are normalised (no query timestamp or
+   boilerplate) so a file only changes when the registration does.
+3. `merge`: unions new names into `hostnames.txt` (names are never
+   removed), treats the `X.bank.in` label of every hostname as a candidate
+   domain, and uses `dnsx` through public resolvers to check NS for each
+   candidate and A/AAAA for every hostname. The `registered`, `created`,
+   `signed` and `registrant` columns come from the WHOIS files.
 
 The run aborts without writing if resolution looks broken (fewer than 90% of
 known domains answering), so a resolver outage cannot wipe the data.
@@ -53,6 +57,6 @@ to the contents of a subfinder `provider-config.yaml`.
 ## Running locally
 
 ```sh
-scripts/install-tools.sh ~/.local/bin
+scripts/install-tools.sh ~/.local/bin subfinder dnsx
 uv run scripts/update.py
 ```
