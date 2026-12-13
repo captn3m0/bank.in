@@ -29,6 +29,7 @@ agvbuat.bank.in,2026-12-13,yes,yes,2025-07-30,no,ASSAM GRAMIN VIKASH BANK,ns1.ag
 airtel.bank.in,2026-12-13,yes,yes,2026-08-11,no,AIRTEL PAYMENTS BANK,gtmndaemail.airtel.bank.in gtmpunemail.airtel.bank.in
 airtelpayments.bank.in,2026-12-13,yes,yes,2025-09-15,no,AIRTEL PAYMENTS BANK,gtmnda.airtelpayments.bank.in gtmpun.airtelpayments.bank.in
 airtelpaymentsuat.bank.in,2026-12-13,yes,yes,2025-08-11,no,AIRTEL PAYMENTS BANK,uatgtmnda.airtelpaymentsuat.bank.in uatgtmpun.airtelpaymentsuat.bank.in
+ajack.bank.in,2026-12-13,no,no,,,,
 ajhc.bank.in,2026-12-13,yes,yes,2025-10-13,yes,AMBARNATH JAI HIND CO OP BANK LTD,ns1.ajhc.bank.in ns2.ajhc.bank.in
 ajmerccb.bank.in,2026-12-13,yes,yes,2025-12-12,no,AJMER CENTRAL COOPERATIVE BANK LTD,ns1.ajmerccb.bank.in ns2.ajmerccb.bank.in
 ajms.bank.in,2026-12-13,yes,yes,2025-09-18,no,THE AMRELI JILLA MADHYASTHA SAHAKARI BANK LTD,ns1.ajms.bank.in ns2.ajms.bank.in
@@ -68,6 +69,7 @@ apani.bank.in,2026-12-13,yes,yes,2026-01-15,no,APANI SAHAKARI BANK LTD,ns-1404.a
 apcob.bank.in,2026-12-13,yes,yes,2025-10-22,no,THE ANDHRA PRADESH STATE COOPERATIVE BANK LTD,nsapcob1.apcob.bank.in nsapcob2.apcob.bank.in
 apexbankmp.bank.in,2026-12-13,yes,yes,2025-10-29,no,MADHYA PRADESH RAJYA SAHAKARI BANK MARYADIT,ns1.apexbankmp.bank.in ns2.apexbankmp.bank.in
 apgb.bank.in,2026-12-13,yes,yes,2025-08-13,no,ANDHRA PRADESH GRAMEENA BANK,ns1.apgb.bank.in ns2.apgb.bank.in
+api.bank.in,2026-12-13,no,no,,,,
 apmahesh.bank.in,2026-12-13,yes,yes,2025-09-04,no,ANDHRA PRADESH MAHESH CO OPERATIVE URBAN BANK LTD,ns1.apmahesh.bank.in ns2.apmahesh.bank.in
 apna.bank.in,2026-12-13,yes,yes,2025-11-28,no,APNA SAHAKARI BANK LTD,ns1.apna.bank.in ns2.apna.bank.in
 aprb.bank.in,2026-12-13,yes,yes,2025-08-29,no,ARUNACHAL PRADESH RURAL BANK,dedi-apruralbank-in.aprb.bank.in testing1-apruralbankcoin.aprb.bank.in
@@ -494,7 +496,7 @@ gokakurban.bank.in,2026-12-13,yes,yes,2026-04-16,no,THE GOKAK URBAN CO OPERATIVE
 gokarnanath.bank.in,2026-12-13,yes,yes,2026-04-20,yes,SRI GOKARNANATH CO OPERATIVE BANK LTD,ns1.gokarnanath.bank.in ns2.gokarnanath.bank.in
 gondiadccb.bank.in,2026-12-13,yes,yes,2025-11-12,no,GONDIA DIST CENTRAL COOP BANK,ns1.gondiadccb.bank.in ns2.gondiadccb.bank.in
 gooty.bank.in,2026-12-13,yes,yes,2026-01-05,yes,THE GOOTY CO OPERATIVE TOWN BANK LTD,no02.gooty.bank.in ns01.gooty.bank.in
-gov.bank.in,2026-12-13,no,no,,,,
+gov.bank.in,2026-12-13,no,yes,,no,,
 gozariagnsb.bank.in,2026-12-13,yes,yes,2025-11-04,yes,THE GOZARIA NAGRIK SAHAKARI BANK LTD,ns1.gozariagnsb.bank.in ns2.gozariagnsb.bank.in
 gpcb.bank.in,2026-12-13,yes,yes,2025-10-28,no,THE GANDEVI PEOPLES CO OPERATIVE BANK LTD,ns1.gpcb.bank.in ns2.gpcb.bank.in
 gpcbl.bank.in,2026-12-13,yes,yes,2026-06-18,no,THE GHATAL PEOPLES CO OPERATIVE BANK  LIMITED,ns1.gpcbl.bank.in ns2.gpcbl.bank.in

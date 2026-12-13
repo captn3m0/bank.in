@@ -3504,7 +3504,6 @@ gok.ipay2corp.icici.bank.in
 gok.ipay2corpuat.icici.bank.in
 gokakurban.bank.in
 gokarnanath.bank.in
-goldloan-bank-ui.au.bank.in
 goldloan.suryoday.bank.in
 gondiadccb.bank.in
 gonogo.hdfc.bank.in
@@ -4231,7 +4230,6 @@ jccbjhajjar.org.in.jhajjardccb.bank.in
 jcom.bank.in
 jdcbl.bank.in
 jdcc.bank.in
-jenkinagri.au.bank.in
 jhajjardccb.bank.in
 jiffy.nsdlpayments.bank.in
 jiffybiz.nsdlpayments.bank.in
@@ -4303,9 +4301,6 @@ juc.bank.in
 jucbwai.bank.in
 juno.api.axis.bank.in
 juno.axis.bank.in
-jupigrafana.au.bank.in
-jupilogviewer.au.bank.in
-jupimetabase.au.bank.in
 jupisdk.au.bank.in
 jupisdklogs.au.bank.in
 jupiteruat.dcbuat.bank.in
@@ -5730,7 +5725,6 @@ nextgenpcms.sbiuat.bank.in
 nextgenpcmsrecon.sbi.bank.in
 nextgenpcmsrecon.sbiuat.bank.in
 nextgenuat.sbm.bank.in
-nexusagri.au.bank.in
 nfc-perf.axis.bank.in
 nfc-pprod.axis.bank.in
 nfc-uat.axis.bank.in
@@ -8193,7 +8187,6 @@ upi.southindianbank.bank.in
 upi.unityuat.bank.in
 upi1.pnbuat.bank.in
 upi2.pnbuat.bank.in
-upiac.au.bank.in
 upiapi-sit.hsbc.bank.in
 upiapi-uat.hsbc.bank.in
 upiapi.tmbdigital.bank.in
@@ -9772,6 +9765,7 @@ www.rsgs.bank.in
 www.rssbbikaner.bank.in
 www.rtgsneft.karnatakaapex.bank.in
 www.ruc.bank.in
+www.rucb.bank.in
 www.sadalgaurban.bank.in
 www.sadhanabankngp.bank.in
 www.sahyadri.bank.in
@@ -9868,8 +9862,10 @@ www.smvcb.bank.in
 www.sngc.bank.in
 www.snsbnanded.bank.in
 www.soco.bank.in
+www.solapurdccb.bank.in
 www.sonepatdccb.bank.in
 www.southindianbank.bank.in
+www.spcbl.bank.in
 www.spmandate.nns.bank.in
 www.sps.bank.in
 www.sreebhyravabank.bank.in
@@ -9880,6 +9876,7 @@ www.srisatyasai.bank.in
 www.srisharadamba.bank.in
 www.srisudha.bank.in
 www.ssns.bank.in
+www.sssbl.bank.in
 www.ssss.bank.in
 www.staging-backend.los.kbsbank.bank.in
 www.staging.los.kbsbank.bank.in
@@ -9961,6 +9958,7 @@ www.ucbanks.karnatakaapex.bank.in
 www.ucbbdn.bank.in
 www.ucblrourkela.bank.in
 www.ucbrishikesh.bank.in
+www.ucouat.bank.in
 www.udupitown.bank.in
 www.ujjivansfb.bank.in
 www.uk-preprod.icici.bank.in
