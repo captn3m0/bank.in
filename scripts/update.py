@@ -24,6 +24,7 @@ RESOLVERS = "1.1.1.1,1.0.0.1,8.8.8.8,8.8.4.4,9.9.9.9"
 HOST_RE = re.compile(r"^(?:[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?\.)+bank\.in$")
 FIELDS = ["domain", "first_seen", "delegated", "registered", "created", "signed", "registrant", "nameservers"]
 WHOIS_SERVER = "whois.nixiregistry.in"
+WHOIS_JUNK = ("REDACTED FOR PRIVACY", "Please query the RDDS service")
 WHOIS_LIMIT = int(os.environ.get("WHOIS_LIMIT", "450"))
 TMP = Path(tempfile.mkdtemp(prefix="bankin-"))
 
@@ -104,7 +105,7 @@ def whois_query(domain):
 def normalize_whois(text):
     # Drop the query timestamp and boilerplate, and order repeated keys, so files only change with the record.
     body = text.replace("\r\n", "\n").split(">>> Last update of WHOIS database")[0]
-    lines = [line.rstrip() for line in body.strip().splitlines()]
+    lines = [line.rstrip() for line in body.strip().splitlines() if not any(junk in line for junk in WHOIS_JUNK)]
     out, i = [], 0
     while i < len(lines):
         key = lines[i].split(":", 1)[0]
