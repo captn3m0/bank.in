@@ -74,12 +74,12 @@ def subfinder(domains, stem, timeout):
     return found
 
 
-def dnsx(names, flags, stem):
+def dnsx(names, flags, stem, timeout=1800):
     src = TMP / f"{stem}.in"
     write_names(src, names)
     args = ["-l", str(src), *flags, "-json", "-r", RESOLVERS, "-retry", "4", "-t", "50", "-rl", "150"]
     rows = []
-    for line in tool("dnsx", args, stem, 3600):
+    for line in tool("dnsx", args, stem, timeout):
         try:
             rows.append(json.loads(line))
         except ValueError:
@@ -182,8 +182,8 @@ def resolve(index, count):
     # Two passes: the second re-asks only for names that got no answer, to ride out resolver throttling.
     for attempt in (1, 2):
         with ThreadPoolExecutor(2) as pool:
-            ns_job = pool.submit(dnsx, set(domains) - set(ns), ["-ns"], f"dnsx-ns-{index}-{attempt}")
-            live_job = pool.submit(dnsx, set(hosts) - live, ["-a", "-aaaa"], f"dnsx-live-{index}-{attempt}")
+            ns_job = pool.submit(dnsx, set(domains) - set(ns), ["-ns"], f"dnsx-ns-{index}-{attempt}", 120)
+            live_job = pool.submit(dnsx, set(hosts) - live, ["-a", "-aaaa"], f"dnsx-live-{index}-{attempt}", 120)
         ns.update(parse_ns(ns_job.result()))
         live |= parse_live(live_job.result())
         print(f"resolve shard {index} pass {attempt}: {len(ns)} domains, {len(live)} hostnames")
