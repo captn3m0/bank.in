@@ -2304,6 +2304,7 @@ cloud.emailer.idfcfirst.bank.in
 cloud.emailers.idfcfirst.bank.in
 cloud.federal.bank.in
 cloud.sataradccb.bank.in
+cloud.sumco.bank.in
 cloudgwa.federal.bank.in
 cloudvpn.au.bank.in
 cloulms.suryoday.bank.in
@@ -14382,6 +14383,7 @@ www.gmb.sbiuat.bank.in
 www.gmc.bank.in
 www.gncb.bank.in
 www.gnsb.bank.in
+www.go.jiopayments.bank.in
 www.goaurban.bank.in
 www.godavari.bank.in
 www.godavarilaxmi.bank.in
@@ -14567,6 +14569,7 @@ www.hsbc.bank.in
 www.hsm.airtelpayments.bank.in
 www.htmlfl.hdfc.bank.in
 www.hub.jiopayments.bank.in
+www.huc.bank.in
 www.hutatma.bank.in
 www.hyderabaddccb.bank.in
 www.i-treasuryuat.icici.bank.in
@@ -15830,6 +15833,7 @@ www.paymentxml.rbl.bank.in
 www.pays.cboi.bank.in
 www.paysys.tmbdigital.bank.in
 www.paysysuat.tmbdigital.bank.in
+www.paytm.bank.in
 www.payu.nsdlpayments.bank.in
 www.payyoliurbanbank.bank.in
 www.payzappbcp.hdfc.bank.in
@@ -16786,6 +16790,7 @@ www.unsbujn.bank.in
 www.uotmnewuat.icici.bank.in
 www.update.sbi.bank.in
 www.update.sbiuat.bank.in
+www.upgb.bank.in
 www.upi-imps.rajadhani.bank.in
 www.upi.airtelpayments.bank.in
 www.upi.ajms.bank.in
@@ -17125,6 +17130,7 @@ www.yonobusiness.sbi.bank.in
 www.yonoretail.sbi.bank.in
 www.zopay.mrb.bank.in
 www.zpshikshakbankamt.bank.in
+www.zsbbly.bank.in
 www.zsblghaziabad.bank.in
 www.zsblmeerut.bank.in
 www.zsm.zsblghazipur.bank.in

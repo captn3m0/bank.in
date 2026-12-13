@@ -100,7 +100,7 @@ azsb.bank.in,2026-12-13,yes,yes,2025-10-31,no,ALMORA ZILA SAHKARI BANK LTD,ns1.a
 azsbl.bank.in,2026-12-13,yes,yes,2025-11-21,no,ALIGARH ZILA SAHKARI BANK LTD ALIGARH,ns15.indiancloudserver.com ns16.indiancloudserver.com
 babranagrik.bank.in,2026-12-13,yes,yes,2026-08-31,no,BABARA NAGARIK SAHAKARI B ANK LTD,ns1.babranagrik.bank.in ns2.babranagrik.bank.in
 bagalkotdcc.bank.in,2026-12-13,no,no,,,,
-bagalkotedcc.bank.in,2026-12-13,no,yes,2026-02-03,no,THE BAGALKOTE DISTRICT CENTRAL COOPERATIVE BANK LIMITED BAGALKOTE,
+bagalkotedcc.bank.in,2026-12-13,yes,yes,2026-02-03,no,THE BAGALKOTE DISTRICT CENTRAL COOPERATIVE BANK LIMITED BAGALKOTE,ns1.bagalkotedcc.bank.in ns2.bagalkotedcc.bank.in
 baghat.bank.in,2026-12-13,yes,yes,2026-05-19,no,THE BAGHAT URBAN COOPERATIVE BANK LIMITED,ns1.baghat.bank.in ns2.baghat.bank.in
 bailhongalurbancoop.bank.in,2026-12-13,yes,yes,2026-01-27,no,THE BAILHONGAL URBAN CO OPERATIVE BANK LTD,server.bailhongalurbancoop.bank.in
 balageriaccb.bank.in,2026-12-13,yes,yes,2025-10-28,yes,BALAGERIA CENTRAL CO OPERATIVE BANK LTD,ns-1137.awsdns-14.org ns-139.awsdns-17.com ns-1688.awsdns-19.co.uk ns-967.awsdns-56.net
@@ -207,7 +207,7 @@ boc.bank.in,2026-12-13,yes,yes,2026-06-18,no,BANK OF CHINA LIMITED,ns1.boc.bank.
 boral.bank.in,2026-12-13,yes,yes,2026-03-17,no,THE BORAL UNION CO OPERATIVE BANK LTD,ns-1451.awsdns-53.org ns-1537.awsdns-00.co.uk ns-326.awsdns-40.com ns-823.awsdns-38.net
 boudhccb.bank.in,2026-12-13,yes,yes,2025-11-21,no,THE BOUDH COOPERATIVE CENTRAL BANK LTD,ns1.boudhccb.bank.in ns2.boudhccb.bank.in
 bsbl.bank.in,2026-12-13,yes,yes,2025-09-25,no,THE BARAMATI SAHAKARI BANK LIMITED,dns1.bsbl.bank.in dns2.bsbl.bank.in
-bsblmail.bank.in,2026-12-13,no,yes,2025-12-29,no,THE BARAMATI SAHAKARI BANK LIMITED,
+bsblmail.bank.in,2026-12-13,yes,yes,2025-12-29,no,THE BARAMATI SAHAKARI BANK LIMITED,ns1.bsblmail.bank.in ns2.bsblmail.bank.in
 bsbn.bank.in,2026-12-13,yes,yes,2026-07-24,yes,BHARATHIYA SAHAKARA BANK NIYAMITHA CHAMARAJANAGAR,ns01.bsbn.bank.in ns02.bsbn.bank.in
 bscbl.bank.in,2026-12-13,yes,yes,2026-03-30,no,BADIYABATI SHEORAPHULLY CO OP BANK LTD,ns1.localhost.com ns2.localhost.com
 btc.bank.in,2026-12-13,no,yes,2025-11-26,no,BALITIKURI CO OPERATIVE BANK LTD,
@@ -309,7 +309,7 @@ dac.bank.in,2026-12-13,yes,yes,2025-12-08,yes,DR ANNASAHEB CHOUGULE URBAN COOP B
 dahanujanata.bank.in,2026-12-13,yes,yes,2026-09-24,no,DAHANU ROAD JANATA CO OPERATIVE BANK LIMITED,dns1.namecheaphosting.com dns2.namecheaphosting.com
 dahodurban.bank.in,2026-12-13,yes,yes,2025-10-09,no,THE DAHOD URBAN CO OPERATIVE BANK LTD,ns1.dahodurban.bank.in ns2.dahodurban.bank.in
 daivadnya.bank.in,2026-12-13,yes,yes,2025-09-23,no,DAIVADNYA SAHAKARA BANK NIYAMIT,ns1.daivadnya.bank.in ns2.daivadnya.bank.in
-dapoliurban.bank.in,2026-12-13,yes,yes,2026-01-21,no,DAPOLI URBAN COOPERATIVE BANK LTD DAPOLI,ns1.bh-in-36.webhostbox.net ns2.bh-in-36.webhostbox.net
+dapoliurban.bank.in,2026-12-13,yes,yes,2026-01-21,no,DAPOLI URBAN COOPERATIVE BANK LTD DAPOLI,ns1.cprapid.com ns2.cprapid.com
 darussalam.bank.in,2026-12-13,no,yes,2025-10-14,no,THE DARUSSALAM COOPERATIVE URBAN BANK LTD,
 davanageredcc.bank.in,2026-12-13,yes,yes,2025-12-12,no,THE DAVANAGERE DISTRICT CENTRAL CO OPERATIVE BANK LTD,ns1.davanageredcc.bank.in ns2.davanageredcc.bank.in
 dbmahilabank.bank.in,2026-12-13,yes,yes,2026-04-15,yes,DAYALBAGH MAHILA CO OPERATIVE BANK LTD,ns1.dbmahilabank.bank.in ns2.dbmahilabank.bank.in
@@ -776,7 +776,7 @@ ktccb.bank.in,2026-12-13,yes,yes,2026-02-24,no,THE KALNA TOWN CREDIT COOPERATIVE
 ktk.bank.in,2026-12-13,yes,yes,2025-10-29,yes,THE KARNATAKA BANK LTD,ns1.ktk.bank.in ns2.ktk.bank.in
 ktkuat.bank.in,2026-12-13,yes,yes,2025-10-06,yes,THE KARNATAKA BANK LTD,ns1.ktkuat.bank.in ns2.ktkuat.bank.in
 ktpnaucb.bank.in,2026-12-13,yes,yes,2026-07-30,yes,THE KATTAPPANA URBAN CO-OPERATIVE BANK LIMITED,ns01.ktpnaucb.bank.in ns02.ktpnaucb.bank.in
-ktrcub.bank.in,2026-12-13,no,yes,2026-03-09,no,KOTTARAKARA CO OPERATIVE URBAN BANK LTD,
+ktrcub.bank.in,2026-12-13,yes,yes,2026-03-09,no,KOTTARAKARA CO OPERATIVE URBAN BANK LTD,ns1.ktrcub.bank.in
 kuc.bank.in,2026-12-13,no,yes,2025-11-06,no,KASHIPUR URBAN COOPERATIVE BANK LTD,
 kucb.bank.in,2026-12-13,yes,yes,2025-10-09,no,THE KOLHAPUR URBAN COOP BANK LTD KOLHAPUR,luna.mydnsvault.com neon.mydnsvault.com odin.mydnsvault.com
 kucblho.bank.in,2026-12-13,yes,yes,2026-11-23,yes,THE KALOL URBAN CO OP BANK LTD,ns-1259.awsdns-29.org ns-1863.awsdns-40.co.uk ns-224.awsdns-28.com ns-933.awsdns-52.net
@@ -824,7 +824,7 @@ maharashtranagari.bank.in,2026-12-13,yes,yes,2026-01-12,no,MAHARASHTRA NAGARI SA
 mahatmafule.bank.in,2026-12-13,no,yes,2025-10-27,no,MAHATMA FULE URBAN COOPERATIVE BANK LTD AMRAVATI,
 mahaveerbank.bank.in,2026-12-13,yes,yes,2025-12-12,no,THE MAHAVEER CO OPERATIVE BANK LIMITED,ns1.mahaveerbank.bank.in ns2.mahaveerbank.bank.in
 mahendragarhdccb.bank.in,2026-12-13,yes,yes,2026-03-02,no,THE MAHENDRAGARH CENTRAL COOPERATIVE BANK LTD,ns1.cbgurgaon.com ns2.cbgurgaon.com
-mahesh.bank.in,2026-12-13,no,yes,2025-10-08,no,SHREE MAHESH CO OPERATIVE BANK LTD NASHIK,
+mahesh.bank.in,2026-12-13,yes,yes,2025-10-08,no,SHREE MAHESH CO OPERATIVE BANK LTD NASHIK,ns1.mahesh.bank.in ns2.mahesh.bank.in
 maheshbankpune.bank.in,2026-12-13,yes,yes,2025-09-11,no,MAHESH SAHAKARI BANK LTD PUNE,ns-1220.awsdns-24.org ns-165.awsdns-20.com ns-1959.awsdns-52.co.uk ns-619.awsdns-13.net
 maheshbanksolapur.bank.in,2026-12-13,yes,yes,2025-12-22,no,MAHESH URBAN CO OP BANK LTD SOLAPUR,ns1.maheshbanksolapur.bank.in ns2.maheshbanksolapur.bank.in
 mahilabankjhabua.bank.in,2026-12-13,yes,yes,2026-06-10,no,SHRI VAIBHAV LAXMI MAHILA NAGRIK SAHAKARI BANK MARYADIT JHABUA,ns-131.awsdns-16.com ns-1425.awsdns-50.org ns-1709.awsdns-21.co.uk ns-708.awsdns-24.net
@@ -1047,7 +1047,7 @@ pimco.bank.in,2026-12-13,no,yes,2025-11-21,no,THE PIMPLAGAON MERCHANTS CO OP BAN
 pimcobank.bank.in,2026-12-13,yes,yes,2025-12-22,no,THE PIMPLAGAON MERCHANTS CO OP BANK,ns1.pimcobank.bank.in ns2.pimcobank.bank.in
 pioneer.bank.in,2026-12-13,yes,yes,2026-02-02,no,THE PIONEER URBAN CO OPERATIVE BANK LIMITED,ns1.pioneer.bank.in ns2.pioneer.bank.in
 pmco.bank.in,2026-12-13,yes,yes,2026-03-24,no,PROGRESSIVE MERCANTILE CO-OPERATIVE BANK LTD,ns-1145.awsdns-15.org ns-1707.awsdns-21.co.uk ns-32.awsdns-04.com ns-577.awsdns-08.net
-pmcs.bank.in,2026-12-13,no,yes,2026-05-14,no,PUNE MUNICIPAL CORPORATION SERVANTS COOPERATIVE URBAN BANK LTD,
+pmcs.bank.in,2026-12-13,yes,yes,2026-05-14,no,PUNE MUNICIPAL CORPORATION SERVANTS COOPERATIVE URBAN BANK LTD,ns1.pmcs.bank.in ns2.pmcs.bank.in
 pmnsb.bank.in,2026-12-13,yes,yes,2026-03-05,no,PRIYADARSHANI MAHILA NAGARI SAHAKARI BANK LTD BEED,ns1.pmnsb.bank.in ns2.pmnsb.bank.in
 pnb.bank.in,2026-12-13,yes,yes,2025-07-15,yes,PUNJAB NATIONAL BANK,ns1.pnb.bank.in ns1.pnbindia.com ns2.pnb.bank.in ns2.pnbindia.com ns3.pnb.bank.in ns3.pnbindia.com ns4.pnb.bank.in ns4.pnbindia.com
 pnbmail.bank.in,2026-12-13,yes,yes,2025-10-29,no,PUNJAB NATIONAL BANK,ns7.pnbindia.com ns8.pnbindia.com
@@ -1057,7 +1057,7 @@ pochampally.bank.in,2026-12-13,yes,yes,2025-10-28,yes,THE POCHAMPALLY CO OPERATI
 ponaniurban.bank.in,2026-12-13,no,yes,2026-03-03,no,THE PONANI CO OPERATIVE URBAN BANK LTD,
 ponnampettownbank.bank.in,2026-12-13,yes,yes,2026-06-16,no,PONNAMPET TOWN CO-OPERATIVE BANK LIMITED,ns1.ponnampettownbank.bank.in ns2.ponnampettownbank.bank.in
 poornawadi-uat.bank.in,2026-12-13,no,yes,2025-09-25,no,POORNAWADI NAGRIK SAHAKARI BANK LTD BEED,
-poornawadi.bank.in,2026-12-13,yes,yes,2025-10-16,no,POORNAWADI NAGRIK SAHAKARI BANK LTD BEED,ns1.cprapid.com ns2.cprapid.com
+poornawadi.bank.in,2026-12-13,yes,yes,2025-10-16,no,POORNAWADI NAGRIK SAHAKARI BANK LTD BEED,ns1.bh-in-36.webhostbox.net ns2.bh-in-36.webhostbox.net
 postalrms.bank.in,2026-12-13,no,yes,2026-04-28,no,THE POSTAL AND RMS EMPLOYEES COOPERATIVE BANK LTD,
 ppc.bank.in,2026-12-13,yes,yes,2026-10-23,no,THE PACHORA PEOPLES COOP BANK LTD,ns1.ppc.bank.in ns2.ppc.bank.in
 pragathicoop.bank.in,2026-12-13,yes,yes,2026-08-12,no,THE PRAGATHI CO-OPERATIVE BANK LIMITED,ns1.pragathicoop.bank.in ns2.pragathicoop.bank.in
@@ -1066,7 +1066,7 @@ prakasamdccb.bank.in,2026-12-13,yes,yes,2025-11-19,no,PRAKASAM DCCB,nspkmdccb1.p
 prakascub.bank.in,2026-12-13,yes,yes,2026-09-21,no,PRAKASAPURAM CO-OPERATIVE BANK LIMITED,ns-1134.awsdns-13.org ns-1550.awsdns-01.co.uk ns-31.awsdns-03.com ns-940.awsdns-53.net
 pratapbank.bank.in,2026-12-13,yes,yes,2026-01-02,no,THE PRATAP CO OPERATIVE BANK LTD,ns1.pratapbank.bank.in ns2.pratapbank.bank.in
 pravara.bank.in,2026-12-13,yes,yes,2025-10-16,no,PRAVARA SAHAKARI BANK LTD,ns1.pravara.bank.in ns2.pravara.bank.in
-prerana.bank.in,2026-12-13,no,yes,2025-12-03,no,PRERANA CO OPERATIVE  BANK LIMITED,
+prerana.bank.in,2026-12-13,yes,yes,2025-12-03,no,PRERANA CO OPERATIVE  BANK LIMITED,ns1.prerana.bank.in ns2.prerana.bank.in
 prime.bank.in,2026-12-13,yes,yes,2025-08-20,no,PRIME CO OP BANK LTD,ns1.prime.bank.in ns2.prime.bank.in
 priyadarshani.bank.in,2026-12-13,yes,yes,2025-12-26,no,PRIYADARSHANI NAGARI SAHAKARI BANK LTD JALNA,ns1.priyadarshani.bank.in ns2.priyadarshani.bank.in
 priyadarshinihaveri.bank.in,2026-12-13,yes,yes,2026-03-10,no,PRIYADARSHINI MAHILA URBAN SAHAKARI BANK NIYAMITHA HAVERI,ns1.mudgal.bank.in ns1.priyadarshinihaveri.bank.in ns2.mudgal.bank.in ns2.priyadarshinihaveri.bank.in
@@ -1322,7 +1322,7 @@ srisudha.bank.in,2026-12-13,yes,yes,2025-12-10,no,SRI SUDHA CO OP BANK,ns1.srisu
 srsbankindi.bank.in,2026-12-13,yes,yes,2026-04-01,no,SHRI REVANASIDDESHWAR SAHAKARI BANK NIYAMIT,ns1.srsbankindi.bank.in ns2.srsbankindi.bank.in
 ssb.bank.in,2026-12-13,yes,yes,2025-11-26,no,THE SARVODAYA SAHKARI BANK LIMITED,ns1.ssb.bank.in ns2.ssb.bank.in
 ssbbank.bank.in,2026-12-13,yes,yes,2026-01-16,no,SHALINI SAHAKARI BANK LTD,ns1.ssbbank.bank.in ns2.ssbbank.bank.in
-ssbd.bank.in,2026-12-13,no,yes,2026-03-13,no,SHIVA SAHAKARI BANK NIYAMITHA,
+ssbd.bank.in,2026-12-13,yes,yes,2026-03-13,no,SHIVA SAHAKARI BANK NIYAMITHA,ns1.ssbd.bank.in ns2.ssbd.bank.in
 ssbl.bank.in,2026-12-13,yes,yes,2025-10-29,no,THE SARVODAYA SAHAKARI BANK LTD,ns1.digitalocean.com ns2.digitalocean.com ns3.ssbl.bank.in ns4.ssbl.bank.in
 ssns.bank.in,2026-12-13,yes,yes,2026-01-05,yes,SARDAR SINGH NARGRIK SAHKARI BANK MARYADIT,ns-1309.awsdns-35.org ns-157.awsdns-19.com ns-1895.awsdns-44.co.uk ns-982.awsdns-58.net
 sssbl.bank.in,2026-12-13,yes,yes,2025-11-27,no,SOLAPUR SIDDHESHWAR SAHAKARI BANK LTD SOLAPUR,ns1.sssbl.bank.in ns2.sssbl.bank.in
@@ -1449,7 +1449,7 @@ ucbpmna.bank.in,2026-12-13,no,yes,2025-10-22,no,THE URBAN COOPERATIVE BANK PERIN
 ucbrishikesh.bank.in,2026-12-13,yes,yes,2025-10-14,no,UTTRAKHAND CO OPERATIVE BANK LTD,ns1.rizontech.in ns2.rizontech.in
 ucbsre.bank.in,2026-12-13,yes,yes,2026-03-30,no,THE URBAN COOPERATIVE BANK LTD SAHARANPUR,ns1.cp-20.bigrockservers.com ns2.cp-20.bigrockservers.com
 uccb.bank.in,2026-12-13,yes,yes,2025-12-12,no,THE UDAIPUR CENTRAL COOPERATIVE BANK LTD,ns1.websenor.com ns14.websenor.com ns15.websenor.com ns2.websenor.com
-uco.bank.in,2026-12-13,yes,yes,2025-08-29,no,UCO BANK,ns1.uco.bank.in ns2.cprapid.com
+uco.bank.in,2026-12-13,yes,yes,2025-08-29,no,UCO BANK,ns62.uco.bank.in
 ucoonline.bank.in,2026-12-13,yes,yes,2025-08-29,yes,UCO BANK,ns1.ucoonline.bank.in ns60.ucoonline.bank.in
 ucouat.bank.in,2026-12-13,yes,yes,2025-08-29,yes,UCO BANK,ns1.ucouat.bank.in
 udupitown.bank.in,2026-12-13,yes,yes,2026-04-06,no,THE UDUPI CO OPERATIVE TOWN BANK LIMITED,ns1.udupitown.bank.in ns2.udupitown.bank.in
@@ -1460,7 +1460,7 @@ ukgb.bank.in,2026-12-13,yes,yes,2025-08-28,no,UTTARAKHAND GRAMIN BANK,ns1.ukgb.b
 ukscb.bank.in,2026-12-13,yes,yes,2025-10-17,no,UTTARAKHAND STATE CO OP BANK LIMITED,ns1.ukscb.bank.in ns2.ukscb.bank.in
 uma.bank.in,2026-12-13,yes,yes,2025-12-22,no,UMA CO OP BANK,ns1.uma.bank.in ns2.uma.bank.in
 umcb.bank.in,2026-12-13,no,yes,2025-12-12,no,UNITED MERCANTILE CO OPERATIVE BANK LTD,
-umiya.bank.in,2026-12-13,yes,yes,2025-12-11,no,UMIYA URBAN COOPERATIVE BANK MYDT,ns3.umiya.bank.in ns4.umiya.bank.in
+umiya.bank.in,2026-12-13,yes,yes,2025-12-11,no,UMIYA URBAN COOPERATIVE BANK MYDT,ns1.umiya.bank.in ns2.umiya.bank.in
 umrethurban.bank.in,2026-12-13,yes,yes,2026-02-19,no,THE UMRETH URBAN CO OPERATIVE BANK LIMITED,ns-1486.awsdns-57.org ns-1593.awsdns-07.co.uk ns-236.awsdns-29.com ns-934.awsdns-52.net
 umucb.bank.in,2026-12-13,yes,yes,2025-11-20,no,THE UDAIPUR MAHILA URBAN CO OP BANK LTD,ns-1227.awsdns-25.org ns-1781.awsdns-30.co.uk ns-515.awsdns-00.net ns-86.awsdns-10.com
 unapeoples.bank.in,2026-12-13,yes,yes,2026-04-29,no,THE UNA PEOPLES COOP BANK LTD,ns3.unapeoples.bank.in ns4.unapeoples.bank.in
