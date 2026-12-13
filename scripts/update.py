@@ -178,10 +178,15 @@ def parse_live(rows):
 def resolve(index, count):
     hosts = sorted(read_names(DATA / "hostnames.txt") | read_names(SEEDS / "hostnames.txt"))[index::count]
     domains = sorted(load_domains())[index::count]
-    with ThreadPoolExecutor(2) as pool:
-        ns_job = pool.submit(dnsx, domains, ["-ns"], f"dnsx-ns-{index}")
-        live_job = pool.submit(dnsx, hosts, ["-a", "-aaaa"], f"dnsx-live-{index}")
-    ns, live = parse_ns(ns_job.result()), parse_live(live_job.result())
+    ns, live = {}, set()
+    # Two passes: the second re-asks only for names that got no answer, to ride out resolver throttling.
+    for attempt in (1, 2):
+        with ThreadPoolExecutor(2) as pool:
+            ns_job = pool.submit(dnsx, set(domains) - set(ns), ["-ns"], f"dnsx-ns-{index}-{attempt}")
+            live_job = pool.submit(dnsx, set(hosts) - live, ["-a", "-aaaa"], f"dnsx-live-{index}-{attempt}")
+        ns.update(parse_ns(ns_job.result()))
+        live |= parse_live(live_job.result())
+        print(f"resolve shard {index} pass {attempt}: {len(ns)} domains, {len(live)} hostnames")
     OUT.mkdir(exist_ok=True)
     (OUT / f"ns-{index}.json").write_text(json.dumps(ns, sort_keys=True))
     write_names(OUT / f"live-{index}.txt", live)
