@@ -1,0 +1,62 @@
+name: update
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install subfinder and dnsx
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          scripts/install-tools.sh "$HOME/.local/bin"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      # Optional: API keys for more passive sources, never required.
+      - name: Write subfinder provider config
+        env:
+          PROVIDER_CONFIG: ${{ secrets.SUBFINDER_PROVIDER_CONFIG }}
+        run: |
+          if [ -n "$PROVIDER_CONFIG" ]; then
+            printf '%s\n' "$PROVIDER_CONFIG" > "$RUNNER_TEMP/provider-config.yaml"
+            echo "SUBFINDER_PROVIDER_CONFIG_FILE=$RUNNER_TEMP/provider-config.yaml" >> "$GITHUB_ENV"
+          fi
+
+      - name: Update dataset
+        run: python3 -u scripts/update.py
+
+      - name: Commit and push
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          domains="$(wc -l < data/domains.txt)"
+          hosts="$(wc -l < data/hostnames.txt)"
+          live="$(wc -l < data/hostnames-live.txt)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "[data] Update $(date -u +%F)" \
+            -m "${domains} domains, ${hosts} hostnames, ${live} live"
+          gh auth setup-git
+          git push origin "HEAD:${GITHUB_REF_NAME}"

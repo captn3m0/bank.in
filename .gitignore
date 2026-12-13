@@ -1,0 +1,11 @@
+# Local-only research material: raw transfers, undisclosed findings, hash work.
+/axfr/
+/local/
+/FINDINGS.md
+/open-zones.txt
+/nsec3_hashes.txt
+/nsec3_uncracked_hashes.txt
+/bank_in_domains.csv
+/bank_in_registered.txt
+/bank_in_hostnames.txt
+/.claude/

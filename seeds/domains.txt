@@ -1,0 +1,1 @@
+# Manually added candidate bank.in domains, one per line. Merged on every run.
