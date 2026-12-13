@@ -9,7 +9,7 @@ tracking post-quantum TLS rollout across Indian banks.
 
 | File | Contents |
 |---|---|
-| `data/domains.txt` | Registered `X.bank.in` domains (WHOIS record or NS answer) |
+| `data/domains.txt` | Registered `X.bank.in` domains (WHOIS record or delegation) |
 | `data/domains.csv` | Every candidate domain: `first_seen`, `delegated`, `registered`, `created`, `signed`, `registrant`, `nameservers` |
 | `data/in/bank/NAME/whois.txt` | Registry WHOIS record for `NAME.bank.in` |
 | `data/hostnames.txt` | Every hostname ever seen under `bank.in`; only grows |
@@ -32,16 +32,18 @@ stages. The first three are sharded with a job matrix and run side by side:
    that have none yet, then for one seventh of the rest, one query per
    second per shard. Records are normalised (no query timestamp or
    boilerplate) so a file only changes when the registration does.
-3. `resolve` (8 shards): `dnsx` through public resolvers, NS for every known
-   domain and A/AAAA for every known hostname.
+3. `resolve` (8 shards): `dnsx` through public resolvers, A/AAAA for every
+   known hostname, and the delegation lookup for every known domain.
 4. `merge`: unions new names into `hostnames.txt` (names are never
    removed), treats the `X.bank.in` label of every hostname as a candidate
    domain, resolves new names, and retries anything that answered on the
-   previous run but not this one. The `registered`, `created`, `signed`
+   previous run but not this one. `delegated` and `nameservers` are the
+   delegation as served by the `bank.in` nameservers themselves (one
+   non-recursive NS query per domain), not what each zone says about itself. The `registered`, `created`, `signed`
    and `registrant` columns come from the WHOIS files.
 
-The run aborts without writing if resolution looks broken (fewer than 80% of
-known domains answering), so a resolver outage cannot wipe the data.
+The run aborts without writing if lookups look broken (over 5% of delegation
+queries failing, or the live list halving), so an outage cannot wipe the data.
 
 ## Scope
 

@@ -167,8 +167,31 @@ def refresh_whois(index, count):
     print(f"whois shard {index}: {done} fetched, {len(available)} unregistered")
 
 
-def parse_ns(rows):
-    return {r["host"]: sorted(n.rstrip(".").lower() for n in r["ns"]) for r in rows if r.get("ns")}
+def dig(*args):
+    cmd = ["dig", "+time=3", "+tries=2", *args]
+    return subprocess.run(cmd, capture_output=True, text=True, check=False).stdout
+
+
+def delegation(domain, servers):
+    # Non-recursive query to the bank.in servers: the referral is the registry's own delegation.
+    for attempt in range(3):
+        server = servers[(hash(domain) + attempt) % len(servers)]
+        text = dig("+norec", "+noall", "+comments", "+authority", "+answer", "NS", domain, f"@{server}")
+        if "status: NXDOMAIN" in text:
+            return []
+        if "status: NOERROR" in text:
+            rows = [line.split() for line in text.splitlines() if not line.startswith(";")]
+            return sorted(r[4].rstrip(".").lower() for r in rows if len(r) == 5 and r[3] == "NS" and r[0].rstrip(".").lower() == domain)
+    return None
+
+
+def delegations(domains):
+    servers = [ip for name in dig("+short", "NS", TLD).split() for ip in dig("+short", "A", name).split()[:1]]
+    if domains and not servers:
+        sys.exit("could not find the bank.in nameservers")
+    with ThreadPoolExecutor(10) as pool:
+        answers = pool.map(lambda d: delegation(d, servers), sorted(domains))
+    return dict(zip(sorted(domains), answers))
 
 
 def parse_live(rows):
@@ -176,21 +199,17 @@ def parse_live(rows):
 
 
 def resolve(index, count):
-    hosts = sorted(read_names(DATA / "hostnames.txt") | read_names(SEEDS / "hostnames.txt"))[index::count]
-    domains = sorted(load_domains())[index::count]
-    ns, live = {}, set()
+    hosts = set(sorted(read_names(DATA / "hostnames.txt") | read_names(SEEDS / "hostnames.txt"))[index::count])
+    live = set()
     # Two passes: the second re-asks only for names that got no answer, to ride out resolver throttling.
     for attempt in (1, 2):
-        with ThreadPoolExecutor(2) as pool:
-            ns_job = pool.submit(dnsx, set(domains) - set(ns), ["-ns"], f"dnsx-ns-{index}-{attempt}", 120)
-            live_job = pool.submit(dnsx, set(hosts) - live, ["-a", "-aaaa"], f"dnsx-live-{index}-{attempt}", 120)
-        ns.update(parse_ns(ns_job.result()))
-        live |= parse_live(live_job.result())
-        print(f"resolve shard {index} pass {attempt}: {len(ns)} domains, {len(live)} hostnames")
+        live |= parse_live(dnsx(hosts - live, ["-a", "-aaaa"], f"dnsx-live-{index}-{attempt}", 120))
+        print(f"resolve shard {index} pass {attempt}: {len(live)} of {len(hosts)} hostnames")
+    answers = delegations(sorted(load_domains())[index::count])
+    print(f"resolve shard {index}: {sum(a is None for a in answers.values())} of {len(answers)} delegation lookups failed")
     OUT.mkdir(exist_ok=True)
-    (OUT / f"ns-{index}.json").write_text(json.dumps(ns, sort_keys=True))
     write_names(OUT / f"live-{index}.txt", live)
-    print(f"resolve shard {index}: {len(ns)} of {len(domains)} domains, {len(live)} of {len(hosts)} hostnames")
+    (OUT / f"ns-{index}.json").write_text(json.dumps(answers, sort_keys=True))
 
 
 def whois_fields(domain):
@@ -208,7 +227,6 @@ def whois_fields(domain):
 
 def merge():
     old = load_domains()
-    live_domains = [d for d, r in old.items() if r.get("delegated") == "yes"]
     known = read_names(DATA / "hostnames.txt") | read_names(SEEDS / "hostnames.txt")
     hosts = set(known)
     for path in OUT.glob("names-*.txt"):
@@ -222,22 +240,24 @@ def merge():
 
     candidates = {registrable(h) for h in hosts} | read_names(SEEDS / "domains.txt")
     candidates = {d for d in candidates | set(old) if d.count(".") == 2}
-    ns, live = {}, set()
-    for path in OUT.glob("ns-*.json"):
-        ns.update(json.loads(path.read_text()))
+    live = set()
     for path in OUT.glob("live-*.txt"):
         live |= read_names(path)
     was_live = read_names(DATA / "hostnames-live.txt")
-    # Second pass at a low rate for new names and for anything that answered last time but not now.
-    with ThreadPoolExecutor(2) as pool:
-        ns_job = pool.submit(dnsx, candidates - set(ns), ["-ns"], "dnsx-ns")
-        live_job = pool.submit(dnsx, (hosts - known - live) | (was_live - live), ["-a", "-aaaa"], "dnsx-live")
-    ns.update(parse_ns(ns_job.result()))
-    live |= parse_live(live_job.result())
-    if len(ns) < 0.8 * len(live_domains):
-        sys.exit(f"only {len(ns)} of {len(live_domains)} known domains resolved; refusing to write")
+    live |= parse_live(dnsx((hosts - known - live) | (was_live - live), ["-a", "-aaaa"], "dnsx-live"))
     if len(live) < 0.5 * len(was_live):
         sys.exit(f"only {len(live)} hostnames resolved; refusing to write")
+
+    answers = {}
+    for path in OUT.glob("ns-*.json"):
+        answers.update(json.loads(path.read_text()))
+    answers.update(delegations({d for d in candidates if answers.get(d) is None}))
+    unknown = [d for d, a in answers.items() if a is None]
+    if len(unknown) > 0.05 * len(candidates):
+        sys.exit(f"{len(unknown)} of {len(candidates)} delegation lookups failed; refusing to write")
+    # A lookup that failed keeps yesterday's value instead of flipping the row.
+    ns = {d: a if a is not None else old.get(d, {}).get("nameservers", "").split() for d, a in answers.items()}
+    ns = {d: a for d, a in ns.items() if a}
     registered = set(ns) | {d for d in candidates if whois_path(d).exists()}
 
     with open(DATA / "domains.csv", "w", newline="") as fh:
