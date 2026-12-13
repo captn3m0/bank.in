@@ -82,8 +82,40 @@ jobs:
           path: out/
           retention-days: 1
 
+  resolve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install dnsx
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          scripts/install-tools.sh "$HOME/.local/bin" dnsx
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Resolve known names
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: python3 -u scripts/update.py resolve "$SHARD" 8
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: out-resolve-${{ matrix.shard }}
+          path: out/
+          retention-days: 1
+
   merge:
-    needs: [discover, whois]
+    needs: [discover, whois, resolve]
     if: ${{ !cancelled() }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30

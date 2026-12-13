@@ -77,7 +77,7 @@ def subfinder(domains, stem, timeout):
 def dnsx(names, flags, stem):
     src = TMP / f"{stem}.in"
     write_names(src, names)
-    args = ["-l", str(src), *flags, "-json", "-r", RESOLVERS, "-retry", "3", "-t", "100", "-rl", "500"]
+    args = ["-l", str(src), *flags, "-json", "-r", RESOLVERS, "-retry", "4", "-t", "50", "-rl", "150"]
     rows = []
     for line in tool("dnsx", args, stem, 3600):
         try:
@@ -167,6 +167,27 @@ def refresh_whois(index, count):
     print(f"whois shard {index}: {done} fetched, {len(available)} unregistered")
 
 
+def parse_ns(rows):
+    return {r["host"]: sorted(n.rstrip(".").lower() for n in r["ns"]) for r in rows if r.get("ns")}
+
+
+def parse_live(rows):
+    return clean(r["host"] for r in rows if r.get("a") or r.get("aaaa"))
+
+
+def resolve(index, count):
+    hosts = sorted(read_names(DATA / "hostnames.txt") | read_names(SEEDS / "hostnames.txt"))[index::count]
+    domains = sorted(load_domains())[index::count]
+    with ThreadPoolExecutor(2) as pool:
+        ns_job = pool.submit(dnsx, domains, ["-ns"], f"dnsx-ns-{index}")
+        live_job = pool.submit(dnsx, hosts, ["-a", "-aaaa"], f"dnsx-live-{index}")
+    ns, live = parse_ns(ns_job.result()), parse_live(live_job.result())
+    OUT.mkdir(exist_ok=True)
+    (OUT / f"ns-{index}.json").write_text(json.dumps(ns, sort_keys=True))
+    write_names(OUT / f"live-{index}.txt", live)
+    print(f"resolve shard {index}: {len(ns)} of {len(domains)} domains, {len(live)} of {len(hosts)} hostnames")
+
+
 def whois_fields(domain):
     path = whois_path(domain)
     if not path.exists():
@@ -196,15 +217,23 @@ def merge():
 
     candidates = {registrable(h) for h in hosts} | read_names(SEEDS / "domains.txt")
     candidates = {d for d in candidates | set(old) if d.count(".") == 2}
+    ns, live = {}, set()
+    for path in OUT.glob("ns-*.json"):
+        ns.update(json.loads(path.read_text()))
+    for path in OUT.glob("live-*.txt"):
+        live |= read_names(path)
+    was_live = read_names(DATA / "hostnames-live.txt")
+    # Second pass at a low rate for new names and for anything that answered last time but not now.
     with ThreadPoolExecutor(2) as pool:
-        ns_job = pool.submit(dnsx, candidates, ["-ns"], "dnsx-ns")
-        live_job = pool.submit(dnsx, hosts, ["-a", "-aaaa"], "dnsx-live")
-    ns = {r["host"]: sorted(n.rstrip(".").lower() for n in r["ns"]) for r in ns_job.result() if r.get("ns")}
-    live = clean(r["host"] for r in live_job.result() if r.get("a") or r.get("aaaa"))
-    if len(ns) < 0.9 * len(live_domains):
+        ns_job = pool.submit(dnsx, candidates - set(ns), ["-ns"], "dnsx-ns")
+        live_job = pool.submit(dnsx, (hosts - known - live) | (was_live - live), ["-a", "-aaaa"], "dnsx-live")
+    ns.update(parse_ns(ns_job.result()))
+    live |= parse_live(live_job.result())
+    if len(ns) < 0.8 * len(live_domains):
         sys.exit(f"only {len(ns)} of {len(live_domains)} known domains resolved; refusing to write")
-    if len(live) < 0.5 * len(read_names(DATA / "hostnames-live.txt")):
+    if len(live) < 0.5 * len(was_live):
         sys.exit(f"only {len(live)} hostnames resolved; refusing to write")
+    registered = set(ns) | {d for d in candidates if whois_path(d).exists()}
 
     with open(DATA / "domains.csv", "w", newline="") as fh:
         writer = csv.DictWriter(fh, FIELDS, lineterminator="\n")
@@ -217,21 +246,23 @@ def merge():
                 **whois_fields(d),
                 "nameservers": " ".join(ns.get(d, [])),
             })
-    write_names(DATA / "domains.txt", ns)
+    write_names(DATA / "domains.txt", registered)
     write_names(DATA / "hostnames.txt", hosts)
     write_names(DATA / "hostnames-live.txt", live)
-    print(f"domains: {len(ns)} delegated of {len(candidates)}, {len(set(ns) - set(live_domains))} newly delegated")
+    print(f"domains: {len(registered)} registered, {len(ns)} delegated, {len(candidates)} candidates")
     print(f"live hostnames: {len(live)} of {len(hosts)}")
 
 
 def main():
-    # Usage: update.py [discover|whois INDEX COUNT] | merge | (nothing: run every stage in one process)
+    # Usage: update.py [discover|whois|resolve INDEX COUNT] | merge | (nothing: run every stage in one process)
     stage = sys.argv[1] if len(sys.argv) > 1 else "all"
     index, count = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1)
     if stage in ("discover", "all"):
         discover(index, count)
     if stage in ("whois", "all"):
         refresh_whois(index, count)
+    if stage == "resolve":
+        resolve(index, count)
     if stage in ("merge", "all"):
         merge()
 

@@ -9,7 +9,7 @@ tracking post-quantum TLS rollout across Indian banks.
 
 | File | Contents |
 |---|---|
-| `data/domains.txt` | Registered `X.bank.in` domains that are currently delegated |
+| `data/domains.txt` | Registered `X.bank.in` domains (WHOIS record or NS answer) |
 | `data/domains.csv` | Every candidate domain: `first_seen`, `delegated`, `registered`, `created`, `signed`, `registrant`, `nameservers` |
 | `data/in/bank/NAME/whois.txt` | Registry WHOIS record for `NAME.bank.in` |
 | `data/hostnames.txt` | Every hostname ever seen under `bank.in`; only grows |
@@ -22,8 +22,8 @@ History of any name is in `git log -p data/`.
 
 ## How it updates
 
-`.github/workflows/update.yml` runs `scripts/update.py` daily as three
-stages. The first two are sharded with a job matrix and run side by side:
+`.github/workflows/update.yml` runs `scripts/update.py` daily as four
+stages. The first three are sharded with a job matrix and run side by side:
 
 1. `discover` (10 shards): `subfinder` on `bank.in`, plus one seventh of the
    known domains each day, so every domain gets a deeper passive lookup
@@ -32,13 +32,15 @@ stages. The first two are sharded with a job matrix and run side by side:
    that have none yet, then for one seventh of the rest, one query per
    second per shard. Records are normalised (no query timestamp or
    boilerplate) so a file only changes when the registration does.
-3. `merge`: unions new names into `hostnames.txt` (names are never
+3. `resolve` (8 shards): `dnsx` through public resolvers, NS for every known
+   domain and A/AAAA for every known hostname.
+4. `merge`: unions new names into `hostnames.txt` (names are never
    removed), treats the `X.bank.in` label of every hostname as a candidate
-   domain, and uses `dnsx` through public resolvers to check NS for each
-   candidate and A/AAAA for every hostname. The `registered`, `created`,
-   `signed` and `registrant` columns come from the WHOIS files.
+   domain, resolves new names, and retries anything that answered on the
+   previous run but not this one. The `registered`, `created`, `signed`
+   and `registrant` columns come from the WHOIS files.
 
-The run aborts without writing if resolution looks broken (fewer than 90% of
+The run aborts without writing if resolution looks broken (fewer than 80% of
 known domains answering), so a resolver outage cannot wipe the data.
 
 ## Scope
