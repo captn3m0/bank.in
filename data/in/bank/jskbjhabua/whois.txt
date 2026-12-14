@@ -1,14 +1,14 @@
 Domain Name: jskbjhabua.bank.in
 Registry Domain ID: DO_d8840e593276d812542f9ba00ad80c1d-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-29T13:27:34.009Z
+Updated Date: 2026-12-13T13:28:01.894Z
 Creation Date: 2025-10-29T13:27:04.252Z
 Registry Expiry Date: 2027-10-29T13:27:04.252Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT JHABUA
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN
