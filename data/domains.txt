@@ -1401,6 +1401,7 @@ tmb.bank.in
 tmbdigital-uat.bank.in
 tmbdigital.bank.in
 tmbonline.bank.in
+tmcbl.bank.in
 tmmcbl.bank.in
 tncbl.bank.in
 tncc.bank.in

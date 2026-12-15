@@ -1,14 +1,14 @@
 Domain Name: sanawadnagrik.bank.in
 Registry Domain ID: DO_0b30f1bd0f3b1b7fad8a280440fbf635-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-09T11:48:36.027Z
+Updated Date: 2026-12-14T11:49:01.946Z
 Creation Date: 2025-12-19T09:31:48.687Z
 Registry Expiry Date: 2028-12-19T09:31:48.687Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SANAWAD NAGRIK SAHAKARI BANK MARYADIT
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN
