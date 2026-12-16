@@ -1,14 +1,14 @@
 Domain Name: chamco.bank.in
 Registry Domain ID: DO_048fc3608db33cea16a746b87018e957-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-09T11:42:05.356Z
+Updated Date: 2026-12-14T11:43:01.910Z
 Creation Date: 2026-01-02T10:19:43.361Z
 Registry Expiry Date: 2028-01-02T10:19:43.361Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE CHANDWAD MERCHANTS CO OPERATIVE BANK LTD CHANDWAD
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

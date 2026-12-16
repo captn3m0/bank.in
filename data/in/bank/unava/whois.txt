@@ -1,14 +1,14 @@
 Domain Name: unava.bank.in
 Registry Domain ID: DO_ba031bb4e914bfe9800cf9cce111cf5c-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T05:48:06.547Z
+Updated Date: 2026-12-15T13:37:54.588Z
 Creation Date: 2025-12-18T11:17:37.726Z
-Registry Expiry Date: 2026-12-18T11:17:37.726Z
+Registry Expiry Date: 2027-12-18T11:17:37.726Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE UNAVA NAGRIK SAHKARI BANK
 Registrant State/Province: GUJARAT
 Registrant Country: IN

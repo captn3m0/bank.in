@@ -493,6 +493,7 @@ gsc.bank.in
 gscbgoa.bank.in
 gsmahanagar.bank.in
 guardianbank.bank.in
+gudiyattamucb.bank.in
 gulshanindia.bank.in
 gunturdccb.bank.in
 guntururban.bank.in
@@ -1050,6 +1051,7 @@ postalrms.bank.in
 ppc.bank.in
 pragathicoop.bank.in
 pragatimahilabhilai.bank.in
+pragatipattan.bank.in
 prakasamdccb.bank.in
 prakascub.bank.in
 pratapbank.bank.in
@@ -1434,6 +1436,7 @@ ucbbdn.bank.in
 ucbd.bank.in
 ucblb.bank.in
 ucblrourkela.bank.in
+ucbmainpuri.bank.in
 ucbpmna.bank.in
 ucbrishikesh.bank.in
 ucbsre.bank.in
@@ -1502,6 +1505,7 @@ veershaiv.bank.in
 velloredccb.bank.in
 vico.bank.in
 vidyabank.bank.in
+vidyanand.bank.in
 vidyasagarccb.bank.in
 vijaycooperative.bank.in
 vijaypur.bank.in

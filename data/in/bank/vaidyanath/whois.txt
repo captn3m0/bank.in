@@ -1,14 +1,14 @@
 Domain Name: vaidyanath.bank.in
 Registry Domain ID: DO_e8d7900addea11a8468a553de98e36a8-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-08-10T08:24:07.610Z
+Updated Date: 2026-12-14T12:02:05.828Z
 Creation Date: 2025-12-18T11:36:19.062Z
-Registry Expiry Date: 2026-12-18T11:36:19.062Z
+Registry Expiry Date: 2028-12-18T11:36:19.062Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE VAIDYANATH URBAN CO OP BANK
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

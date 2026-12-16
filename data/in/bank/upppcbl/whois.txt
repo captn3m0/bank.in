@@ -1,14 +1,14 @@
 Domain Name: upppcbl.bank.in
 Registry Domain ID: DO_7a26d44cd358305dc9c7b8f8981ffd65-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-29T13:41:34.008Z
+Updated Date: 2026-12-13T13:42:01.797Z
 Creation Date: 2025-10-29T13:41:02.024Z
 Registry Expiry Date: 2027-10-29T13:41:02.024Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: UP POSTAL PRIMARY COOPERATIVE BANK LIMITED
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN

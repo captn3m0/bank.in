@@ -1,0 +1,18 @@
+Domain Name: tmcbl.bank.in
+Registry Domain ID: DO_53c4d54ce5762690fc2955c64ff3319a-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-10-24T10:48:34.054Z
+Creation Date: 2026-10-19T10:48:00.298Z
+Registry Expiry Date: 2027-10-19T10:48:00.298Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE MALLESWARAM CO-OPERATIVE BANK LIMITED
+Registrant State/Province: Karnataka
+Registrant Country: IN
+Name Server: ns1.tmcbl.bank.in
+Name Server: ns2.tmcbl.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf
