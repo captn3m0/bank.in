@@ -674,6 +674,7 @@ kakatiya.bank.in
 kakinadadccb.bank.in
 kakinadatown.bank.in
 kalupur.bank.in
+kalwanmerchant.bank.in
 kalyan.bank.in
 kalyanjanata.bank.in
 kalyanjanatanet.bank.in
@@ -1102,6 +1103,7 @@ rameshwar.bank.in
 ramrajya.bank.in
 randheja.bank.in
 rangareddy.bank.in
+ranipetucb.bank.in
 ranuj.bank.in
 ratnagiridccb.bank.in
 ravicommercial.bank.in
@@ -1412,6 +1414,7 @@ tns.bank.in
 tnsbl.bank.in
 tnsc.bank.in
 townbankhoskote.bank.in
+tpcbl.bank.in
 tpssbank.bank.in
 transport.bank.in
 trichydccb.bank.in

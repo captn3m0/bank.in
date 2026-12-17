@@ -1,14 +1,14 @@
 Domain Name: sps.bank.in
 Registry Domain ID: DO_5a111bd67c8ce93a87933e5790448e15-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T06:16:21.740Z
+Updated Date: 2026-12-16T09:09:01.924Z
 Creation Date: 2025-12-16T09:08:36.584Z
-Registry Expiry Date: 2026-12-16T09:08:36.584Z
+Registry Expiry Date: 2027-12-16T09:08:36.584Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: SANDUR PATTANA SOUHARDA SAHAKARI BANK
 Registrant State/Province: KARNATAKA
 Registrant Country: IN

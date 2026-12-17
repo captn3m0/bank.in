@@ -1,14 +1,14 @@
 Domain Name: businessbanknashik.bank.in
 Registry Domain ID: DO_26b59de2b19257d57548f2a989e5dbb5-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-11T13:56:39.173Z
+Updated Date: 2026-12-16T13:57:01.907Z
 Creation Date: 2025-12-17T11:31:41.275Z
 Registry Expiry Date: 2027-12-17T11:31:41.275Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE BUSINESS CO OPERATIVE BANK LTD
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

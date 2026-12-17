@@ -1,0 +1,18 @@
+Domain Name: vidyanand.bank.in
+Registry Domain ID: DO_9d4b0a3eb4f3f15f64e379081c38fb0a-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-09-26T13:51:20.466Z
+Creation Date: 2026-09-21T13:50:20.923Z
+Registry Expiry Date: 2027-09-21T13:50:20.923Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: VIDYANAND CO-OPERATIVE BANK LIMITED
+Registrant State/Province: Maharashtra
+Registrant Country: IN
+Name Server: ns1.vidyanand.bank.in
+Name Server: ns2.vidyanand.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

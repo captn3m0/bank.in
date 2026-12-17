@@ -1,0 +1,18 @@
+Domain Name: ucbmainpuri.bank.in
+Registry Domain ID: DO_d6f65a7d4abbf9043908e88ee5340372-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-09-20T10:14:20.170Z
+Creation Date: 2026-09-15T10:13:30.229Z
+Registry Expiry Date: 2027-09-15T10:13:30.229Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: URBAN CO OPERATIVE BANK LIMITED MAINPURI
+Registrant State/Province: Uttar Pradesh
+Registrant Country: IN
+Name Server: ns1.ucbmainpuri.bank.in
+Name Server: ns2.ucbmainpuri.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

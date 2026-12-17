@@ -1,0 +1,18 @@
+Domain Name: pragatipattan.bank.in
+Registry Domain ID: DO_09b4070a345a6871580dacdbf3f4e572-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-11T12:22:06.572Z
+Creation Date: 2026-12-04T06:58:07.825Z
+Registry Expiry Date: 2027-12-04T06:58:07.825Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: SHRI PRAGATI PATTAN SAHAKARI BANK NIYAMIT DEVAR HIPPARGI
+Registrant State/Province: Karnataka
+Registrant Country: IN
+Name Server: ns1.pragatipattan.bank.in
+Name Server: ns2.pragatipattan.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

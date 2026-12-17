@@ -1,14 +1,14 @@
 Domain Name: shreebankltd.bank.in
 Registry Domain ID: DO_c75ef7b98e5b3f81575bb0378d0ad7ea-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:05:10.119Z
+Updated Date: 2026-12-16T07:17:28.118Z
 Creation Date: 2026-01-02T08:57:28.148Z
-Registry Expiry Date: 2027-01-02T08:57:28.148Z
+Registry Expiry Date: 2028-01-02T08:57:28.148Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: SHREE CO OPERATIVE BANK LTD
 Registrant State/Province: GUJARAT
 Registrant Country: IN
