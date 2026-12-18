@@ -1,7 +1,7 @@
 Domain Name: jtshreemahesh.bank.in
 Registry Domain ID: DO_6854737d4bbbf0c353bfbd3ce0c3da69-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-09-08T08:29:03.708Z
+Updated Date: 2026-12-16T12:25:33.574Z
 Creation Date: 2026-08-20T06:45:33.195Z
 Registry Expiry Date: 2027-08-20T06:45:33.195Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)

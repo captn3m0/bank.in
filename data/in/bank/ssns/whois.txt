@@ -1,14 +1,14 @@
 Domain Name: ssns.bank.in
 Registry Domain ID: DO_f5909886b03daf958433d2c2ce7a3f9b-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-11T11:41:19.551Z
+Updated Date: 2026-12-16T11:34:01.878Z
 Creation Date: 2026-01-05T06:35:24.183Z
 Registry Expiry Date: 2028-01-05T06:35:24.183Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SARDAR SINGH NARGRIK SAHKARI BANK MARYADIT
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

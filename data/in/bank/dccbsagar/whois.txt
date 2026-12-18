@@ -1,14 +1,14 @@
 Domain Name: dccbsagar.bank.in
 Registry Domain ID: DO_c0a46f314dd9040b8041279c02cb685b-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-30T10:19:34.664Z
+Updated Date: 2026-12-14T10:20:02.101Z
 Creation Date: 2025-10-30T10:18:54.674Z
 Registry Expiry Date: 2027-10-30T10:18:54.674Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT SAGAR
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

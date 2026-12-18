@@ -1,14 +1,14 @@
 Domain Name: bnsbank.bank.in
 Registry Domain ID: DO_e4d47196451e28ced2a49236491df963-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T06:05:04.913Z
+Updated Date: 2026-12-17T09:09:01.857Z
 Creation Date: 2025-12-17T09:08:07.854Z
-Registry Expiry Date: 2026-12-17T09:08:07.854Z
+Registry Expiry Date: 2027-12-17T09:08:07.854Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: SHREE BHAVNAGAR NAGRIK SAHAKARI BANK LTD
 Registrant State/Province: GUJARAT
 Registrant Country: IN

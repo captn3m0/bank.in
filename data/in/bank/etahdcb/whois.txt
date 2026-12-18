@@ -1,14 +1,14 @@
 Domain Name: etahdcb.bank.in
 Registry Domain ID: DO_771332f00446b976feb232a88c8eff23-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T06:06:22.660Z
+Updated Date: 2026-12-17T06:00:01.796Z
 Creation Date: 2025-12-17T05:59:00.956Z
-Registry Expiry Date: 2026-12-17T05:59:00.956Z
+Registry Expiry Date: 2027-12-17T05:59:00.956Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: ETAH DISTRICT COOPERATIVE BANK LTD ETAH
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN

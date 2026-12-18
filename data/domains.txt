@@ -442,6 +442,7 @@ etahdcb.bank.in
 etawahdcb.bank.in
 etawahucb.bank.in
 eucbletah.bank.in
+excellent.bank.in
 faridabaddccb.bank.in
 faridkotccb.bank.in
 fatehabaddccb.bank.in

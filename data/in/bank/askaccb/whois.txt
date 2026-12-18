@@ -1,14 +1,14 @@
 Domain Name: askaccb.bank.in
 Registry Domain ID: DO_bee28223807533d0b7d19f144ce0d19d-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-30T11:50:34.508Z
+Updated Date: 2026-12-14T11:51:01.948Z
 Creation Date: 2025-10-30T11:49:42.982Z
 Registry Expiry Date: 2027-10-30T11:49:42.982Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE ASKA CO OPERATIVE CENTRAL BANK LIMITED
 Registrant State/Province: ODISHA
 Registrant Country: IN

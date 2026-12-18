@@ -1,0 +1,18 @@
+Domain Name: ranipetucb.bank.in
+Registry Domain ID: DO_7ecde31490ef5d1b75dd539b3dddee69-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-10-21T11:50:34.551Z
+Creation Date: 2026-10-16T11:50:22.040Z
+Registry Expiry Date: 2028-10-16T11:50:22.040Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE RANIPET TOWN COOPERATIVE BANK LIMITED
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.ranipetucb.bank.in
+Name Server: ns2.ranipetucb.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

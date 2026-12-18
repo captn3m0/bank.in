@@ -1,14 +1,14 @@
 Domain Name: nagarik.bank.in
 Registry Domain ID: DO_373db78ace87bfdeda4a73d6174428f4-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T08:06:53.468Z
+Updated Date: 2026-12-17T12:07:32.625Z
 Creation Date: 2026-01-07T11:43:13.584Z
-Registry Expiry Date: 2027-01-07T11:43:13.584Z
+Registry Expiry Date: 2030-01-07T11:43:13.584Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: NAGARIK SAMABAY BANK LTD
 Registrant State/Province: ASSAM
 Registrant Country: IN

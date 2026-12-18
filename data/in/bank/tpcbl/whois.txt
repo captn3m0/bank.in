@@ -1,0 +1,19 @@
+Domain Name: tpcbl.bank.in
+Registry Domain ID: DO_d74ea9fed008ea33f232c3b4432e6fab-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-02T09:36:02.180Z
+Creation Date: 2025-12-30T04:50:00.162Z
+Registry Expiry Date: 2027-12-30T04:50:00.162Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE PRAGATI CO OPERATIVE BANK LTD
+Registrant State/Province: GUJARAT
+Registrant Country: IN
+Name Server: ns-102.tpcbl.bank.in
+Name Server: ns-1643.tpcbl.bank.in
+Name Server: ns-785.tpcbl.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

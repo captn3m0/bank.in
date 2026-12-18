@@ -1,14 +1,14 @@
 Domain Name: dcbunnao.bank.in
 Registry Domain ID: DO_a7fd66519b670465f44f682c21e57bb4-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T06:09:35.443Z
+Updated Date: 2026-12-16T11:16:01.777Z
 Creation Date: 2025-12-16T11:14:57.138Z
-Registry Expiry Date: 2026-12-16T11:14:57.138Z
+Registry Expiry Date: 2027-12-16T11:14:57.138Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: ZILA SAHKARI BANK LTD UNNAO
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN

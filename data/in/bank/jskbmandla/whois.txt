@@ -1,14 +1,14 @@
 Domain Name: jskbmandla.bank.in
 Registry Domain ID: DO_4b012e933e76c3556ab0424cdbe80893-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-30T12:28:33.974Z
+Updated Date: 2026-12-14T12:29:01.902Z
 Creation Date: 2025-10-30T12:28:03.800Z
 Registry Expiry Date: 2027-10-30T12:28:03.800Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT MANDLA
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN
