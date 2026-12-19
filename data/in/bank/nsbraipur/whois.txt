@@ -1,14 +1,14 @@
 Domain Name: nsbraipur.bank.in
 Registry Domain ID: DO_59fe00a7d1dfdbb4ee6d0f76f1cfd640-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:41:06.821Z
+Updated Date: 2026-12-18T11:49:21.120Z
 Creation Date: 2025-12-30T11:40:02.355Z
-Registry Expiry Date: 2026-12-30T11:40:02.355Z
+Registry Expiry Date: 2028-12-30T11:40:02.355Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: NAGRIK SAHAKARI BANK LTD RAIPUR
 Registrant State/Province: CHHATTISGARH
 Registrant Country: IN

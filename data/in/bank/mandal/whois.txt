@@ -1,14 +1,14 @@
 Domain Name: mandal.bank.in
 Registry Domain ID: DO_b1927b14470e27f4e7290e5742894c42-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T05:38:04.770Z
+Updated Date: 2026-12-18T12:07:05.269Z
 Creation Date: 2025-12-18T12:06:20.145Z
-Registry Expiry Date: 2026-12-18T12:06:20.145Z
+Registry Expiry Date: 2027-12-18T12:06:20.145Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: MANDAL NAGRIK SAHKARI BANK
 Registrant State/Province: GUJARAT
 Registrant Country: IN

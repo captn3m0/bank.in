@@ -1,14 +1,14 @@
 Domain Name: vyaparik.bank.in
 Registry Domain ID: DO_818de55a4161d54ced3a59b545ee105d-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T07:12:12.047Z
+Updated Date: 2026-12-18T11:54:44.060Z
 Creation Date: 2026-01-12T11:18:42.273Z
-Registry Expiry Date: 2027-01-12T11:18:42.273Z
+Registry Expiry Date: 2028-01-12T11:18:42.273Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: VYAPARIK AUDHYOGIK SAHAKARI BANK LTD
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

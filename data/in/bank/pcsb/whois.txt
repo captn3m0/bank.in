@@ -1,14 +1,14 @@
 Domain Name: pcsb.bank.in
 Registry Domain ID: DO_8555d5d229d5c33d8db56fe67fcfac29-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T09:35:28.034Z
+Updated Date: 2026-12-18T06:44:35.211Z
 Creation Date: 2026-01-05T10:52:04.256Z
-Registry Expiry Date: 2027-01-05T10:52:04.256Z
+Registry Expiry Date: 2028-01-05T10:52:04.256Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: PUNE CANTONMENT SAHAKARI BANK LTD
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

@@ -1,0 +1,18 @@
+Domain Name: excellent.bank.in
+Registry Domain ID: DO_b285b0d1e239dad3bb13d74a66cc72bf-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-16T10:20:01.826Z
+Creation Date: 2026-12-11T10:19:51.779Z
+Registry Expiry Date: 2027-12-11T10:19:51.779Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: EXCELLENT CO OP BANK LTD MUMBAI
+Registrant State/Province: Maharashtra
+Registrant Country: IN
+Name Server: ns1.excellent.bank.in
+Name Server: ns2.excellent.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf
