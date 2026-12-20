@@ -1,7 +1,7 @@
 Domain Name: bharati.bank.in
 Registry Domain ID: DO_0cd3e5dbfa05b8842579d717c2d169b3-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-05T12:46:20.779Z
+Updated Date: 2026-12-17T09:48:39.472Z
 Creation Date: 2025-10-16T10:23:53.992Z
 Registry Expiry Date: 2028-10-16T10:23:53.992Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
@@ -16,5 +16,5 @@ Name Server: ns1.bharati.bank.in
 Name Server: ns2.bharati.bank.in
 Name Server: ns3.bharati.bank.in
 Name Server: ns4.bharati.bank.in
-DNSSEC: unsigned
+DNSSEC: signedDelegation
 URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

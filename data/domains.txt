@@ -899,6 +899,7 @@ mrbuat.bank.in
 msc.bank.in
 mscbmanipur.bank.in
 msco.bank.in
+mscu.bank.in
 muc.bank.in
 mucb.bank.in
 mucbahmedpur.bank.in

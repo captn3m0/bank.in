@@ -1,14 +1,14 @@
 Domain Name: mnsbm.bank.in
 Registry Domain ID: DO_22424ccb6eb75a2cc8dd9ee0f92881d1-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-09T11:43:24.710Z
+Updated Date: 2026-12-14T11:44:01.856Z
 Creation Date: 2025-12-15T10:39:03.103Z
 Registry Expiry Date: 2027-12-15T10:39:03.103Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: MAHILA NAGRIK SAHAKARI BANK MARYADIT
 Registrant State/Province: CHHATTISGARH
 Registrant Country: IN

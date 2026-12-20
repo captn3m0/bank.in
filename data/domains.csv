@@ -174,7 +174,7 @@ bhagyodaya.bank.in,2026-12-13,yes,yes,2025-11-26,yes,THE BHAGYODAYA CO OPERATIVE
 bhandaradcc.bank.in,2026-12-13,yes,yes,2025-11-03,no,THE BHANDARA DISTRICT CENTRAL COOPERATIVE,ns03.bhandaradcc.bank.in ns04.bhandaradcc.bank.in
 bharat.bank.in,2026-12-13,yes,yes,2025-11-18,no,BHARAT COOPERATIVE BANK MUMBAI LIMITED,ns1.bharat.bank.in ns2.bharat.bank.in
 bharatbank.bank.in,2026-12-13,yes,yes,2025-11-03,no,BHARAT COOPERATIVE BANK MUMBAI LIMITED,ns3.bharatbank.bank.in ns4.bharatbank.bank.in ns5.bharatbank.bank.in ns6.bharatbank.bank.in
-bharati.bank.in,2026-12-13,yes,yes,2025-10-16,no,BHARATI SAHAKARI BANK LTD PUNE,ns1.bharati.bank.in ns2.bharati.bank.in ns3.bharati.bank.in ns4.bharati.bank.in
+bharati.bank.in,2026-12-13,yes,yes,2025-10-16,yes,BHARATI SAHAKARI BANK LTD PUNE,ns1.bharati.bank.in ns2.bharati.bank.in ns3.bharati.bank.in ns4.bharati.bank.in
 bharatpurccb.bank.in,2026-12-13,yes,yes,2025-12-23,no,THE BHARATPUR CENTRAL COOPERATIVE BANK LTD,ns1.bharatpurccb.bank.in ns2.bharatpurccb.bank.in
 bharuchdccb.bank.in,2026-12-13,yes,yes,2025-09-19,no,THE BHARUCH DIS CENT CO OP BANK LIMITED,ns1.bharuchdccb.bank.in ns2.bharuchdccb.bank.in
 bharuchmahila.bank.in,2026-12-13,yes,yes,2025-08-29,no, MAHILA CO OP NAGRIK BANK LTD BHARUCH,ns1.bharuchmahila.bank.in ns2.bharuchmahila.bank.in
@@ -916,6 +916,7 @@ mrbuat.bank.in,2026-12-13,yes,yes,2025-08-11,no,MANIPUR RURAL BANK,ns1.mrbuat.ba
 msc.bank.in,2026-12-13,yes,yes,2025-09-01,no,THE MAHARASHTRA STATE COOPERATIVE BANK LTD,ns1.msc.bank.in ns2.msc.bank.in
 mscbmanipur.bank.in,2026-12-13,yes,yes,2025-11-28,no,MANIPUR STATE COOPERATIVE BANK LTD,ns-1.mscbmanipur.bank.in ns-2.mscbmanipur.bank.in ns-3.mscbmanipur.bank.in ns-4.mscbmanipur.bank.in
 msco.bank.in,2026-12-13,yes,yes,2026-01-05,no,M S CO OPERATIVE BANK LIMITED,ns3.msco.bank.in ns4.msco.bank.in
+mscu.bank.in,2026-12-20,yes,no,,,,ns1.mscu.bank.in ns2.mscu.bank.in
 muc.bank.in,2026-12-13,yes,yes,2026-02-23,no,THE MUVATTUPUZHA URBAN CO OPERATIVE BANK LTD,ns1.muc.bank.in ns2.muc.bank.in
 mucb.bank.in,2026-12-13,yes,yes,2025-10-01,no,THE MEHSANA URBAN CO OP BANK LTD,ns1.mucb.bank.in ns2.mucb.bank.in
 mucbahmedpur.bank.in,2026-12-13,yes,yes,2026-09-10,no,MAHESH URBAN CO OP BANK LIMITED,ns1.mucbahmedpur.bank.in ns2.mucbahmedpur.bank.in

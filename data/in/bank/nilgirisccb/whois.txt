@@ -1,7 +1,7 @@
 Domain Name: nilgirisccb.bank.in
 Registry Domain ID: DO_635be6fd69faab70d979312e0fd111ff-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-09-18T14:29:49.671Z
+Updated Date: 2026-12-16T08:15:20.032Z
 Creation Date: 2025-08-04T14:28:32.044Z
 Registry Expiry Date: 2027-08-04T14:28:32.044Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
@@ -12,7 +12,7 @@ Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE NILGRIS DISTRICT CENTRAL COOPERATIVE BANK LTD
 Registrant State/Province: TAMIL NADU
 Registrant Country: IN
-Name Server: ns1.nilgirisccb.bank.in
-Name Server: ns2.nilgirisccb.bank.in
+Name Server: ns55.nilgirisccb.bank.in
+Name Server: ns56.nilgirisccb.bank.in
 DNSSEC: unsigned
 URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

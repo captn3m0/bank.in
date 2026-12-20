@@ -1,14 +1,14 @@
 Domain Name: dharmaj.bank.in
 Registry Domain ID: DO_6aa26384e15d2ca945f09fda172934cd-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T11:09:39.150Z
+Updated Date: 2026-12-18T06:41:14.739Z
 Creation Date: 2025-12-30T08:25:32.923Z
-Registry Expiry Date: 2026-12-30T08:25:32.923Z
+Registry Expiry Date: 2029-12-30T08:25:32.923Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE DHARMAJ PEOPLES COOPERATIVE BANK LTD
 Registrant State/Province: GUJARAT
 Registrant Country: IN

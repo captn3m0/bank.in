@@ -1,14 +1,14 @@
 Domain Name: maldadccb.bank.in
 Registry Domain ID: DO_27e8ca7c3ce61254333eea5578cd872e-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T05:52:00.777Z
+Updated Date: 2026-12-15T13:36:18.444Z
 Creation Date: 2026-01-21T11:45:52.856Z
-Registry Expiry Date: 2027-01-21T11:45:52.856Z
+Registry Expiry Date: 2028-01-21T11:45:52.856Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: MALDA DISTRICT CENTRAL COOPERATIVE BANK LTD
 Registrant State/Province: WEST BENGAL
 Registrant Country: IN

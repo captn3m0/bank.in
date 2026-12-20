@@ -1,14 +1,14 @@
 Domain Name: sirsadccb.bank.in
 Registry Domain ID: DO_bb3d6f4e8232dbd137ff066de49c5801-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-08T07:27:58.345Z
+Updated Date: 2026-12-17T12:06:36.362Z
 Creation Date: 2025-12-24T10:49:06.839Z
-Registry Expiry Date: 2026-12-24T10:49:06.839Z
+Registry Expiry Date: 2027-12-24T10:49:06.839Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE SIRSA CENTRAL COOP BANK LTD
 Registrant State/Province: HARYANA
 Registrant Country: IN
