@@ -1,0 +1,18 @@
+Domain Name: mscu.bank.in
+Registry Domain ID: DO_884b91cac1dcb8c844a3ac86dc81b1ee-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-10-18T09:51:34.095Z
+Creation Date: 2026-10-13T09:51:01.973Z
+Registry Expiry Date: 2031-10-13T09:51:01.973Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE MATTANCHERRY SARVAJANIK CO-OPERATIVE BANK LTD NO 3284
+Registrant State/Province: Kerala
+Registrant Country: IN
+Name Server: ns1.mscu.bank.in
+Name Server: ns2.mscu.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

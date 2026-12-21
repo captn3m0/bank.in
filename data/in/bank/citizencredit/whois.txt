@@ -1,14 +1,14 @@
 Domain Name: citizencredit.bank.in
 Registry Domain ID: DO_1aac528dcc046bcd6183c397856a479a-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T05:54:44.648Z
+Updated Date: 2026-12-16T07:15:41.494Z
 Creation Date: 2025-12-17T11:29:34.235Z
-Registry Expiry Date: 2026-12-17T11:29:34.235Z
+Registry Expiry Date: 2031-12-17T11:29:34.235Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: CITIZENCREDIT COOPERATIVE BANK LTD
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

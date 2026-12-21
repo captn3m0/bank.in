@@ -1,14 +1,14 @@
 Domain Name: maheshbanksolapur.bank.in
 Registry Domain ID: DO_dca0aacb9c9ef0b3e83029f7c30253e0-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-10T13:26:54.989Z
+Updated Date: 2026-12-18T08:44:39.158Z
 Creation Date: 2025-12-22T08:57:33.240Z
-Registry Expiry Date: 2026-12-22T08:57:33.240Z
+Registry Expiry Date: 2029-12-22T08:57:33.240Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: MAHESH URBAN CO OP BANK LTD SOLAPUR
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

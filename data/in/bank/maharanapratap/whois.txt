@@ -1,9 +1,9 @@
 Domain Name: maharanapratap.bank.in
 Registry Domain ID: DO_b6b16f5192662479f27f97debb18d45b-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:08:40.959Z
+Updated Date: 2026-12-20T09:12:05.154Z
 Creation Date: 2026-01-02T08:46:16.869Z
-Registry Expiry Date: 2027-01-02T08:46:16.869Z
+Registry Expiry Date: 2028-01-02T08:46:16.869Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

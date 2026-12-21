@@ -1,14 +1,14 @@
 Domain Name: dccbsatna.bank.in
 Registry Domain ID: DO_3f01c06444cc97bcde21c43a1dc4ac72-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-30T09:56:33.942Z
+Updated Date: 2026-12-14T09:57:01.844Z
 Creation Date: 2025-10-30T09:56:07.091Z
 Registry Expiry Date: 2027-10-30T09:56:07.091Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JILA SAHKARI KENDRIYA BANK MARYADIT SATNA
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

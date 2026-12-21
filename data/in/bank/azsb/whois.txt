@@ -1,14 +1,14 @@
 Domain Name: azsb.bank.in
 Registry Domain ID: DO_d2a55b8aed60f06790b87e0a51c2abc5-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-31T08:49:09.904Z
+Updated Date: 2026-12-15T08:50:02.084Z
 Creation Date: 2025-10-31T08:48:25.672Z
 Registry Expiry Date: 2027-10-31T08:48:25.672Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: ALMORA ZILA SAHKARI BANK LTD
 Registrant State/Province: UTTARAKHAND
 Registrant Country: IN

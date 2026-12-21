@@ -1,14 +1,14 @@
 Domain Name: jalnadcc.bank.in
 Registry Domain ID: DO_457d15f252007e953f09dde609533869-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-03T07:11:10.517Z
+Updated Date: 2026-12-18T07:12:05.145Z
 Creation Date: 2025-11-03T07:10:39.979Z
 Registry Expiry Date: 2027-11-03T07:10:39.979Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE JALNA DISTRICT CENTRAL COOPERATIVE BANK LTD JALNA
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

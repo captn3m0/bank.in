@@ -1221,7 +1221,6 @@ cashplusprod.icici.bank.in
 cashpoint.rbl.bank.in
 catholic.bank.in
 cb-nonprod.kotakuat.bank.in
-cb.au.bank.in
 cb.kotak.bank.in
 cbapis.au.bank.in
 cbdc-corporate.idbi.bank.in
@@ -4126,6 +4125,7 @@ inet.idbi.bank.in
 inet.jamiacoop.bank.in
 inet.janatadelhi.bank.in
 inet.khattri.bank.in
+inet.urbanbanksdn.bank.in
 inet.vishweshwar.bank.in
 inetapps.idbi.bank.in
 inetbanking.nkgsb.bank.in
@@ -7131,6 +7131,7 @@ sbmm2psupport.sbm.bank.in
 sbmsmartbanking2-0.sbm.bank.in
 sbmsmartbankinguat.sbm.bank.in
 sbmsmartcb.sbm.bank.in
+sbmwidget.sbm.bank.in
 sbns.bank.in
 sbox.ktk.bank.in
 sbpp.bank.in
@@ -7816,7 +7817,6 @@ teaboardjorhat.ipay2corp.icici.bank.in
 teaboardjorhat.ipay2corpuat.icici.bank.in
 teachers.bank.in
 tecb.bank.in
-tecubank.bank.in
 telecaller.deogiri.bank.in
 teleport.suryoday.bank.in
 tellicherryucb.bank.in
@@ -8834,6 +8834,7 @@ webmail.alpyurban.bank.in
 webmail.ansb.bank.in
 webmail.arunachalapexbank.bank.in
 webmail.arvindsahakari.bank.in
+webmail.bailhongalurbancoop.bank.in
 webmail.balasoreucb.bank.in
 webmail.barodacity.bank.in
 webmail.basaveshwarsindgi.bank.in
@@ -9156,6 +9157,7 @@ www.berhampurccb.bank.in
 www.berhampurucb.bank.in
 www.betulnsb.bank.in
 www.bgb.bank.in
+www.bgscoop.bank.in
 www.bhadradri.bank.in
 www.bhadran.bank.in
 www.bhagininivedita.bank.in
@@ -9578,6 +9580,7 @@ www.jskbchhindwara.bank.in
 www.jskbdatia.bank.in
 www.jskbdhar.bank.in
 www.jskbdurg.bank.in
+www.jskbjhabua.bank.in
 www.jskbkhandwa.bank.in
 www.jskbmbilaspur.bank.in
 www.jskbnarmadapuram.bank.in
@@ -9783,6 +9786,7 @@ www.nandani.bank.in
 www.nandeddcc.bank.in
 www.nandurbarmerchants.bank.in
 www.naroda.bank.in
+www.nasikdcc.bank.in
 www.nationalbank.bank.in
 www.natwestmarkets.bank.in
 www.navanagara.bank.in
@@ -10308,7 +10312,6 @@ yblnripd.yesuat.bank.in
 yblnrivkyc.yesuat.bank.in
 yblsandbox.yesuat.bank.in
 yblsftpexternal.yesuat.bank.in
-yblturn.yes.bank.in
 yblturn.yesuat.bank.in
 yblvbcs.yes.bank.in
 yblvbcsdr.yes.bank.in

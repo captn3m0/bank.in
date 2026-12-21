@@ -1,14 +1,14 @@
 Domain Name: hubliurban.bank.in
 Registry Domain ID: DO_3434a98a70517c680a1baf6da78c5206-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-10T11:15:22.045Z
+Updated Date: 2026-12-16T13:57:14.721Z
 Creation Date: 2025-12-23T09:12:02.904Z
-Registry Expiry Date: 2026-12-23T09:12:02.904Z
+Registry Expiry Date: 2027-12-23T09:12:02.904Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE HUBLI URBAN CO OPERATIVE BANK LTD
 Registrant State/Province: KARNATAKA
 Registrant Country: IN

@@ -4554,6 +4554,7 @@ ethicuat.punjabandsind.bank.in
 etms.ktk.bank.in
 etms.ktkuat.bank.in
 etoll-plaza-transit.idfcfirst.bank.in
+etoll-signer-uat.idfcfirst.bank.in
 etoll.idfcfirst.bank.in
 etollapi.idfcfirst.bank.in
 etollmobilefastag.idfcfirst.bank.in
@@ -6080,6 +6081,7 @@ inet.idbi.bank.in
 inet.jamiacoop.bank.in
 inet.janatadelhi.bank.in
 inet.khattri.bank.in
+inet.urbanbanksdn.bank.in
 inet.vishweshwar.bank.in
 inetapps.idbi.bank.in
 inetbanking.nkgsb.bank.in
@@ -8091,6 +8093,7 @@ mypnb.pnb.bank.in
 myportal.unionbankofindia.bank.in
 myrm.sc.bank.in
 myrtlepatmobile.axis.bank.in
+myrtlepatomni.axis.bank.in
 mysib.bank.in
 mysoremahila.bank.in
 myupicreditline.suryoday.bank.in
@@ -10196,6 +10199,7 @@ sbmm2psupport.sbm.bank.in
 sbmsmartbanking2-0.sbm.bank.in
 sbmsmartbankinguat.sbm.bank.in
 sbmsmartcb.sbm.bank.in
+sbmwidget.sbm.bank.in
 sbns.bank.in
 sbox.ktk.bank.in
 sbpp.bank.in
@@ -11451,6 +11455,7 @@ uam.hdfc.bank.in
 uambconnect.bankofindia.bank.in
 uasitcym.bankofindia.bank.in
 uat-airflow.cherry.kotakuat.bank.in
+uat-api-cal360.hdfcuat.bank.in
 uat-api-homeloanxpress.hdfcuat.bank.in
 uat-api.dbs.bank.in
 uat-consumers-api.dbs.bank.in
@@ -11484,6 +11489,7 @@ uat-retail.sc.bank.in
 uat-sfb.ujjivansfb.bank.in
 uat-slice.bank.in
 uat-tradecreditquote.axis.bank.in
+uat-web-cal360.hdfcuat.bank.in
 uat-web-homeloanxpress.hdfcuat.bank.in
 uat.aacampaign.kotakuat.bank.in
 uat.abhinandan.bank.in
@@ -11593,6 +11599,7 @@ uat.vn.bankofindia.bank.in
 uat.webui.filetransfer.citi.bank.in
 uat.yonolite.sbiuat.bank.in
 uat1.aib.hdfcuat.bank.in
+uat1.cal360.hdfcuat.bank.in
 uat1.cbpwl.gpp.citidirect.citi.bank.in
 uat1.citidirect.citi.bank.in
 uat1.homeloanxpress.hdfcuat.bank.in
@@ -13403,6 +13410,7 @@ www.bgb.bank.in
 www.bgcon.idbi.bank.in
 www.bgrsstg.icici.bank.in
 www.bgrsuat.icici.bank.in
+www.bgscoop.bank.in
 www.bhadradri.bank.in
 www.bhadran.bank.in
 www.bhagininivedita.bank.in
@@ -15148,6 +15156,7 @@ www.indusupi.indusind.bank.in
 www.inet.gpparsik.bank.in
 www.inet.idbi.bank.in
 www.inet.khattri.bank.in
+www.inet.urbanbanksdn.bank.in
 www.inet.vishweshwar.bank.in
 www.inetapps.idbi.bank.in
 www.inetbanking.nkgsb.bank.in
@@ -15314,6 +15323,7 @@ www.jskbchhindwara.bank.in
 www.jskbdatia.bank.in
 www.jskbdhar.bank.in
 www.jskbdurg.bank.in
+www.jskbjhabua.bank.in
 www.jskbkhandwa.bank.in
 www.jskbmandla.bank.in
 www.jskbmbilaspur.bank.in
@@ -15849,6 +15859,7 @@ www.nandani.bank.in
 www.nandeddcc.bank.in
 www.nandurbarmerchants.bank.in
 www.naroda.bank.in
+www.nasikdcc.bank.in
 www.nationalbank.bank.in
 www.natwestmarkets.bank.in
 www.navanagara.bank.in
@@ -17142,6 +17153,7 @@ www.uat.sbm.bank.in
 www.uat.shriganesh.bank.in
 www.uat.uob.bank.in
 www.uat.yonolite.sbiuat.bank.in
+www.uat1.cal360.hdfcuat.bank.in
 www.uat1.homeloanxpress.hdfcuat.bank.in
 www.uatapi.mpgb.bank.in
 www.uatase15.crm365.icici.bank.in
