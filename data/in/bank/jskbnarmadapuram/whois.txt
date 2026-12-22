@@ -1,14 +1,14 @@
 Domain Name: jskbnarmadapuram.bank.in
 Registry Domain ID: DO_425d0fa2a2502cbd622fe4d5c4269bfa-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T05:49:43.070Z
+Updated Date: 2026-12-18T11:16:05.178Z
 Creation Date: 2025-12-18T11:15:18.013Z
-Registry Expiry Date: 2026-12-18T11:15:18.013Z
+Registry Expiry Date: 2027-12-18T11:15:18.013Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT NARMADAPURAM
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

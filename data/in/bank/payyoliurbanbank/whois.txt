@@ -1,9 +1,9 @@
 Domain Name: payyoliurbanbank.bank.in
 Registry Domain ID: DO_33561156fa19479570dbb8b0c009f659-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T05:57:04.843Z
+Updated Date: 2026-12-19T12:02:05.231Z
 Creation Date: 2025-12-17T09:18:42.855Z
-Registry Expiry Date: 2026-12-17T09:18:42.855Z
+Registry Expiry Date: 2027-12-17T09:18:42.855Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

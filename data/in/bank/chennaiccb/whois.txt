@@ -1,7 +1,7 @@
 Domain Name: chennaiccb.bank.in
 Registry Domain ID: DO_c1f292ac3aebfb63ff50e98f379acc50-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-04T08:29:08.361Z
+Updated Date: 2026-12-16T05:01:25.136Z
 Creation Date: 2025-10-14T12:32:19.525Z
 Registry Expiry Date: 2027-10-14T12:32:19.525Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
@@ -12,8 +12,7 @@ Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: CHENNAI CENTRAL CO OPERATIVE BANK LTD
 Registrant State/Province: TAMIL NADU
 Registrant Country: IN
-Name Server: cosmin-ns-cloudflare-com.chennaiccb.bank.in
-Name Server: zainab-ns-cloudflare-com.chennaiccb.bank.in
-Name Server: zainab1-ns-cloudflare-com.chennaiccb.bank.in
+Name Server: ns1.chennaiccb.bank.in
+Name Server: ns2.chennaiccb.bank.in
 DNSSEC: unsigned
 URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

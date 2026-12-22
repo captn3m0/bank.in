@@ -794,6 +794,7 @@ liccobanktvm.bank.in
 lico.bank.in
 limbasi.bank.in
 limdiurban.bank.in
+lkub.bank.in
 lns.bank.in
 lnsb.bank.in
 lokmangal.bank.in

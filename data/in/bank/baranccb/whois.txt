@@ -1,14 +1,14 @@
 Domain Name: baranccb.bank.in
 Registry Domain ID: DO_a29eb747dee3dcab2df677488c6430b6-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T06:30:54.788Z
+Updated Date: 2026-12-15T10:46:02.038Z
 Creation Date: 2025-12-15T10:45:02.056Z
-Registry Expiry Date: 2026-12-15T10:45:02.056Z
+Registry Expiry Date: 2027-12-15T10:45:02.056Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: BARAN KENDRIYA SAHKARI BANK LTD BARAN
 Registrant State/Province: RAJASTHAN
 Registrant Country: IN

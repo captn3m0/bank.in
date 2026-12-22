@@ -1,14 +1,14 @@
 Domain Name: hdcbmahoba.bank.in
 Registry Domain ID: DO_c34294f850dd07eea3adaabf45d2672f-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T05:12:49.951Z
+Updated Date: 2026-12-19T09:43:05.245Z
 Creation Date: 2025-12-19T09:41:59.584Z
-Registry Expiry Date: 2026-12-19T09:41:59.584Z
+Registry Expiry Date: 2027-12-19T09:41:59.584Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: HAMIRPUR DISTRICT COOPERATIVE BANK LTD MAHOBA
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN

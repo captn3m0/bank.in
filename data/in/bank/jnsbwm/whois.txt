@@ -1,14 +1,14 @@
 Domain Name: jnsbwm.bank.in
 Registry Domain ID: DO_a52695e73f83cb09f3029faa81a6e63a-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-09T11:44:26.575Z
+Updated Date: 2026-12-14T11:45:01.945Z
 Creation Date: 2025-12-23T07:07:51.594Z
 Registry Expiry Date: 2027-12-23T07:07:51.594Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE JHALAWAR NAGRIK SAHKARI BANK LTD
 Registrant State/Province: RAJASTHAN
 Registrant Country: IN
