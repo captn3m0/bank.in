@@ -1,14 +1,14 @@
 Domain Name: janalaxmi.bank.in
 Registry Domain ID: DO_8ac06f023c440ba6d91a55989c421eac-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-10T12:01:22.877Z
+Updated Date: 2026-12-15T12:02:01.947Z
 Creation Date: 2025-12-26T10:54:22.198Z
 Registry Expiry Date: 2027-12-26T10:54:22.198Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JANALAXMI COOP BANK NASHIK
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

@@ -1,14 +1,14 @@
 Domain Name: gozariagnsb.bank.in
 Registry Domain ID: DO_38e7e26ca963b7bfa6ab7f2e6069ecb0-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-04T13:47:10.327Z
+Updated Date: 2026-12-19T13:48:05.206Z
 Creation Date: 2025-11-04T13:46:44.376Z
 Registry Expiry Date: 2027-11-04T13:46:44.376Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE GOZARIA NAGRIK SAHAKARI BANK LTD
 Registrant State/Province: GUJARAT
 Registrant Country: IN

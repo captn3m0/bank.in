@@ -1,7 +1,7 @@
 Domain Name: chamco.bank.in
 Registry Domain ID: DO_048fc3608db33cea16a746b87018e957-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-14T11:43:01.910Z
+Updated Date: 2026-12-16T11:45:45.655Z
 Creation Date: 2026-01-02T10:19:43.361Z
 Registry Expiry Date: 2028-01-02T10:19:43.361Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)

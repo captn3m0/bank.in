@@ -1,14 +1,14 @@
 Domain Name: kottayamurban.bank.in
 Registry Domain ID: DO_23b8461a60ae689e93a3404d0865c93e-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-09T11:39:35.811Z
+Updated Date: 2026-12-22T05:25:25.119Z
 Creation Date: 2026-01-01T12:01:59.524Z
 Registry Expiry Date: 2028-01-01T12:01:59.524Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: KOTTAYAM URBAN BANK
 Registrant State/Province: KERALA
 Registrant Country: IN
