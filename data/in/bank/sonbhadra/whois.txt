@@ -1,14 +1,14 @@
 Domain Name: sonbhadra.bank.in
 Registry Domain ID: DO_60c1401325d5b5851fdb5e0da856fae6-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-09T11:47:36.646Z
+Updated Date: 2026-12-14T11:48:01.925Z
 Creation Date: 2026-01-01T08:52:38.821Z
 Registry Expiry Date: 2028-01-01T08:52:38.821Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SONBHADRA NAGAR SAHKARI BANK LIMITED
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN

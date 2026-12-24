@@ -1,14 +1,14 @@
 Domain Name: sadalgaurban.bank.in
 Registry Domain ID: DO_aa6a2d1ee7dfd51c17e1fcc5f277b8e8-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-11T11:32:24.938Z
+Updated Date: 2026-12-16T11:33:01.885Z
 Creation Date: 2025-12-18T11:49:03.808Z
 Registry Expiry Date: 2027-12-18T11:49:03.808Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SADALGA URBAN SOUHARDA SAHAKARI BANK NIYAMIT
 Registrant State/Province: KARNATAKA
 Registrant Country: IN

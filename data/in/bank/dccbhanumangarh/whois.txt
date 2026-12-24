@@ -1,14 +1,14 @@
 Domain Name: dccbhanumangarh.bank.in
 Registry Domain ID: DO_4f2f8dee9e93480d4693d4bba8af3475-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-10T10:18:24.196Z
+Updated Date: 2026-12-22T12:13:26.316Z
 Creation Date: 2025-12-26T08:43:17.073Z
-Registry Expiry Date: 2026-12-26T08:43:17.073Z
+Registry Expiry Date: 2027-12-26T08:43:17.073Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: HANUMANGARH KENDRIYA SAHAKARI BANK LTD
 Registrant State/Province: RAJASTHAN
 Registrant Country: IN

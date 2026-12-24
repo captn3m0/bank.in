@@ -1,14 +1,14 @@
 Domain Name: dccbbikaner.bank.in
 Registry Domain ID: DO_a91b741e4968a1c613a490abfab436b6-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T09:45:05.618Z
+Updated Date: 2026-12-22T07:10:55.075Z
 Creation Date: 2026-01-05T06:32:39.589Z
-Registry Expiry Date: 2027-01-05T06:32:39.589Z
+Registry Expiry Date: 2029-01-05T06:32:39.589Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE CENTRAL CO OPERATIVE BANK LTD BIKANER
 Registrant State/Province: RAJASTHAN
 Registrant Country: IN

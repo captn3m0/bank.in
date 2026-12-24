@@ -1,14 +1,14 @@
 Domain Name: ndcb.bank.in
 Registry Domain ID: DO_e5470407828d6a5af75f3da71440b8d1-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-31T13:57:09.896Z
+Updated Date: 2026-12-15T13:58:01.780Z
 Creation Date: 2025-10-31T13:57:01.911Z
 Registry Expiry Date: 2027-10-31T13:57:01.911Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: NAINITAL DISTRICT COOP BANK LTD
 Registrant State/Province: UTTARAKHAND
 Registrant Country: IN

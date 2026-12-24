@@ -1,9 +1,9 @@
 Domain Name: vadnagarnagarik.bank.in
 Registry Domain ID: DO_9aef50251480a48db633954a03906b34-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:21:41.250Z
+Updated Date: 2026-12-23T11:58:05.222Z
 Creation Date: 2026-01-01T11:47:21.250Z
-Registry Expiry Date: 2027-01-01T11:47:21.250Z
+Registry Expiry Date: 2028-01-01T11:47:21.250Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

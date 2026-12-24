@@ -1,14 +1,14 @@
 Domain Name: kasaragodtown.bank.in
 Registry Domain ID: DO_4572bcc6f48e708223cb3dda6215450f-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-09T11:40:37.923Z
+Updated Date: 2026-12-14T11:41:02.410Z
 Creation Date: 2026-01-05T11:24:14.194Z
 Registry Expiry Date: 2028-01-05T11:24:14.194Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: renewPeriod https://icann.org/epp#renewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE KASARAGOD COOPERATIVE TOWN BANK LTD
 Registrant State/Province: KERALA
 Registrant Country: IN

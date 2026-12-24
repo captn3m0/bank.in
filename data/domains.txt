@@ -1552,6 +1552,7 @@ wardhadccb.bank.in
 wardhamanbank.bank.in
 washimurban.bank.in
 wbgb.bank.in
+wbgbmail.bank.in
 wbstcb.bank.in
 wdamnsb.bank.in
 wnsb.bank.in

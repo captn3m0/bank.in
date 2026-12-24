@@ -1,9 +1,9 @@
 Domain Name: guardianbank.bank.in
 Registry Domain ID: DO_50a27e2e172bab35b8ba002d7f3216ca-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:42:22.859Z
+Updated Date: 2026-12-22T12:10:05.295Z
 Creation Date: 2025-12-30T11:36:56.958Z
-Registry Expiry Date: 2026-12-30T11:36:56.958Z
+Registry Expiry Date: 2027-12-30T11:36:56.958Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
