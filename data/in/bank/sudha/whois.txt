@@ -1,14 +1,14 @@
 Domain Name: sudha.bank.in
 Registry Domain ID: DO_a536430fbdf44dd10063a2749448e152-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-30T11:47:33.913Z
+Updated Date: 2026-12-14T11:48:01.854Z
 Creation Date: 2025-10-30T11:47:24.742Z
 Registry Expiry Date: 2027-10-30T11:47:24.742Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SUDHA CO OPERATIVE URBAN BANK LTD
 Registrant State/Province: TELANGANA
 Registrant Country: IN

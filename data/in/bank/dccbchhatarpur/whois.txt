@@ -1,7 +1,7 @@
 Domain Name: dccbchhatarpur.bank.in
 Registry Domain ID: DO_5113f1de6807053f71e284f71cd44595-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-10T11:09:10.376Z
+Updated Date: 2026-12-22T06:57:29.965Z
 Creation Date: 2025-11-10T11:08:27.318Z
 Registry Expiry Date: 2027-11-10T11:08:27.318Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)

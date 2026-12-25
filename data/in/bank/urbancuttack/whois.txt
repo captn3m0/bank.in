@@ -1,14 +1,14 @@
 Domain Name: urbancuttack.bank.in
 Registry Domain ID: DO_738b4729b79dcc0c1a1a591c353b9f8c-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T06:33:47.830Z
+Updated Date: 2026-12-23T09:57:03.186Z
 Creation Date: 2026-01-15T09:03:46.462Z
-Registry Expiry Date: 2027-01-15T09:03:46.462Z
+Registry Expiry Date: 2028-01-15T09:03:46.462Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE URBAN COOPERATIVE BANK LTD
 Registrant State/Province: ODISHA
 Registrant Country: IN

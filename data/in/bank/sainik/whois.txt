@@ -1,14 +1,14 @@
 Domain Name: sainik.bank.in
 Registry Domain ID: DO_b72e0807bbd9318b7d8cbcca15b79e43-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-30T10:33:33.903Z
+Updated Date: 2026-12-14T10:34:02.070Z
 Creation Date: 2025-10-30T10:33:00.682Z
 Registry Expiry Date: 2027-10-30T10:33:00.682Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: COL RD NIKAM SAINIK SAHAKARI BANK LTD
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

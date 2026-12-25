@@ -1,0 +1,18 @@
+Domain Name: wbgbmail.bank.in
+Registry Domain ID: DO_59080f349277f1125942acd76c5e50e3-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-22T12:15:05.210Z
+Creation Date: 2026-12-17T12:14:17.794Z
+Registry Expiry Date: 2027-12-17T12:14:17.794Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: WEST BENGAL GRAMIN BANK
+Registrant State/Province: WEST BENGAL
+Registrant Country: IN
+Name Server: ns1.wbgbmail.bank.in
+Name Server: ns2.wbgbmail.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf
