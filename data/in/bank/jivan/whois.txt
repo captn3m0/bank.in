@@ -1,14 +1,14 @@
 Domain Name: jivan.bank.in
 Registry Domain ID: DO_a5eb41d11488225b0ee2f63f80eaaf61-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T09:50:42.202Z
+Updated Date: 2026-12-23T09:16:25.994Z
 Creation Date: 2026-01-05T06:23:14.141Z
-Registry Expiry Date: 2027-01-05T06:23:14.141Z
+Registry Expiry Date: 2028-01-05T06:23:14.141Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: JIVAN COMMERCIAL CO OPERATIVE BANK
 Registrant State/Province: GUJARAT
 Registrant Country: IN

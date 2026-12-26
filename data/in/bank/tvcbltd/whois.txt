@@ -1,14 +1,14 @@
 Domain Name: tvcbltd.bank.in
 Registry Domain ID: DO_bab66bc50933b76165d5a66111f7b0fe-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T04:56:42.811Z
+Updated Date: 2026-12-22T12:12:13.389Z
 Creation Date: 2026-01-22T10:33:35.205Z
-Registry Expiry Date: 2027-01-22T10:33:35.205Z
+Registry Expiry Date: 2030-01-22T10:33:35.205Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: TUMKUR VEERASHAIVA CO OPERATIVE BANK LTD
 Registrant State/Province: KARNATAKA
 Registrant Country: IN

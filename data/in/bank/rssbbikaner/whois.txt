@@ -1,9 +1,9 @@
 Domain Name: rssbbikaner.bank.in
 Registry Domain ID: DO_a62185118a8cc6041497cd7db2e7d6ef-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T11:00:26.872Z
+Updated Date: 2026-12-19T10:04:05.162Z
 Creation Date: 2025-12-30T10:07:24.668Z
-Registry Expiry Date: 2026-12-30T10:07:24.668Z
+Registry Expiry Date: 2027-12-30T10:07:24.668Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

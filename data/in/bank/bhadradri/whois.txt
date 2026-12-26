@@ -1,14 +1,14 @@
 Domain Name: bhadradri.bank.in
 Registry Domain ID: DO_737969ec454f46431435eb13bf46003c-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T04:26:06.400Z
+Updated Date: 2026-12-23T10:25:01.070Z
 Creation Date: 2026-01-22T11:31:05.200Z
-Registry Expiry Date: 2027-01-22T11:31:05.200Z
+Registry Expiry Date: 2028-01-22T11:31:05.200Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: BHADRADRI CO OPERATIVE URBAN BANK LIMITED
 Registrant State/Province: TELANGANA
 Registrant Country: IN

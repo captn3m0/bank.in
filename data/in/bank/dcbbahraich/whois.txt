@@ -1,14 +1,14 @@
 Domain Name: dcbbahraich.bank.in
 Registry Domain ID: DO_e513712b131159721351922407b85443-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-10T12:03:56.467Z
+Updated Date: 2026-12-22T11:05:05.164Z
 Creation Date: 2025-12-22T11:04:42.845Z
-Registry Expiry Date: 2026-12-22T11:04:42.845Z
+Registry Expiry Date: 2027-12-22T11:04:42.845Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: BAHRAICH DISTRICT COOPERATIVE BANK LTD BAHRAICH
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN

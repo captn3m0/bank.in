@@ -1,14 +1,14 @@
 Domain Name: kalwanmerchant.bank.in
 Registry Domain ID: DO_079d7b99a32949fc196c271b547c33cc-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-15T11:22:07.268Z
+Updated Date: 2026-12-19T12:11:05.169Z
 Creation Date: 2026-12-14T12:10:02.205Z
 Registry Expiry Date: 2027-12-14T12:10:02.205Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: addPeriod https://icann.org/epp#addPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE KALWAN MERCHANT CO-OP.BANK LTD.
 Registrant State/Province: Maharashtra
 Registrant Country: IN

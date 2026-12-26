@@ -1,14 +1,14 @@
 Domain Name: dccbpanna.bank.in
 Registry Domain ID: DO_a0ae45de7b1c73cd55e5eff142675b23-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-06T12:28:10.361Z
+Updated Date: 2026-12-21T12:29:05.171Z
 Creation Date: 2025-11-06T12:27:33.544Z
 Registry Expiry Date: 2027-11-06T12:27:33.544Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT PANNA
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN
