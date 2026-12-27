@@ -1,14 +1,14 @@
 Domain Name: janata.bank.in
 Registry Domain ID: DO_cbd1bb50ef7a6e136bbf9bc82632ac8b-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T13:18:47.817Z
+Updated Date: 2026-12-22T07:09:55.831Z
 Creation Date: 2026-01-30T07:24:14.948Z
-Registry Expiry Date: 2027-01-30T07:24:14.948Z
+Registry Expiry Date: 2028-01-30T07:24:14.948Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: JANATA SAHAKARI BANK LTD AMRAVATI
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

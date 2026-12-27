@@ -1,14 +1,14 @@
 Domain Name: vdns.bank.in
 Registry Domain ID: DO_ce779d7033b418841eabab22a129c105-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T08:44:29.547Z
+Updated Date: 2026-12-24T11:30:46.018Z
 Creation Date: 2026-02-23T11:47:49.804Z
-Registry Expiry Date: 2027-02-23T11:47:49.804Z
+Registry Expiry Date: 2028-02-23T11:47:49.804Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: VIKRAMADITYA NAGARIK SAHAKARI BANK
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

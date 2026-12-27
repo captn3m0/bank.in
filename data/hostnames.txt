@@ -1879,6 +1879,7 @@ careers.idfcfirst.bank.in
 careers.karurvysya.bank.in
 careers.ktk.bank.in
 careers.ktkuat.bank.in
+careers.tmb.bank.in
 careeruat.icici.bank.in
 casabranch.unionbankofindia.bank.in
 casemanagement-ops-plaza.etoll-prod.idfcfirst.bank.in
@@ -2568,6 +2569,7 @@ comservice.indusind.bank.in
 concurrentauditor.centralbank.bank.in
 connect.bharatbank.bank.in
 connect.hdfc.bank.in
+connect.hdfcuat.bank.in
 connect.idfcfirst.bank.in
 connect.iob.bank.in
 connect.karnatakagb.bank.in
@@ -3975,6 +3977,7 @@ docv1qa.insurance.idfcfirst.bank.in
 dohabank.bank.in
 doku.stg.ecomm.deutsche.bank.in
 doorstepbanking.icici.bank.in
+dormant.rcms.bank.in
 downtime.hdfc.bank.in
 dpapi.equitas.bank.in
 dpapiuat.equitasuat.bank.in
@@ -4755,6 +4758,7 @@ fastaguat.auuat.bank.in
 fastaguat.centralbank.bank.in
 fastaguat.federal.bank.in
 fastaguat.indusind.bank.in
+fasttrackloan.ujjivansfb.bank.in
 fasttrckloan.ujjivansfb.bank.in
 fatehabaddccb.bank.in
 fatehgarhccb.bank.in
@@ -5776,6 +5780,7 @@ ib.kvbuat.bank.in
 ib.maheshbankpune.bank.in
 ib.nns.bank.in
 ib.shinhanbankindia.bank.in
+ib.sundarlalsawji.bank.in
 ib.suryoday.bank.in
 ib.tmbonline.bank.in
 ib1.kvbuat.bank.in
@@ -6975,6 +6980,7 @@ loansmb.centralbank.bank.in
 loansmc.centralbank.bank.in
 loansoffersmbuat.kotakuat.bank.in
 loantrack.ujjivansfb.bank.in
+loantrack.ujjivansfb.bank.inwww.ujjivansfb.bank.in
 loantracker.axis.bank.in
 locate.au.bank.in
 locate.equitas.bank.in
@@ -7646,6 +7652,7 @@ mardiscpr.dwhmartr.sbi.bank.in
 marfw.pucb.pioneer.bank.in
 markandeybank.bank.in
 marketing.centralbank.bank.in
+marketing.psb.bank.in
 marketing.punjabandsind.bank.in
 marketplace-partner.jiopayments.bank.in
 marketplace.axis.bank.in

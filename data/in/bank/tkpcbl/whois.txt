@@ -1,9 +1,9 @@
 Domain Name: tkpcbl.bank.in
 Registry Domain ID: DO_9148bee2243bdfd8a250c91b4ae2129a-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:27:31.451Z
+Updated Date: 2026-12-22T12:09:05.225Z
 Creation Date: 2026-01-01T08:36:42.393Z
-Registry Expiry Date: 2027-01-01T08:36:42.393Z
+Registry Expiry Date: 2028-01-01T08:36:42.393Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

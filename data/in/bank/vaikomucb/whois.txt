@@ -1,9 +1,9 @@
 Domain Name: vaikomucb.bank.in
 Registry Domain ID: DO_b01485a580a78b111dd17ed50f631a20-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T06:16:51.697Z
+Updated Date: 2026-12-23T07:27:05.044Z
 Creation Date: 2026-01-19T11:30:53.413Z
-Registry Expiry Date: 2027-01-19T11:30:53.413Z
+Registry Expiry Date: 2028-01-19T11:30:53.413Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

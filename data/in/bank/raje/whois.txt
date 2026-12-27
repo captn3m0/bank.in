@@ -1,14 +1,14 @@
 Domain Name: raje.bank.in
 Registry Domain ID: DO_fe9f6f6c13e89d02a14cf54e0d237f53-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T11:17:33.922Z
+Updated Date: 2026-12-24T11:21:54.641Z
 Creation Date: 2025-12-29T12:12:00.317Z
-Registry Expiry Date: 2026-12-29T12:12:00.317Z
+Registry Expiry Date: 2027-12-29T12:12:00.317Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: RAJE VIKRAMSINH GHATGE CO OP BANK LTD KAGAL
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

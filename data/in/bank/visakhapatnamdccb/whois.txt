@@ -1,14 +1,14 @@
 Domain Name: visakhapatnamdccb.bank.in
 Registry Domain ID: DO_33b544acaf18170443c8331012660334-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-10-31T07:20:10.021Z
+Updated Date: 2026-12-15T07:21:01.938Z
 Creation Date: 2025-10-31T07:19:25.852Z
 Registry Expiry Date: 2027-10-31T07:19:25.852Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE DISTRICT COOPERATIVE CENTRAL BANK LTD VISAKHAPATNAM
 Registrant State/Province: ANDHRA PRADESH
 Registrant Country: IN

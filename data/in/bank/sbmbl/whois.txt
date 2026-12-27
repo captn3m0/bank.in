@@ -1,9 +1,9 @@
 Domain Name: sbmbl.bank.in
 Registry Domain ID: DO_567ceb0fdb594e728331e446a221fb09-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-10T13:12:53.975Z
+Updated Date: 2026-12-19T12:07:05.184Z
 Creation Date: 2026-01-20T11:04:00.004Z
-Registry Expiry Date: 2027-01-20T11:04:00.004Z
+Registry Expiry Date: 2028-01-20T11:04:00.004Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
