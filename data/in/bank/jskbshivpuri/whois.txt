@@ -1,14 +1,14 @@
 Domain Name: jskbshivpuri.bank.in
 Registry Domain ID: DO_f74f87e102b06a01440372db693048e9-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-06T09:12:10.376Z
+Updated Date: 2026-12-21T09:13:05.104Z
 Creation Date: 2025-11-06T09:11:46.936Z
 Registry Expiry Date: 2027-11-06T09:11:46.936Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT SHIVPURI
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

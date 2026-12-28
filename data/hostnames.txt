@@ -7339,6 +7339,7 @@ mail.jana.bank.in
 mail.janalaxmi.bank.in
 mail.jdcc.bank.in
 mail.jgb.bank.in
+mail.jijaubank.bank.in
 mail.jinddccb.bank.in
 mail.jivan.bank.in
 mail.jjsbl.bank.in
@@ -8775,6 +8776,7 @@ ns2.ratnagiridccb.bank.in
 ns2.roparccb.bank.in
 ns2.shreebasaveshwar.bank.in
 ns2.shrisiddeshwar.bank.in
+ns2.sibuat.bank.in
 ns2.srsbankindi.bank.in
 ns2.taicobank.bank.in
 ns2.tbsbl.bank.in
@@ -10310,6 +10312,7 @@ sbi.bank.in
 sbiacs.sbi.bank.in
 sbiauthenticator.sbi.bank.in
 sbiauthenticator.sbiuat.bank.in
+sbicollect.sbi.bank.in
 sbiepay.sbi.bank.in
 sbiepay.sbiuat.bank.in
 sbiuat.bank.in
@@ -10528,6 +10531,7 @@ setu.nsdlpayments.bank.in
 setuuataws.axis.bank.in
 sevalia.bank.in
 sevenhills.bank.in
+sevenhillsbank.com.sevenhills.bank.in
 sewa.bank.in
 sf-prod.kotak811.bank.in
 sf-qa.kotak811.bank.in
@@ -12822,6 +12826,7 @@ webmail.jalandharccb.bank.in
 webmail.jalnadcc.bank.in
 webmail.janalaxmi.bank.in
 webmail.jgb.bank.in
+webmail.jijaubank.bank.in
 webmail.jinddccb.bank.in
 webmail.jrgbank.bank.in
 webmail.jskbdatia.bank.in
@@ -16963,6 +16968,7 @@ www.servicevirtualization5.icici.bank.in
 www.setu.nsdlpayments.bank.in
 www.sevalia.bank.in
 www.sevenhills.bank.in
+www.sevenhillsbank.com.sevenhills.bank.in
 www.sewa.bank.in
 www.sfaws.kong.kotakuat.bank.in
 www.sfg.federal.bank.in

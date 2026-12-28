@@ -2364,7 +2364,6 @@ demo.burdwanccb.bank.in
 demo.dbdc.deutsche.bank.in
 demo.dharati.bank.in
 demo.ftp.dbdc.deutsche.bank.in
-demo.niphadurban.bank.in
 demo.panipatdccb.bank.in
 demo.parbhanidccb.bank.in
 demofastag.hdfcuat.bank.in
@@ -4983,6 +4982,7 @@ mail.jalandharccb.bank.in
 mail.jana.bank.in
 mail.janalaxmi.bank.in
 mail.jdcc.bank.in
+mail.jijaubank.bank.in
 mail.jinddccb.bank.in
 mail.jivan.bank.in
 mail.jjsbl.bank.in
@@ -5894,7 +5894,6 @@ nimblemobuat.equitasuat.bank.in
 nimbus-cdcbcc.au.bank.in
 nimbus-credit-card.au.bank.in
 nimbus.cardshub.indusind.bank.in
-niphadurban.bank.in
 nirmalurban.bank.in
 nishigandha.bank.in
 nivesh-mf.api.axis.bank.in
@@ -6720,7 +6719,6 @@ pucb.bank.in
 pulse.pnbuat.bank.in
 pulsehub.hdfc.bank.in
 pulsexapi.capital.bank.in
-punemerchants.bank.in
 punepeoples.bank.in
 punesahakari.bank.in
 puneurban.bank.in
@@ -7159,7 +7157,6 @@ sbiepay.sbiuat.bank.in
 sbiunipay.sbi.bank.in
 sbiunipay.sbiuat.bank.in
 sbk.bank.in
-sbl.bank.in
 sbm.bank.in
 sbmbl.bank.in
 sbmconnectonfx.sbm.bank.in
@@ -7264,7 +7261,6 @@ server.enfrcb.bank.in
 server.ggb.bank.in
 server.ktccb.bank.in
 server.pscb.bank.in
-server.punemerchants.bank.in
 server.roparccb.bank.in
 server.sadalgaurban.bank.in
 server.smbt.bank.in
@@ -7312,6 +7308,7 @@ settlement.southindianbank.bank.in
 setuuataws.axis.bank.in
 sevalia.bank.in
 sevenhills.bank.in
+sevenhillsbank.com.sevenhills.bank.in
 sewa.bank.in
 sf-prod.kotak811.bank.in
 sf-qa.kotak811.bank.in
@@ -8899,6 +8896,7 @@ webmail.cuddaloredccb.bank.in
 webmail.dapoliurban.bank.in
 webmail.dcbayodhya.bank.in
 webmail.dcbfarrukhabad.bank.in
+webmail.dcbmathura.bank.in
 webmail.dcbpithoragarh.bank.in
 webmail.dcbtehri.bank.in
 webmail.dcbvaranasi.bank.in
@@ -8932,6 +8930,7 @@ webmail.innespeta.bank.in
 webmail.jalandharccb.bank.in
 webmail.jalnadcc.bank.in
 webmail.janalaxmi.bank.in
+webmail.jijaubank.bank.in
 webmail.jrgbank.bank.in
 webmail.jskbdatia.bank.in
 webmail.karadurban.bank.in
@@ -9975,7 +9974,6 @@ www.psc.bank.in
 www.pscb.bank.in
 www.pscbl.bank.in
 www.pucb.bank.in
-www.punemerchants.bank.in
 www.punepeoples.bank.in
 www.punesahakari.bank.in
 www.punjabandsind.bank.in
@@ -10076,10 +10074,10 @@ www.secunderabad.bank.in
 www.securemail.dhusbn.bank.in
 www.seethabank.bank.in
 www.seqrite.nns.bank.in
-www.server.punemerchants.bank.in
 www.server1.karnatakagb.bank.in
 www.sevalia.bank.in
 www.sevenhills.bank.in
+www.sevenhillsbank.com.sevenhills.bank.in
 www.sewa.bank.in
 www.sgc.bank.in
 www.sgmarkets.bank.in

@@ -1,14 +1,14 @@
 Domain Name: nmc.bank.in
 Registry Domain ID: DO_b41094c245f78fe77161d54f44218258-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-10T11:48:09.866Z
+Updated Date: 2026-12-22T11:40:05.127Z
 Creation Date: 2025-12-22T11:39:18.072Z
-Registry Expiry Date: 2026-12-22T11:39:18.072Z
+Registry Expiry Date: 2027-12-22T11:39:18.072Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: THE NANDED MERCHANTS CO OP BANK LTD
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN
