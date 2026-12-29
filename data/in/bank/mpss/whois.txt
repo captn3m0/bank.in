@@ -1,14 +1,14 @@
 Domain Name: mpss.bank.in
 Registry Domain ID: DO_9faf75dc2f73a049aa4deedfd731f05b-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:51:44.266Z
+Updated Date: 2026-12-28T08:30:54.122Z
 Creation Date: 2025-12-30T10:23:59.142Z
-Registry Expiry Date: 2026-12-30T10:23:59.142Z
+Registry Expiry Date: 2027-12-30T10:23:59.142Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: MANVI PATTANA SOUHARDA SAHAKARI BANK NI
 Registrant State/Province: KARNATAKA
 Registrant Country: IN

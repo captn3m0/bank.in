@@ -1,9 +1,9 @@
 Domain Name: naucb.bank.in
 Registry Domain ID: DO_40c372f6c29c887a32095d7f14ea5958-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T11:34:01.254Z
+Updated Date: 2026-12-28T09:18:05.229Z
 Creation Date: 2025-12-26T09:55:54.656Z
-Registry Expiry Date: 2026-12-26T09:55:54.656Z
+Registry Expiry Date: 2027-12-26T09:55:54.656Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
@@ -12,7 +12,7 @@ Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE NEW AGRA URBAN COOPERATIVE BANK LTD
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN
-Name Server: ns01.naucb.bank.in
-Name Server: ns02.naucb.bank.in
+Name Server: ns1.naucb.bank.in
+Name Server: ns2.naucb.bank.in
 DNSSEC: signedDelegation
 URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

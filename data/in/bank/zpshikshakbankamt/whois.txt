@@ -1,9 +1,9 @@
 Domain Name: zpshikshakbankamt.bank.in
 Registry Domain ID: DO_e606a3ac731c5fc21041d83f4629dcdc-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-10T10:09:15.779Z
+Updated Date: 2026-12-26T10:27:05.116Z
 Creation Date: 2025-12-26T09:06:38.727Z
-Registry Expiry Date: 2026-12-26T09:06:38.727Z
+Registry Expiry Date: 2027-12-26T09:06:38.727Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

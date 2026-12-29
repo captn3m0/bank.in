@@ -1,14 +1,14 @@
 Domain Name: mmsvs.bank.in
 Registry Domain ID: DO_689fc964c3201a88ab977cea653c563d-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-06T05:26:10.764Z
+Updated Date: 2026-12-21T05:27:05.125Z
 Creation Date: 2025-11-06T05:25:44.929Z
 Registry Expiry Date: 2027-11-06T05:25:44.929Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: THE MUMBAI MAHANAGARPALIKA SHIKSHAN VIBHAG SAHAKARI BANK LTD
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

@@ -1,9 +1,9 @@
 Domain Name: rajadhani.bank.in
 Registry Domain ID: DO_ac73f7eeb224c30d494748ade80f5756-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T05:56:52.845Z
+Updated Date: 2026-12-28T10:52:05.383Z
 Creation Date: 2026-01-20T11:49:38.778Z
-Registry Expiry Date: 2027-01-20T11:49:38.778Z
+Registry Expiry Date: 2028-01-20T11:49:38.778Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
