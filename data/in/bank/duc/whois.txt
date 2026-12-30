@@ -1,9 +1,9 @@
 Domain Name: duc.bank.in
 Registry Domain ID: DO_e011b52ac47fa0cb1b9003bb9217f641-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T11:30:20.813Z
+Updated Date: 2026-12-28T10:28:05.264Z
 Creation Date: 2025-12-26T10:35:47.273Z
-Registry Expiry Date: 2026-12-26T10:35:47.273Z
+Registry Expiry Date: 2027-12-26T10:35:47.273Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in

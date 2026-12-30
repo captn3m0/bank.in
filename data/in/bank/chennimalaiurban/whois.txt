@@ -1,0 +1,18 @@
+Domain Name: chennimalaiurban.bank.in
+Registry Domain ID: DO_2f1b5b7826e6da53ea77ff1d88e21ad5-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-27T12:11:05.213Z
+Creation Date: 2026-12-22T12:10:44.222Z
+Registry Expiry Date: 2027-12-22T12:10:44.222Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE CHENNIMALAI CO-OP.URBAN BANK LTD.
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.chennimalaiurban.bank.in
+Name Server: ns2.chennimalaiurban.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

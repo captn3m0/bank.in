@@ -1,0 +1,18 @@
+Domain Name: papanasamcub.bank.in
+Registry Domain ID: DO_621b2d0502a8f7330a536a981301b3d2-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-23T06:57:04.986Z
+Creation Date: 2026-12-18T06:56:24.293Z
+Registry Expiry Date: 2027-12-18T06:56:24.293Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE PAPANASAM CO-OPERATIVE URBAN BANK LIMITED
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.papanasamcub.bank.in
+Name Server: ns2.papanasamcub.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

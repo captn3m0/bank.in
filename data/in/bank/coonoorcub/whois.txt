@@ -1,0 +1,18 @@
+Domain Name: coonoorcub.bank.in
+Registry Domain ID: DO_5db398bbb6579114b0b1e85a05520dcb-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-15T08:35:50.586Z
+Creation Date: 2026-09-28T11:00:11.497Z
+Registry Expiry Date: 2027-09-28T11:00:11.497Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: COONOOR CO-OPERATIVE URBAN BANK LTD
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.coonoorcub.bank.in
+Name Server: ns2.coonoorcub.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

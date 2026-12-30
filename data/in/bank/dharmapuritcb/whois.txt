@@ -1,0 +1,18 @@
+Domain Name: dharmapuritcb.bank.in
+Registry Domain ID: DO_12f227e0245b421d112640b20c3f1634-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-11-10T07:10:15.578Z
+Creation Date: 2026-10-08T09:30:17.531Z
+Registry Expiry Date: 2027-10-08T09:30:17.531Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THEDHARMAPURICO-OPERATIVETOWNBANKLTD
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.dharmapuritcb.bank.in
+Name Server: ns2.dharmapuritcb.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

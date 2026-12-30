@@ -1,14 +1,14 @@
 Domain Name: lkub.bank.in
 Registry Domain ID: DO_d7e69dbeda10c26a592c7f9e65453940-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-21T11:10:26.018Z
+Updated Date: 2026-12-26T11:11:05.163Z
 Creation Date: 2026-12-21T11:10:24.583Z
 Registry Expiry Date: 2027-12-21T11:10:24.583Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: addPeriod https://icann.org/epp#addPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SHRI LAXMIKRUPA URBAN CO OPERATIVE BANK LTD PUNE
 Registrant State/Province: Maharashtra
 Registrant Country: IN

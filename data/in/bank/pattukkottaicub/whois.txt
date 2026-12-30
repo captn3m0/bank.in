@@ -1,0 +1,18 @@
+Domain Name: pattukkottaicub.bank.in
+Registry Domain ID: DO_dad416f4e1af1798e9bfd24a5dbaf4ad-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-15T12:06:01.995Z
+Creation Date: 2026-12-10T12:05:02.972Z
+Registry Expiry Date: 2027-12-10T12:05:02.972Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: PATTUKKOTTAI COOPERATIVE URBAN BANK LIMITED
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.pattukkottaicub.bank.in
+Name Server: ns2.pattukkottaicub.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

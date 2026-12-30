@@ -1,0 +1,18 @@
+Domain Name: sathycub.bank.in
+Registry Domain ID: DO_b5ca8376c7861233e8705f0542fa684e-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-14T11:51:01.894Z
+Creation Date: 2026-12-09T11:50:25.221Z
+Registry Expiry Date: 2027-12-09T11:50:25.221Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE SATHYAMANGALAM CO-OPERATIVE URBAN BANK LTD., NO 1932
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.sathycub.bank.in
+Name Server: ns2.sathycub.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

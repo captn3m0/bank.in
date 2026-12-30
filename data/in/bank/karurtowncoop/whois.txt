@@ -1,0 +1,18 @@
+Domain Name: karurtowncoop.bank.in
+Registry Domain ID: DO_c367df9ab76f4083fb38b4425a66230a-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-11-12T05:57:33.374Z
+Creation Date: 2026-09-21T13:48:37.963Z
+Registry Expiry Date: 2027-09-21T13:48:37.963Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE KARUR TOWN COOPERATIV BANK LIMITED
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.karurtowncoop.bank.in
+Name Server: ns2.karurtowncoop.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

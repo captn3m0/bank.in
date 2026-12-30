@@ -1,0 +1,18 @@
+Domain Name: tirumangalamcub.bank.in
+Registry Domain ID: DO_fed0531c3c53b7b006a278695a9f8405-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-11-17T09:50:26.546Z
+Creation Date: 2026-10-30T09:42:07.604Z
+Registry Expiry Date: 2027-10-30T09:42:07.604Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: TIRUMANGALAM CO OPERATIVE
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.tirumangalamcub.bank.in
+Name Server: ns2.tirumangalamcub.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

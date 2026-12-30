@@ -1,14 +1,14 @@
 Domain Name: gajanan.bank.in
 Registry Domain ID: DO_b39fdddbafe24179cbf72748be1019b0-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-17T09:57:52.940Z
+Updated Date: 2026-12-29T11:16:05.069Z
 Creation Date: 2025-11-14T11:14:09.552Z
 Registry Expiry Date: 2027-11-14T11:14:09.552Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SHRI GAJANAN LOKSEVA SAHAKARI BANK MARYADIT
 Registrant State/Province: MAHARASHTRA
 Registrant Country: IN

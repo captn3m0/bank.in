@@ -1,0 +1,18 @@
+Domain Name: tindivanamcub.bank.in
+Registry Domain ID: DO_eb8630dc07bedfb4be0936e5292662f9-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-23T06:52:05.233Z
+Creation Date: 2026-12-18T06:51:52.057Z
+Registry Expiry Date: 2027-12-18T06:51:52.057Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE TINDIVANAM COOP OPERA
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.tindivanamcub.bank.in
+Name Server: ns2.tindivanamcub.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

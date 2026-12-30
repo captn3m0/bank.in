@@ -1,7 +1,7 @@
 Domain Name: mahaveerbank.bank.in
 Registry Domain ID: DO_c4ca264eb8848e0d7a1a0a8549364fc7-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-12-16T10:18:01.849Z
+Updated Date: 2026-12-28T08:35:37.267Z
 Creation Date: 2025-12-12T06:49:17.999Z
 Registry Expiry Date: 2027-12-12T06:49:17.999Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)

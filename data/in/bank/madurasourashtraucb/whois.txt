@@ -1,0 +1,18 @@
+Domain Name: madurasourashtraucb.bank.in
+Registry Domain ID: DO_ea237648fa063f1c1d303d5e4b54f90d-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-11-17T09:53:27.023Z
+Creation Date: 2026-10-27T10:18:26.197Z
+Registry Expiry Date: 2027-10-27T10:18:26.197Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: THE MADURA SOURASHTRA CO OP BANK LIMITED
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.madurasourashtraucb.bank.in
+Name Server: ns2.madurasourashtraucb.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

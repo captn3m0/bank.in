@@ -76,7 +76,7 @@ aprb.bank.in,2026-12-13,yes,yes,2025-08-29,no,ARUNACHAL PRADESH RURAL BANK,dedi-
 aprs.bank.in,2026-12-13,yes,yes,2025-11-13,no,ABASAHEB PATIL RENDAL SAHAKARI BANK LTD RENDAL,ns1.aprs.bank.in ns2.aprs.bank.in
 arihant.bank.in,2026-12-13,yes,yes,2025-12-16,no,SHRI ARIHANT CO OPERATIVE BANK LTD,ns1.arihant.bank.in ns2.arihant.bank.in
 arihantucb.bank.in,2026-12-13,yes,yes,2026-08-04,no,ARIHANT URBAN CO-OPERATIVE BANK LIMITED,ns-1252.arihantucb.bank.in ns-1748.arihantucb.bank.in ns-466.arihantucb.bank.in ns-585.arihantucb.bank.in
-ariyalurcub.bank.in,2026-12-29,yes,no,,,,ns1.ariyalurcub.bank.in ns2.ariyalurcub.bank.in
+ariyalurcub.bank.in,2026-12-29,yes,yes,2026-10-26,no,THE ARIYALUR CO-OPERATIVE URBAN BANK LIMITED,ns1.ariyalurcub.bank.in ns2.ariyalurcub.bank.in
 arunachalapexbank.bank.in,2026-12-13,yes,yes,2025-10-08,no,ARUNACHAL PRADESH STATE COOPERATIVE APEX BANK LTD,ns1.arunachalapexbank.bank.in ns2.arunachalapexbank.bank.in
 arvindsahakari.bank.in,2026-12-13,yes,yes,2025-09-30,no,ARVIND SAHAKARI BANK LTD,ns1.arvindsahakari.bank.in ns2.arvindsahakari.bank.in
 aryapuram.bank.in,2026-12-13,yes,yes,2026-05-27,no,THE ARYAPURAM CO OPERATIVE URBAN BANK LIMITED,ns-1434.aryapuram.bank.in ns-2029.aryapuram.bank.in ns-655.aryapuram.bank.in
@@ -182,7 +182,7 @@ bharuchmahila.bank.in,2026-12-13,yes,yes,2025-08-29,no, MAHILA CO OP NAGRIK BANK
 bhatkalurban.bank.in,2026-12-13,yes,yes,2026-03-24,no,THE BHATKAL URBAN COOPERATIVE BANK LTD,ns-1160.bhatkalurban.bank.in ns-82.bhatkalurban.bank.in
 bhavana.bank.in,2026-12-13,yes,yes,2026-07-15,no,THE BHAVANARISHI CO-OPERATIVE URBAN BANK LIMITED,ns01.bhavana.bank.in ns02.bhavana.bank.in
 bhavanibank.bank.in,2026-12-13,yes,yes,2026-04-07,no,BHAVANI URBAN CO OPERATIVE BANK LTD,ns1.bhavanibank.bank.in ns2.bhavanibank.bank.in
-bhavanicub.bank.in,2026-12-29,yes,no,,,,ns1.bhavanicub.bank.in ns2.bhavanicub.bank.in
+bhavanicub.bank.in,2026-12-29,yes,yes,2026-11-02,no,THE BHAVANI KUDAL CO-OPERATIVE URBAN BANK LIMITED,ns1.bhavanicub.bank.in ns2.bhavanicub.bank.in
 bhavnagar.bank.in,2026-12-13,yes,yes,2025-09-04,no,THE BHAVNAGAR DISTRICT CO OPERATIVE BANK LTD,ns1.bhavnagar.bank.in ns2.bhavnagar.bank.in
 bhawanipatnadccb.bank.in,2026-12-13,yes,yes,2025-11-14,no,THE BHAWANIPATNA CENTRAL COOPERATIVE BANK LTD,ns1.bhawanipatnadccb.bank.in ns2.bhawanipatnadccb.bank.in
 bhilwaraccb.bank.in,2026-12-13,yes,yes,2026-01-07,no,THE CENTRAL COOPERATIVE BANK LTD BHILWARA,ns1.bhilwaraccb.bank.in ns2.bhilwaraccb.bank.in
@@ -258,7 +258,7 @@ ccub.bank.in,2026-12-13,yes,yes,2026-04-08,yes,CHERPALCHERI COOPERATIVE URBAN BA
 ccurban.bank.in,2026-12-13,yes,yes,2026-04-06,yes,THE CHANGANACHERRY COOPERATIVE URBAN BANK LIMITED,ns1.ccurban.bank.in ns2.ccurban.bank.in
 cdcc.bank.in,2026-12-13,yes,yes,2025-10-27,no,THE COIMBATORE DISTRICT CENTRAL COOPERATIVE BANK LIMITED,ns1.cdcc.bank.in ns2.cdcc.bank.in
 centralbank.bank.in,2026-12-13,yes,yes,2025-08-08,yes,CENTRAL BANK OF INDIA,ns11.centralbank.bank.in ns12.centralbank.bank.in
-cfcoop.bank.in,2026-12-29,yes,no,,,,cfcoop.cfcoop.bank.in cordite.cfcoop.bank.in
+cfcoop.bank.in,2026-12-29,yes,yes,2026-02-10,no,THE CORDITE FACTORY COOPERATIVE BANK LTD,cfcoop.cfcoop.bank.in cordite.cfcoop.bank.in
 cgapex.bank.in,2026-12-13,yes,yes,2025-10-09,no,CHHATTISGARH RAJYA SAHAKARI BANK MARYADIT,cgapex2.cgapex.bank.in cns6003.cgapex.bank.in cns6004.cgapex.bank.in
 cgb.bank.in,2026-12-13,yes,yes,2025-11-04,yes,CHHATTISGARH RAJYA GRAMIN BANK,ns1.cgb.bank.in ns2.cgb.bank.in ns3.cgb.bank.in
 chaitanya.bank.in,2026-12-13,yes,yes,2026-03-05,no,CHAITANYA MAHILA SAHAKARI BANK NIYAMIT,ns1.chaitanya.bank.in ns2.chaitanya.bank.in
@@ -271,10 +271,10 @@ chandgadurban.bank.in,2026-12-13,yes,yes,2026-02-24,no,THE CHANDGAD URBAN COOP B
 chandrapurdccb.bank.in,2026-12-13,yes,yes,2025-10-24,no,CHANDRAPURA DIST CENTRAL CO OP BANK,ns1.chandrapurdccb.bank.in ns2.chandrapurdccb.bank.in
 charteredsahakari.bank.in,2026-12-13,yes,yes,2025-12-09,no,CHARTERED SAHAKARI BANK,ns1.charteredsahakari.bank.in ns2.charteredsahakari.bank.in
 chennaiccb.bank.in,2026-12-13,yes,yes,2025-10-14,no,CHENNAI CENTRAL CO OPERATIVE BANK LTD,ns1.chennaiccb.bank.in ns2.chennaiccb.bank.in
-chennimalaiurban.bank.in,2026-12-29,yes,no,,,,ns1.chennimalaiurban.bank.in ns2.chennimalaiurban.bank.in
+chennimalaiurban.bank.in,2026-12-29,yes,yes,2026-12-22,no,THE CHENNIMALAI CO-OP.URBAN BANK LTD.,ns1.chennimalaiurban.bank.in ns2.chennimalaiurban.bank.in
 chhaninagrik.bank.in,2026-12-13,yes,yes,2025-10-13,no,SHREE CHHANI NAGRIK SAHKARI BANK LTD,ns1.chhaninagrik.bank.in ns2.chhaninagrik.bank.in
 chiasolapursocial.bank.in,2026-12-13,no,no,,,,
-chidambaramcub.bank.in,2026-12-29,yes,no,,,,ns1.chidambaramcub.bank.in ns2.chidambaramcub.bank.in
+chidambaramcub.bank.in,2026-12-29,yes,yes,2026-11-09,no,THE CHIDAMBARAM COOP URB,ns1.chidambaramcub.bank.in ns2.chidambaramcub.bank.in
 chikkamagalurudcc.bank.in,2026-12-13,yes,yes,2025-10-31,no,THE CHIKMAGLUR DISTRICT CO OPERATIVE CENTRAL BANK LTD,ns1.chikkamagalurudcc.bank.in ns2.chikkamagalurudcc.bank.in
 chikmagalurupattana.bank.in,2026-12-13,yes,yes,2026-07-30,no,CHIKMAGALUR PATTANA SAHAKARA BANKNIYAMTTHA,ns1.chikmagalurupattana.bank.in ns2.chikmagalurupattana.bank.in
 chiplunurbanbank.bank.in,2026-12-13,yes,yes,2025-11-26,yes,THE CHIPLUN URBAN CO-OPERATIVE BANK,ns1.chiplunurbanbank.bank.in ns2.chiplunurbanbank.bank.in
@@ -297,7 +297,7 @@ coastel.bank.in,2026-12-13,yes,yes,2026-11-06,no,COASTAL LOCAL AREA BANK LIMITED
 cobmahesana.bank.in,2026-12-13,yes,yes,2025-08-28,yes,THE COOP BANK OF MEHSANA LTD,ns1.cobmahesana.bank.in ns2.cobmahesana.bank.in
 cocobankjamnagar.bank.in,2026-12-13,yes,yes,2025-11-21,no,THE COMMERCIAL CO OPERATIVE BANK LTD,ns1.cocobankjamnagar.bank.in ns2.cocobankjamnagar.bank.in
 comko.bank.in,2026-12-15,no,no,,,,
-coonoorcub.bank.in,2026-12-29,yes,no,,,,ns1.coonoorcub.bank.in ns2.coonoorcub.bank.in
+coonoorcub.bank.in,2026-12-29,yes,yes,2026-09-28,no,COONOOR CO-OPERATIVE URBAN BANK LTD,ns1.coonoorcub.bank.in ns2.coonoorcub.bank.in
 coopbanknsr.bank.in,2026-12-13,yes,yes,2026-01-16,no,THE NAWANSHAHR CENTRAL COOPERATIVE BANK LTD,ns1.coopbanknsr.bank.in ns2.coopbanknsr.bank.in
 cosmos.bank.in,2026-12-13,yes,yes,2025-09-30,yes,THE COSMOS CO OPEARATIVE BANK LIMITED,ns1.cosmos.bank.in ns2.cosmos.bank.in ns3.cosmos.bank.in ns4.cosmos.bank.in ns5.cosmos.bank.in ns6.cosmos.bank.in
 cpturban.bank.in,2026-12-13,yes,yes,2026-12-04,no,THE CHENGALPATTU CO OP URBAN BANK LIMITED,ns1.cpturban.bank.in ns2.cpturban.bank.in
@@ -427,7 +427,7 @@ dharashivdcc.bank.in,2026-12-13,yes,yes,2026-08-25,no,THE OSMANABAD DIST CENTRAL
 dharati.bank.in,2026-12-13,yes,yes,2026-01-19,no,SHREE DHARATI CO OPERATIVE BANK LTD,ns1.dharati.bank.in ns2.dharati.bank.in
 dharmaj.bank.in,2026-12-13,yes,yes,2025-12-30,no,THE DHARMAJ PEOPLES COOPERATIVE BANK LTD,ns1.dharmaj.bank.in ns2.dharmaj.bank.in
 dharmapuridccb.bank.in,2026-12-13,yes,yes,2025-10-23,no,THE DHARMAPURI DISTRICT CENTRAL COOPERATIVE BANK LTD,ns1.dharmapuridccb.bank.in ns2.dharmapuridccb.bank.in
-dharmapuritcb.bank.in,2026-12-29,yes,no,,,,ns1.dharmapuritcb.bank.in ns2.dharmapuritcb.bank.in
+dharmapuritcb.bank.in,2026-12-29,yes,yes,2026-10-08,no,THEDHARMAPURICO-OPERATIVETOWNBANKLTD,ns1.dharmapuritcb.bank.in ns2.dharmapuritcb.bank.in
 dharmavaram.bank.in,2026-12-13,yes,yes,2025-10-21,yes,THE DHARMAVARAM COOPERATIVE TOWN BANK LTD,ns01.dharmavaram.bank.in ns02.dharmavaram.bank.in
 dhusbn.bank.in,2026-12-13,yes,yes,2026-01-22,no,THE DAVANGERE HARIHAR URBAN SAHAKARA BANK NIYAMITHA,ns1.dhusbn.bank.in ns2.dhusbn.bank.in
 dilipbank.bank.in,2026-12-13,yes,yes,2026-06-10,no,DILIP URBAN CO OPERATIVE BANK LIMITED,sns00007.dilipbank.bank.in sns00008.dilipbank.bank.in
@@ -456,7 +456,7 @@ enfrcb.bank.in,2026-12-13,yes,yes,2026-03-05,no,EASTERN AND NORTH EAST FRONTIER 
 equitas.bank.in,2026-12-13,yes,yes,2025-10-09,yes,EQUITAS SMALL FINANCE BANK LIMITED,ns1.equitas.bank.in ns2.equitas.bank.in ns3.equitas.bank.in
 equitasuat.bank.in,2026-12-13,yes,yes,2025-09-08,yes,EQUITAS SMALL FINANCE BANK LIMITED,ns1.equitasuat.bank.in ns2.equitasuat.bank.in
 erecb.bank.in,2026-12-13,yes,yes,2025-10-10,no,THE EASTERN RAILWAY EMPLOYEES COOPERATIVE BANK LTD,ns1.erecb.bank.in ns2.erecb.bank.in
-erodecub.bank.in,2026-12-29,yes,no,,,,ns1.erodecub.bank.in ns2.erodecub.bank.in
+erodecub.bank.in,2026-12-29,yes,yes,2026-10-29,no,"THE ERODE CO-OPERATIVE URBAN BANK LTD.,",ns1.erodecub.bank.in ns2.erodecub.bank.in
 erodedccb.bank.in,2026-12-13,yes,yes,2025-10-06,no,THE ERODE DISTRICT CENTRAL CO OPERATIVE BANK LTD,ns1.erodedccb.bank.in ns2.erodedccb.bank.in
 esaf.bank.in,2026-12-13,yes,yes,2025-09-10,no,ESAF SMALL FINANCE BANK,ns-1272.esaf.bank.in ns-1723.esaf.bank.in ns-474.esaf.bank.in ns-532.esaf.bank.in
 esafuat.bank.in,2026-12-13,yes,yes,2025-07-21,yes,ESAF SMALL FINANCE BANK,ns-1205.esafuat.bank.in ns-1960.esafuat.bank.in ns-380.esafuat.bank.in ns-928.esafuat.bank.in
@@ -705,6 +705,7 @@ kalyanjanata.bank.in,2026-12-13,yes,yes,2025-09-03,yes,THE KALYAN JANATA SAHAKAR
 kalyanjanatanet.bank.in,2026-12-13,yes,yes,2025-09-23,yes,THE KALYAN JANATA SAHAKARI BANK LTD,ns-1257.kalyanjanatanet.bank.in ns-616.kalyanjanatanet.bank.in
 kalyanjanatauat.bank.in,2026-12-13,yes,yes,2025-07-17,yes,THE KALYAN JANATA SAHAKARI BANK LTD,ns-1262.kalyanjanatauat.bank.in ns-30.kalyanjanatauat.bank.in
 kamalabank.bank.in,2026-12-13,yes,yes,2026-08-03,no,KAMALA CO OPERATIVE BANK LTD SOLAPUR,ns3.kamalabank.bank.in ns4.kamalabank.bank.in
+kamalambika.bank.in,2026-12-30,yes,no,,,,ns1.kamalambika.bank.in ns2.kamalambika.bank.in ns3.kamalambika.bank.in ns4.kamalambika.bank.in
 kamco.bank.in,2026-12-13,yes,yes,2025-08-08,no,KASHMIR MERCANTILE CO-OPERATIVE BANK LTD.,ns1.kamco.bank.in ns2.kamco.bank.in
 kanaradcc.bank.in,2026-12-13,yes,yes,2025-09-09,no,THE KANARA DISTRICT CENTRAL COOPERATIVE BANK LIMITED,ns1.kanaradcc.bank.in ns2.kanaradcc.bank.in
 kangra.bank.in,2026-12-13,yes,yes,2025-11-03,no,THE KANGRA COOPERATIVE BANK LTD,ns1.kangra.bank.in ns2.kangra.bank.in
@@ -723,7 +724,7 @@ karnatakabank.bank.in,2026-12-13,yes,yes,2025-10-06,yes,THE KARNATAKA BANK LTD,n
 karnatakagb.bank.in,2026-12-13,yes,yes,2025-07-25,no,KARNATAKA GRAMEENA BANK,ns1.karnatakagb.bank.in ns2.karnatakagb.bank.in
 karnavati.bank.in,2026-12-13,yes,yes,2025-11-07,no,THE KARNAVATI CO OP BANK LTD,ns1.karnavati.bank.in ns2.karnavati.bank.in
 karunagappallyucb.bank.in,2026-12-13,yes,yes,2025-10-29,no,KARUNAGAPPALLY TALUK URBAN COOPERATIVE BANK LTD,ns1.karunagappallyucb.bank.in ns2.karunagappallyucb.bank.in
-karurtowncoop.bank.in,2026-12-29,yes,no,,,,ns1.karurtowncoop.bank.in ns2.karurtowncoop.bank.in
+karurtowncoop.bank.in,2026-12-29,yes,yes,2026-09-21,no,THE KARUR TOWN COOPERATIV BANK LIMITED,ns1.karurtowncoop.bank.in ns2.karurtowncoop.bank.in
 karurvysya.bank.in,2026-12-13,yes,yes,2025-11-06,yes,THE KARUR VYSYA BANK LIMITED,ns1.karurvysya.bank.in ns2.karurvysya.bank.in
 karurvysyauat.bank.in,2026-12-13,yes,yes,2026-02-13,yes,THE KARUR VYSYA BANK LIMITED,ns1.karurvysyauat.bank.in ns2.karurvysyauat.bank.in
 kasaragodtown.bank.in,2026-12-13,yes,yes,2026-01-05,no,THE KASARAGOD COOPERATIVE TOWN BANK LTD,ns1.kasaragodtown.bank.in ns2.kasaragodtown.bank.in
@@ -760,7 +761,7 @@ kns.bank.in,2026-12-13,yes,yes,2026-04-02,no,THE KURLA NAGARIK SAHAKARI BANK LTD
 knsb.bank.in,2026-12-13,yes,yes,2026-07-30,no,THE KHAMBHAT NAGRIK SAHAKARI BANK LTD.,ns1.knsb.bank.in ns2.knsb.bank.in
 knsbl.bank.in,2026-12-13,yes,yes,2025-09-01,no,THE KALOL NAGARIK SAHAKARI BANK LTD,ns1.knsbl.bank.in ns2.knsbl.bank.in
 kodagudccbank.bank.in,2026-12-13,yes,yes,2025-10-24,no,KODAGU DISTRICT COOPERATIVE CENTRAL BANK LTD,ns1.kodagudccbank.bank.in ns2.kodagudccbank.bank.in
-kodaikanalcub.bank.in,2026-12-29,yes,no,,,,ns1.kodaikanalcub.bank.in ns2.kodaikanalcub.bank.in
+kodaikanalcub.bank.in,2026-12-29,yes,yes,2026-11-09,no,KODAIKANAL CO-OPERATIVE URBAN BANK LTD,ns1.kodaikanalcub.bank.in ns2.kodaikanalcub.bank.in
 kodinarns.bank.in,2026-12-13,yes,yes,2026-01-09,no, THE KODINAR NAGRIK SAHAKA RI BANK LTD,ns1.kodinarns.bank.in ns2.kodinarns.bank.in
 koilkuntlacoop.bank.in,2026-12-13,yes,yes,2025-12-12,yes,KOILKUNTLA CO OPERATIVE BANK LIMITED,ns01.koilkuntlacoop.bank.in ns02.koilkuntlacoop.bank.in
 kokan.bank.in,2026-12-13,yes,yes,2026-01-20,no,KOKAN MERCANTILE CO OPERATIVE BANK LTD,ns1.kokan.bank.in ns2.kokan.bank.in
@@ -798,7 +799,7 @@ kuc.bank.in,2026-12-13,yes,yes,2025-11-06,no,KASHIPUR URBAN COOPERATIVE BANK LTD
 kucb.bank.in,2026-12-13,yes,yes,2025-10-09,no,THE KOLHAPUR URBAN COOP BANK LTD KOLHAPUR,ns1.kucb.bank.in ns2.kucb.bank.in ns3.kucb.bank.in
 kucblho.bank.in,2026-12-13,yes,yes,2026-11-23,yes,THE KALOL URBAN CO OP BANK LTD,ns-1259.kucblho.bank.in ns-1863.kucblho.bank.in ns-224.kucblho.bank.in ns-933.kucblho.bank.in
 kukarwada.bank.in,2026-12-13,yes,yes,2025-10-01,no,THE KUKARWADA NAGRIK SAHAKARI BANK LTD,ns1.kukarwada.bank.in ns2.kukarwada.bank.in
-kulithalaiucb.bank.in,2026-12-29,yes,no,,,,ns1.kulithalaiucb.bank.in ns2.kulithalaiucb.bank.in
+kulithalaiucb.bank.in,2026-12-29,yes,yes,2026-11-10,no,R.37 KULITHALAI  CO-OPERATIVE URBAN BANK LTD,ns1.kulithalaiucb.bank.in ns2.kulithalaiucb.bank.in
 kumaridccb.bank.in,2026-12-13,yes,yes,2025-10-07,no,THE KANYAKUMARI DISTRICT CENTRAL COOPERATIVE BANK LTD,dns.kumaridccb.bank.in dns1.kumaridccb.bank.in
 kumbakonamccb.bank.in,2026-12-13,yes,yes,2025-10-16,no,THE KUMBAKONAM CENTRAL CO OPERATIVE BANK LTD,ns1.kumbakonamccb.bank.in ns2.kumbakonamccb.bank.in
 kumbhikasari.bank.in,2026-12-13,yes,yes,2025-11-24,no,KUMBHI KASARI SAHAKARI BANK LTD KUDITRE,ns1.kumbhikasari.bank.in ns2.kumbhikasari.bank.in
@@ -833,7 +834,7 @@ macobank.bank.in,2026-12-13,yes,yes,2026-06-22,no,MAHARASHTRA MANTRALAYA AND ALL
 madheshwari.bank.in,2026-12-13,yes,yes,2026-10-13,no,MADHESHWARI URBAN DEVELOP MENT CO OP BANK LTD,ns1.madheshwari.bank.in ns2.madheshwari.bank.in
 maduraidccb.bank.in,2026-12-13,yes,yes,2025-10-28,no,THE MADURAI DISTRICT CENTRAL COOPERATIVE BANK LTD,ns1.maduraidccb.bank.in ns2.maduraidccb.bank.in
 madurantakamcub.bank.in,2026-12-13,yes,yes,2026-10-27,no,THE MADURANTAKAM CO OPERATIVE URBAN BANK LIMITED,ns1.madurantakamcub.bank.in ns2.madurantakamcub.bank.in
-madurasourashtraucb.bank.in,2026-12-29,yes,no,,,,ns1.madurasourashtraucb.bank.in ns2.madurasourashtraucb.bank.in
+madurasourashtraucb.bank.in,2026-12-29,yes,yes,2026-10-27,no,THE MADURA SOURASHTRA CO OP BANK LIMITED,ns1.madurasourashtraucb.bank.in ns2.madurasourashtraucb.bank.in
 mahabubnagardccb.bank.in,2026-12-13,yes,yes,2025-10-24,no,THE DISTRICT COOPERATIVE CENTRAL BANK LTD MAHABUBNAGAR,ns1.mahabubnagardccb.bank.in ns2.mahabubnagardccb.bank.in ns3.mahabubnagardccb.bank.in ns4.mahabubnagardccb.bank.in
 mahaconnect.bank.in,2026-12-13,yes,yes,2025-10-16,yes,BANK OF MAHARASHTRA,ns1.mahaconnect.bank.in ns2.mahaconnect.bank.in
 mahagramin.bank.in,2026-12-13,yes,yes,2025-12-03,yes,MAHARASHTRA GRAMIN BANK,ns1.mahagramin.bank.in ns2.mahagramin.bank.in
@@ -891,7 +892,7 @@ meghalayaruralbank.bank.in,2026-12-13,yes,yes,2025-08-19,no,MEGHALAYA RURAL BANK
 meghrajnagarik.bank.in,2026-12-13,yes,yes,2026-01-19,no,THE MEGHRAJ NAGARIK SAHAKARI BANK,ns1.meghrajnagarik.bank.in ns2.meghrajnagarik.bank.in
 megrb.bank.in,2026-12-13,yes,yes,2026-07-31,no,MEGHALAYA RURAL BANK,ns1.megrb.bank.in ns2.megrb.bank.in
 mehsana.bank.in,2026-12-13,yes,yes,2025-10-27,no,THE MEHSANA URBAN CO OP BANK LTD,ns1.mehsana.bank.in ns2.mehsana.bank.in
-melurcub.bank.in,2026-12-29,yes,no,,,,ns1.melurcub.bank.in ns2.melurcub.bank.in
+melurcub.bank.in,2026-12-29,yes,yes,2026-10-06,no,MELUR COOPERATIVE URBAN BANK LIMITED MELUR,ns1.melurcub.bank.in ns2.melurcub.bank.in
 mercantileucb.bank.in,2026-12-13,yes,yes,2026-02-10,no,THE MERCANTILE COOPERATIVE URBAN BANK SECUNDERABAD LTD,ns1.mercantileucb.bank.in ns2.mercantileucb.bank.in
 merchantsbank.bank.in,2026-12-13,yes,yes,2025-12-03,no,THE MERCHANTS SOUHARDA SAHAKARA BANK,ns1.merchantsbank.bank.in ns2.merchantsbank.bank.in
 merchantsliberalbank.bank.in,2026-12-13,yes,yes,2026-08-10,no,THE MERCHANTS LIBERAL CO OPERATIVE BANK,ns1.merchantsliberalbank.bank.in ns2.merchantsliberalbank.bank.in
@@ -1027,7 +1028,7 @@ omalurucb.bank.in,2026-12-13,yes,yes,2026-08-25,no,THE OMALUR URBANCO-OP BANKLIM
 omco.bank.in,2026-12-13,yes,yes,2026-08-03,no,THE OZAR MERCHANT CO OP BANK LTD,ns1.omco.bank.in ns2.omco.bank.in
 padmavathi.bank.in,2026-12-13,yes,yes,2026-02-10,yes,PADMAVATHI CO OPERATIVE URBAN BANK LIMITED,ns01.padmavathi.bank.in ns02.padmavathi.bank.in
 palamoor.bank.in,2026-12-13,yes,yes,2026-09-02,yes,THE PALAMOOR CO-OPERATIVE URBAN BANK LIMITED,ns01.palamoor.bank.in ns02.palamoor.bank.in
-palanicub.bank.in,2026-12-29,yes,no,,,,ns1.palanicub.bank.in ns2.palanicub.bank.in
+palanicub.bank.in,2026-12-29,yes,yes,2026-11-09,no,A 331 PALANI CO-OPERATIVE BANK LIMITED,ns1.palanicub.bank.in ns2.palanicub.bank.in
 palaurban.bank.in,2026-12-13,yes,yes,2026-02-23,yes,PALA URBAN CO OPERATIVE BANK LIMITED,dns1.palaurban.bank.in dns2.palaurban.bank.in
 palghaturban.bank.in,2026-12-13,yes,yes,2025-11-28,yes,THE PALGHAT CO OPERATIVE URBAN BANK LTD,ns01.palghaturban.bank.in ns02.palghaturban.bank.in
 paliurban.bank.in,2026-12-13,yes,yes,2025-11-24,no,PALI URBAN CO OPERATIVE BANK LTD,ns1.paliurban.bank.in ns2.paliurban.bank.in
@@ -1039,7 +1040,7 @@ pandharpur.bank.in,2026-12-13,yes,yes,2025-11-20,no,THE PANDHARPUR URBAN CO OP B
 pandharpurmerchants.bank.in,2026-12-13,yes,yes,2026-01-15,no,THE PANDHARPUR MERCHANTS CO OP BANK LTD PANDHARPUR,ns1.pandharpurmerchants.bank.in ns2.pandharpurmerchants.bank.in
 panipatdccb.bank.in,2026-12-13,yes,yes,2026-01-21,no,THE PANIPAT CENTRAL CO OPERATIVE BANK LIMITED,sns407bigrockcom.panipatdccb.bank.in sns408bigrockcom.panipatdccb.bank.in
 panvelurban.bank.in,2026-12-13,yes,yes,2026-01-20,no,PANVEL CO OPERTATIVE URBAN BANK LIMITED,ns1.panvelurban.bank.in ns2.panvelurban.bank.in
-papanasamcub.bank.in,2026-12-29,yes,no,,,,ns1.papanasamcub.bank.in ns2.papanasamcub.bank.in
+papanasamcub.bank.in,2026-12-29,yes,yes,2026-12-18,no,THE PAPANASAM CO-OPERATIVE URBAN BANK LIMITED,ns1.papanasamcub.bank.in ns2.papanasamcub.bank.in
 parbhanidccb.bank.in,2026-12-13,yes,yes,2026-02-13,no,THE PARBHANI DISTRICT CENTRAL CO OP BANK LTD,nsa300126.parbhanidccb.bank.in nsb300126.parbhanidccb.bank.in
 parshwanath.bank.in,2026-12-13,yes,yes,2026-04-22,no,PARSHWANATH COOP BANK LTD KOLHAPUR,ns1.parshwanath.bank.in ns2.parshwanath.bank.in
 parshwanatha.bank.in,2026-12-13,yes,yes,2026-03-27,yes,SRI PARSHWANATHA SAHAKARA BANK NIYAMITHA,ns01.parshwanatha.bank.in ns02.parshwanatha.bank.in
@@ -1049,7 +1050,7 @@ patannagarik.bank.in,2026-12-13,yes,yes,2025-12-30,no,PATAN NAGARIK SAHAKARI BAN
 patanurban.bank.in,2026-12-13,yes,yes,2026-08-13,no,THE PATAN URBAN CO OP BANK LTD PATAN,ns1.patanurban.bank.in ns2.patanurban.bank.in
 patialaccb.bank.in,2026-12-13,yes,yes,2026-04-20,no,THE PATIALA CENTRAL COOPERATIVE BANK LTD,ns1.patialaccb.bank.in ns2.patialaccb.bank.in
 patliputradccb.bank.in,2026-12-13,yes,yes,2025-11-13,no,THE PATLIPUTRA CENTRAL CO OPERATIVE BANK LTD,ns1.patliputradccb.bank.in ns2.patliputradccb.bank.in
-pattukkottaicub.bank.in,2026-12-29,yes,no,,,,ns1.pattukkottaicub.bank.in ns2.pattukkottaicub.bank.in
+pattukkottaicub.bank.in,2026-12-29,yes,yes,2026-12-10,no,PATTUKKOTTAI COOPERATIVE URBAN BANK LIMITED,ns1.pattukkottaicub.bank.in ns2.pattukkottaicub.bank.in
 pavanabank.bank.in,2026-12-13,yes,yes,2025-08-07,yes,PAVANA SAHAKARI BANK LIMITED,ns1.pavanabank.bank.in ns2.pavanabank.bank.in
 payangadiurban.bank.in,2026-12-13,yes,yes,2026-04-30,yes,THE PAYANGADI URBAN CO OPERATIVE BANK LTD,ns1.payangadiurban.bank.in ns2.payangadiurban.bank.in
 payout.bank.in,2026-12-14,no,no,,,,
@@ -1081,7 +1082,7 @@ pnbmail.bank.in,2026-12-13,yes,yes,2025-10-29,no,PUNJAB NATIONAL BANK,ns7.pnbmai
 pnbuat.bank.in,2026-12-13,yes,yes,2025-06-25,yes,PUNJAB NATIONAL BANK,ns5.pnbuat.bank.in ns6.pnbuat.bank.in
 pns.bank.in,2026-12-13,yes,yes,2026-08-19,no,THE PATDI NAGRIK SAHKARI BANK LTD,ns1.pns.bank.in ns2.pns.bank.in
 pochampally.bank.in,2026-12-13,yes,yes,2025-10-28,yes,THE POCHAMPALLY CO OPERATIVE URBAN BANK LTD,ns1.pochampally.bank.in ns2.pochampally.bank.in
-pollachicub.bank.in,2026-12-29,yes,no,,,,malathi.pollachicub.bank.in palaniswamy.pollachicub.bank.in
+pollachicub.bank.in,2026-12-29,yes,yes,2026-02-12,no,POLLACHI COOPERATIVE URBAN BANK,malathi.pollachicub.bank.in palaniswamy.pollachicub.bank.in
 ponaniurban.bank.in,2026-12-13,yes,yes,2026-03-03,no,THE PONANI CO OPERATIVE URBAN BANK LTD,ns1.ponaniurban.bank.in ns2.ponaniurban.bank.in
 ponnampettownbank.bank.in,2026-12-13,yes,yes,2026-06-16,no,PONNAMPET TOWN CO-OPERATIVE BANK LIMITED,ns1.ponnampettownbank.bank.in ns2.ponnampettownbank.bank.in
 poornawadi-uat.bank.in,2026-12-13,no,yes,2025-09-25,no,POORNAWADI NAGRIK SAHAKARI BANK LTD BEED,
@@ -1159,7 +1160,7 @@ repalle.bank.in,2026-12-13,yes,yes,2026-07-31,yes,THE REPALLE COOPERATIVE BANK L
 rewaridccb.bank.in,2026-12-13,yes,yes,2025-12-23,no,THE REWARI CENTRAL COOPERATIVE BANK LTD,davinanscloudflarecom.rewaridccb.bank.in joelnscloudflarecom.rewaridccb.bank.in
 rgb.bank.in,2026-12-13,yes,yes,2025-08-08,no,RAJASTHAN GRAMIN BANK,dns1.rgb.bank.in dns2.rgb.bank.in ns1.rgb.bank.in
 rgbuat.bank.in,2026-12-13,yes,yes,2025-08-06,no,RAJASTHAN GRAMIN BANK,ns1.rgbuat.bank.in ns2.rgbuat.bank.in
-rjpmcub.bank.in,2026-12-29,yes,no,,,,bsnl.rjpmcub.bank.in rjpmcub.rjpmcub.bank.in
+rjpmcub.bank.in,2026-12-29,yes,yes,2026-03-26,no,RAJAPALAYAM CO OPERATIVE URABN BANK  LIMITED,bsnl.rjpmcub.bank.in rjpmcub.rjpmcub.bank.in
 rnsb.bank.in,2026-12-13,yes,yes,2025-10-09,no,RAJKOT NAGARIK SAHAKARI BANK LIMITED,ns1.rnsb.bank.in ns2.rnsb.bank.in
 rnsbl.bank.in,2026-12-13,yes,yes,2025-12-10,no,RAJPIPLA NAGRIK SAHAKARI BANK LTD,ns-1007.rnsbl.bank.in ns-1403.rnsbl.bank.in ns-1660.rnsbl.bank.in ns-313.rnsbl.bank.in
 roar.bank.in,2026-12-13,yes,yes,2025-10-30,yes,UNITY SMALL FINANCE BANK,ns1.roar.bank.in ns2.roar.bank.in
@@ -1186,7 +1187,7 @@ saibaba.bank.in,2026-12-13,yes,yes,2025-11-17,no,SAIBABA NAGARI SAHAKARI BANK,ns
 saibabajanta.bank.in,2026-12-13,yes,yes,2026-06-16,no,SAI BABA JANTA SAHAKARI   BANK LTD,saibabajsbank-ns1.saibabajanta.bank.in saibabajsbank-ns2.saibabajanta.bank.in
 sainik.bank.in,2026-12-13,yes,yes,2025-10-30,no,COL RD NIKAM SAINIK SAHAKARI BANK LTD,ns1.sainik.bank.in ns2.sainik.bank.in
 salemdccb.bank.in,2026-12-13,yes,yes,2025-10-06,no,THE SALEM DISTRICT CENTRAL COOPERATIVE BANK LTD,ns1.salemdccb.bank.in ns2.salemdccb.bank.in ns3.salemdccb.bank.in ns4.salemdccb.bank.in
-salemucb.bank.in,2026-12-29,yes,no,,,,ns1.salemucb.bank.in ns2.salemucb.bank.in
+salemucb.bank.in,2026-12-29,yes,yes,2026-12-22,no,THE SALEM URBAN CO OPERATIVE BANK LIMITED,ns1.salemucb.bank.in ns2.salemucb.bank.in
 samarthbank.bank.in,2026-12-13,yes,yes,2025-11-14,no,SHREE SAMARTH SAHAKARI BANK LTD NASHIK,ns1.samarthbank.bank.in ns2.samarthbank.bank.in
 samarthbankjalna.bank.in,2026-12-13,yes,yes,2026-01-06,yes,SAMARTH SAHAKARI BANK LIMITED,ns1.samarthbankjalna.bank.in ns2.samarthbankjalna.bank.in
 samata.bank.in,2026-12-13,yes,yes,2025-11-27,no,SAMATA COOPERATIVE DEVELOPMENT BANK LTD,ns1.samata.bank.in ns2.samata.bank.in
@@ -1216,7 +1217,7 @@ sarvodaya.bank.in,2026-12-13,yes,yes,2025-09-24,no,SARVODAYA NAGARIK SAHAKARI BA
 sasnagarccb.bank.in,2026-12-13,yes,yes,2026-04-23,no,THE SAS NAGAR CENTRAL COOPERATIVE BANK LTD,ns1.sasnagarccb.bank.in ns2.sasnagarccb.bank.in
 satara.bank.in,2026-12-13,yes,yes,2026-04-07,no, SATARA SAHAKARI BANK LTD,ns1.satara.bank.in ns2.satara.bank.in
 sataradccb.bank.in,2026-12-13,yes,yes,2025-09-18,no,THE SATARA DISTRICT CENTRAL CO OPERATIVE BANK LTD SATARA,ns1.sataradccb.bank.in ns2.sataradccb.bank.in
-sathycub.bank.in,2026-12-29,yes,no,,,,ns1.sathycub.bank.in ns2.sathycub.bank.in
+sathycub.bank.in,2026-12-29,yes,yes,2026-12-09,no,"THE SATHYAMANGALAM CO-OPERATIVE URBAN BANK LTD., NO 1932",ns1.sathycub.bank.in ns2.sathycub.bank.in
 satyashodhak.bank.in,2026-12-13,yes,yes,2025-11-14,no,ADV SHAMRAOJI SHINDE SATYASHODHAK SAHAKARI BANK LTD,ns1.satyashodhak.bank.in ns2.satyashodhak.bank.in
 saurashtra.bank.in,2026-12-13,yes,yes,2025-08-26,yes,THE SAURASHTRA CO OPERATIVE BANK LTD,ns-1359.saurashtra.bank.in ns-19.saurashtra.bank.in ns-2004.saurashtra.bank.in ns-671.saurashtra.bank.in
 savarkundlanagrik.bank.in,2026-12-13,yes,yes,2026-06-05,no,SHREE SAVARKUNDLA NAGARIK SAHAKARI BANK LIMITED,ns-1060.savarkundlanagrik.bank.in ns-1743.savarkundlanagrik.bank.in ns-496.savarkundlanagrik.bank.in ns-742.savarkundlanagrik.bank.in
@@ -1338,6 +1339,7 @@ southindianbank.bank.in,2026-12-13,yes,yes,2025-08-08,no,THE SOUTH INDIAN BANK L
 spc.bank.in,2026-12-13,yes,yes,2025-12-08,no, THE SHAHADA PEOPLES CO OP BANK LTD,ns1.spc.bank.in ns2.spc.bank.in
 spcbl.bank.in,2026-12-13,yes,yes,2025-10-15,no,THE SURAT PEOPLES COOPERATIVE BANK LIMITED,ns1.spcbl.bank.in ns2.spcbl.bank.in
 sps.bank.in,2026-12-13,yes,yes,2025-12-16,no,SANDUR PATTANA SOUHARDA SAHAKARI BANK,ns1.sps.bank.in ns2.sps.bank.in
+sreebank.bank.in,2026-12-30,yes,no,,,,ns1.sreebank.bank.in ns2.sreebank.bank.in
 sreebhyravabank.bank.in,2026-12-13,yes,yes,2026-01-06,yes,SREE BHYRAVESHWARA SAHAKARA BANK NIYAMITHA,ns01.sreebhyravabank.bank.in ns02.sreebhyravabank.bank.in
 sreecharan.bank.in,2026-12-13,yes,yes,2025-10-09,no,SREE CHARAN,ns1.sreecharan.bank.in ns4.sreecharan.bank.in
 sreeharihareshwara.bank.in,2026-12-13,yes,yes,2026-12-03,no,SHRI HARIHARESHWARA URBAN CO-OPERATIVE BANK LIMITED,ns1.sreeharihareshwara.bank.in ns2.sreeharihareshwara.bank.in
@@ -1430,15 +1432,16 @@ theucbl.bank.in,2026-12-13,yes,yes,2025-11-24,no,THE UNITED COOPERATIVE BANK LTD
 thiruvalluvartcb.bank.in,2026-12-13,yes,yes,2026-07-30,no,S M 2 THIRUVALLUVAR TOWN CO-OP BANK LIMITED,ns1.thiruvalluvartcb.bank.in ns2.thiruvalluvartcb.bank.in
 thodupuzhaurbanbank.bank.in,2026-12-13,yes,yes,2026-01-09,no,THODPUZHA URBAN BANK LTD,ns1.thodupuzhaurbanbank.bank.in ns2.thodupuzhaurbanbank.bank.in
 thoothukudidccb.bank.in,2026-12-13,yes,yes,2025-10-15,no,THE THOOTHUKUDI DISTRICT CENTRAL COOPERATIVE BANK LTD,ns1.thoothukudidccb.bank.in ns2.thoothukudidccb.bank.in
-tindivanamcub.bank.in,2026-12-29,yes,no,,,,ns1.tindivanamcub.bank.in ns2.tindivanamcub.bank.in
+tindivanamcub.bank.in,2026-12-29,yes,yes,2026-12-18,no,THE TINDIVANAM COOP OPERA,ns1.tindivanamcub.bank.in ns2.tindivanamcub.bank.in
+tiruchendurcoopubl.bank.in,2026-12-30,yes,no,,,,ns1.tiruchendurcoopubl.bank.in ns2.tiruchendurcoopubl.bank.in
 tiruchengodecub.bank.in,2026-12-13,yes,yes,2026-06-08,no,THE TIRUCHENGODE CO-OP URBAN BANK,ns1.tiruchengodecub.bank.in ns2.tiruchengodecub.bank.in
 tirumala.bank.in,2026-12-13,yes,yes,2026-08-24,yes,TIRUMALA CO OPERATIVE URBAN BANK LIMITED,ns01.tirumala.bank.in ns02.tirumala.bank.in
-tirumangalamcub.bank.in,2026-12-29,yes,no,,,,ns1.tirumangalamcub.bank.in ns2.tirumangalamcub.bank.in
+tirumangalamcub.bank.in,2026-12-29,yes,yes,2026-10-30,no,TIRUMANGALAM CO OPERATIVE,ns1.tirumangalamcub.bank.in ns2.tirumangalamcub.bank.in
 tirunelveliccb.bank.in,2026-12-13,yes,yes,2025-09-29,no,TIRUNELVELI DISTRICT CENTRAL COOPERATIVE BANK LTD,dns.tirunelveliccb.bank.in dns1.tirunelveliccb.bank.in
 tirupati.bank.in,2026-12-13,yes,yes,2025-09-23,no,TIRUPATI URBAN COOPERATIVE BANK LTD,ns-1026.tirupati.bank.in ns-1573.tirupati.bank.in ns-34.tirupati.bank.in ns-560.tirupati.bank.in ns1.tirupati.bank.in ns2.tirupati.bank.in
 tirupaticoop.bank.in,2026-12-13,yes,yes,2026-06-30,no,THE TIRUPATI COOPERATIVE BANK LIMITED,ns01.tirupaticoop.bank.in ns02.tirupaticoop.bank.in
 tirupatturucb.bank.in,2026-12-13,yes,yes,2026-10-05,no,TIRUPATTUR URBAN CO-OP BANK LIMITED,ns1.tirupatturucb.bank.in ns2.tirupatturucb.bank.in
-tirupururban.bank.in,2026-12-29,yes,no,,,,ns1.tirupururban.bank.in ns2.tirupururban.bank.in
+tirupururban.bank.in,2026-12-29,yes,yes,2026-10-21,no,TIRUPUR CO OPERATIVE URBA BANK LTD,ns1.tirupururban.bank.in ns2.tirupururban.bank.in
 tirururban.bank.in,2026-12-13,yes,yes,2026-03-17,no,THE TIRUR URBAN COOPERATIVE BANK LTD,ns1.tirururban.bank.in ns2.tirururban.bank.in
 tiruvallurcub.bank.in,2026-12-13,yes,yes,2026-11-12,no,THE TIRUVALLUR CO-OPERATIVE URBAN BANK LIMITED,ns1.tiruvallurcub.bank.in ns2.tiruvallurcub.bank.in
 tjsb.bank.in,2026-12-13,yes,yes,2025-07-15,no,TJSB SAHAKARI BANK LTD,ns.tjsb.bank.in
@@ -1492,7 +1495,7 @@ uccb.bank.in,2026-12-13,yes,yes,2025-12-12,no,THE UDAIPUR CENTRAL COOPERATIVE BA
 uco.bank.in,2026-12-13,yes,yes,2025-08-29,no,UCO BANK,ns1.uco.bank.in ns62.uco.bank.in
 ucoonline.bank.in,2026-12-13,yes,yes,2025-08-29,yes,UCO BANK,ns60.ucoonline.bank.in
 ucouat.bank.in,2026-12-13,yes,yes,2025-08-29,yes,UCO BANK,ns1.ucouat.bank.in uco.ucouat.bank.in
-udumalpetcub.bank.in,2026-12-29,yes,no,,,,ns1.udumalpetcub.bank.in ns2.udumalpetcub.bank.in
+udumalpetcub.bank.in,2026-12-29,yes,yes,2026-10-14,no,THE UDUMALPET CO.OPERATIVE URBAN BANK LIMITED,ns1.udumalpetcub.bank.in ns2.udumalpetcub.bank.in
 udupitown.bank.in,2026-12-13,yes,yes,2026-04-06,no,THE UDUPI CO OPERATIVE TOWN BANK LIMITED,ns1.udupitown.bank.in ns2.udupitown.bank.in
 udyam.bank.in,2026-12-13,yes,yes,2026-02-17,no,UDYAM VIKAS SAHAKARI BANK LTD PUNE,ns1.udyam.bank.in ns2.udyam.bank.in ns3.udyam.bank.in ns4.udyam.bank.in
 ujjivan.bank.in,2026-12-13,yes,yes,2025-11-10,yes,UJJIVAN SMALL FINANCE BANK LIMITED,ns3.ujjivan.bank.in ns4.ujjivan.bank.in
@@ -1539,7 +1542,7 @@ vaikomucb.bank.in,2026-12-13,yes,yes,2026-01-19,no,THE VAIKOM URBAN CO OPERATIVE
 vaishalidccb.bank.in,2026-12-13,yes,yes,2026-10-01,no,THE VAISHALI DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED,ns1.vaishalidccb.bank.in ns2.vaishalidccb.bank.in
 vaishya.bank.in,2026-12-13,yes,yes,2025-12-03,no,VAISHYA NAGARI SAHAKARI BANK LTD PARBHANI,ns1.vaishya.bank.in ns2.vaishya.bank.in
 valmiki.bank.in,2026-12-13,yes,yes,2026-03-04,no,VALMIKI URBAN CO OP BANK LTD,ns1.valmiki.bank.in ns2.valmiki.bank.in
-vaniyambaditcb.bank.in,2026-12-29,yes,no,,,,ns1.vaniyambaditcb.bank.in ns2.vaniyambaditcb.bank.in
+vaniyambaditcb.bank.in,2026-12-29,yes,yes,2026-11-10,no,THE VANIYAMBADI TOWN COOP,ns1.vaniyambaditcb.bank.in ns2.vaniyambaditcb.bank.in
 varachha.bank.in,2026-12-13,yes,yes,2025-08-26,no,THE VARACHHA CO OPERATIVE BANK LTD SURAT,ns1.varachha.bank.in ns2.varachha.bank.in
 vardhaman.bank.in,2026-12-13,yes,yes,2026-03-25,yes,VARDHAMAN (MAHILA) CO-OP URBAN BANK LTD,ns01.vardhaman.bank.in ns02.vardhaman.bank.in
 vasavamba.bank.in,2026-12-13,yes,yes,2025-12-05,no,SRI VASAVAMBA CO OPERATIVE BANK LIMITED,ns1.vasavamba.bank.in ns2.vasavamba.bank.in
@@ -1553,7 +1556,7 @@ vdcuat.bank.in,2026-12-13,yes,yes,2025-09-02,no,THE VALSAD DISTRICT CENTRAL CO O
 vdns.bank.in,2026-12-13,yes,yes,2026-02-23,no,VIKRAMADITYA NAGARIK SAHAKARI BANK,ns-1113.vdns.bank.in ns-1772.vdns.bank.in ns-755.vdns.bank.in
 veershaiv.bank.in,2026-12-13,yes,yes,2025-12-10,no,SHRI VEERSHAIV CO OP BANK LTD,ns1.veershaiv.bank.in ns2.veershaiv.bank.in
 velloredccb.bank.in,2026-12-13,yes,yes,2025-09-29,no,THE VELLORE DISTRICT CENTRAL COOPERATIVE BANK LTD,ns1.velloredccb.bank.in ns2.velloredccb.bank.in
-velurcub.bank.in,2026-12-29,yes,no,,,,ns1.velurcub.bank.in ns2.velurcub.bank.in
+velurcub.bank.in,2026-12-29,yes,yes,2026-11-10,no,THE VELUR COOPERATIVE URBAN BANK LIMITED,ns1.velurcub.bank.in ns2.velurcub.bank.in
 vico.bank.in,2026-12-13,yes,yes,2026-03-26,no,VISHWAKARMA SAHAKARA BANK LTD,ns1.vico.bank.in ns2.vico.bank.in
 vidyabank.bank.in,2026-12-13,yes,yes,2025-10-27,no,VIDYA SAHAKARI BANK LTD,ns1.vidyabank.bank.in ns2.vidyabank.bank.in
 vidyanand.bank.in,2026-12-16,yes,yes,2026-09-21,no,VIDYANAND CO-OPERATIVE BANK LIMITED,ns1.vidyanand.bank.in ns2.vidyanand.bank.in
@@ -1579,7 +1582,7 @@ vnsbank.bank.in,2026-12-13,yes,yes,2026-09-16,no,THE VIJAPUR NAGARIK SAHAKARI BA
 vpc.bank.in,2026-12-13,yes,yes,2025-12-09,yes,THE VERAVAL PEOPLES CO OP BANK LTD,ns-120.vpc.bank.in ns-1473.vpc.bank.in ns-1944.vpc.bank.in ns-904.vpc.bank.in
 vpmccb.bank.in,2026-12-13,yes,yes,2025-10-06,no,THE VILLUPURAM DISTRICT CENTRAL COOPERATIVE BANK LTD,ns1.vpmccb.bank.in ns2.vpmccb.bank.in
 vrdccb.bank.in,2026-12-13,yes,yes,2025-11-20,no,THE VIRUDHUNAGAR DISTRICT CENTRAL COOPERATIVE BANK LTD,ns1.vrdccb.bank.in ns2.vrdccb.bank.in
-vriddhachalamcub.bank.in,2026-12-29,yes,no,,,,ns1.vriddhachalamcub.bank.in ns2.vriddhachalamcub.bank.in
+vriddhachalamcub.bank.in,2026-12-29,yes,yes,2026-10-30,no,VDK COOP URBAN BANK,ns1.vriddhachalamcub.bank.in ns2.vriddhachalamcub.bank.in
 vs.bank.in,2026-12-13,yes,yes,2026-03-27,no,VYAVSAYIK SAHAKRI BANK LTD,ns1.vs.bank.in ns2.vs.bank.in
 vsblm.bank.in,2026-12-13,yes,yes,2025-12-08,no,VAISHYA SAHAKARI BANK LTD MUMBAI,ns1.vsblm.bank.in ns2.vsblm.bank.in
 vsbmsolapur.bank.in,2026-12-13,yes,yes,2026-03-18,no,VYAPARI SAHAKARI BANK MARYADIT  SOLAPUR,ns1.vsbmsolapur.bank.in ns2.vsbmsolapur.bank.in

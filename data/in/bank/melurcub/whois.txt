@@ -1,0 +1,18 @@
+Domain Name: melurcub.bank.in
+Registry Domain ID: DO_cca83e627a29f0b9ed48ad144ed24ead-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-11-12T05:56:53.777Z
+Creation Date: 2026-10-06T10:29:35.552Z
+Registry Expiry Date: 2027-10-06T10:29:35.552Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: MELUR COOPERATIVE URBAN BANK LIMITED MELUR
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.melurcub.bank.in
+Name Server: ns2.melurcub.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf
