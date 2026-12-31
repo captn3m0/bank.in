@@ -806,6 +806,7 @@ liccobanktvm.bank.in
 lico.bank.in
 limbasi.bank.in
 limdiurban.bank.in
+lkcub.bank.in
 lkub.bank.in
 lns.bank.in
 lnsb.bank.in
@@ -1291,6 +1292,7 @@ sisco.bank.in
 sivagangaidccb.bank.in
 sjsb.bank.in
 skdccb.bank.in
+slcbpune.bank.in
 slice.bank.in
 smbank.bank.in
 smbc.bank.in
@@ -1321,6 +1323,7 @@ southindianbank.bank.in
 spc.bank.in
 spcbl.bank.in
 sps.bank.in
+srcb.bank.in
 sreebank.bank.in
 sreebhyravabank.bank.in
 sreecharan.bank.in

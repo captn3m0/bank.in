@@ -1,7 +1,7 @@
 Domain Name: punemerchants.bank.in
 Registry Domain ID: DO_fd8f4b1ab2a9a7a694e3b8defff3933e-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-14T05:48:51.404Z
+Updated Date: 2026-12-30T10:06:54.808Z
 Creation Date: 2026-01-21T11:53:52.113Z
 Registry Expiry Date: 2027-01-21T11:53:52.113Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)

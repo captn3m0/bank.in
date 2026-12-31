@@ -1,14 +1,14 @@
 Domain Name: sreebhyravabank.bank.in
 Registry Domain ID: DO_81c6dc378273889b01eacdbc03703a2c-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T09:33:05.776Z
+Updated Date: 2026-12-28T12:07:12.786Z
 Creation Date: 2026-01-06T08:26:04.891Z
-Registry Expiry Date: 2027-01-06T08:26:04.891Z
+Registry Expiry Date: 2028-01-06T08:26:04.891Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: SREE BHYRAVESHWARA SAHAKARA BANK NIYAMITHA
 Registrant State/Province: KARNATAKA
 Registrant Country: IN

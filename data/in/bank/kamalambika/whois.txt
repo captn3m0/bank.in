@@ -1,0 +1,19 @@
+Domain Name: kamalambika.bank.in
+Registry Domain ID: DO_1e1b0ad593a36ccf7a54e6c3c27542e9-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-30T12:35:43.374Z
+Creation Date: 2026-12-24T11:31:51.812Z
+Registry Expiry Date: 2027-12-24T11:31:51.812Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: SRI KAMALAMBIKA CO-OP URBAN BANK LTD
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns3.kamalambika.bank.in
+Name Server: ns4.kamalambika.bank.in
+Name Server: ns6.kamalambika.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

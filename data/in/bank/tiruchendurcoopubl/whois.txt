@@ -1,0 +1,18 @@
+Domain Name: tiruchendurcoopubl.bank.in
+Registry Domain ID: DO_26666ec8a5de67d2bfd47d5c8c2fa227-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-11-16T11:50:10.458Z
+Creation Date: 2026-11-11T11:49:36.180Z
+Registry Expiry Date: 2029-11-11T11:49:36.180Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: TIRUCHENDUR COOPERATIVE URBAN BANK LTD
+Registrant State/Province: Tamil Nadu
+Registrant Country: IN
+Name Server: ns1.tiruchendurcoopubl.bank.in
+Name Server: ns2.tiruchendurcoopubl.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

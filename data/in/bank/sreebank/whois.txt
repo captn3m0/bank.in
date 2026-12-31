@@ -1,0 +1,18 @@
+Domain Name: sreebank.bank.in
+Registry Domain ID: DO_aa7a25df3c9b305aa6ca1fc52da6036b-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-28T08:55:21.523Z
+Creation Date: 2026-07-06T10:05:49.516Z
+Registry Expiry Date: 2027-07-06T10:05:49.516Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: SREE CO-OPERATIVE URBAN BANK LIMITED
+Registrant State/Province: Andhra Pradesh
+Registrant Country: IN
+Name Server: ns1.sreebank.bank.in
+Name Server: ns2.sreebank.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

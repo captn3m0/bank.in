@@ -1,14 +1,14 @@
 Domain Name: dcbmzn.bank.in
 Registry Domain ID: DO_8edfd50d4246fbbd415a3c3e604d4a1b-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T11:21:32.902Z
+Updated Date: 2026-12-29T11:29:05.063Z
 Creation Date: 2025-12-29T11:28:21.376Z
-Registry Expiry Date: 2026-12-29T11:28:21.376Z
+Registry Expiry Date: 2027-12-29T11:28:21.376Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
 Registrant Organization: MUZAFFARNAGAR DISTRICT COOPERATIVE BANK LTD
 Registrant State/Province: UTTAR PRADESH
 Registrant Country: IN
