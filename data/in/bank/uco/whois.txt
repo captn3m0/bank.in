@@ -1,7 +1,7 @@
 Domain Name: uco.bank.in
 Registry Domain ID: DO_8962ef3910d68733246716febceabf78-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-26T10:55:37.150Z
+Updated Date: 2026-12-30T12:01:25.300Z
 Creation Date: 2025-08-29T10:14:35.580Z
 Registry Expiry Date: 2030-08-29T10:14:35.580Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
@@ -14,5 +14,5 @@ Registrant State/Province: WEST BENGAL
 Registrant Country: IN
 Name Server: ns1.uco.bank.in
 Name Server: ns62.uco.bank.in
-DNSSEC: unsigned
+DNSSEC: signedDelegation
 URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

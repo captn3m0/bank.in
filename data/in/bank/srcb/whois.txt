@@ -1,0 +1,18 @@
+Domain Name: srcb.bank.in
+Registry Domain ID: DO_f438fbffc4c0439ee3d7cb3f0d17dabd-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-29T07:15:03.142Z
+Creation Date: 2026-11-16T12:10:18.867Z
+Registry Expiry Date: 2027-11-16T12:10:18.867Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: SRI RAMA COOP BANK LTD
+Registrant State/Province: Karnataka
+Registrant Country: IN
+Name Server: ns1.srcb.bank.in
+Name Server: ns2.srcb.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

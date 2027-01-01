@@ -1,7 +1,7 @@
 Domain Name: vvsb.bank.in
 Registry Domain ID: DO_cc4ecb8829ba037ae40e0e502ed6f85f-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-26T06:34:34.350Z
+Updated Date: 2026-12-30T08:25:55.110Z
 Creation Date: 2025-10-06T08:20:15.020Z
 Registry Expiry Date: 2027-10-06T08:20:15.020Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
@@ -14,5 +14,5 @@ Registrant State/Province: MAHARASHTRA
 Registrant Country: IN
 Name Server: ns1.vvsb.bank.in
 Name Server: ns2.vvsb.bank.in
-DNSSEC: signedDelegation
+DNSSEC: unsigned
 URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf

@@ -1,0 +1,18 @@
+Domain Name: slcbpune.bank.in
+Registry Domain ID: DO_7f20312848beef8f776d34f35f358c25-NIXI
+Registrar URL: https://registry.in
+Updated Date: 2026-12-28T11:36:51.035Z
+Creation Date: 2026-12-15T13:42:25.829Z
+Registry Expiry Date: 2027-12-15T13:42:25.829Z
+Registrar: Institute for Development and Research in Banking Technology (IDRBT)
+Registrar IANA ID: 810064
+Registrar Abuse Contact Email: registrar@idrbt.ac.in
+Registrar Abuse Contact Phone: +1.5551234567
+Domain Status: ok https://icann.org/epp#ok
+Registrant Organization: SHREE LAXMI CO-OPERATIVE BANK LIMITED
+Registrant State/Province: Maharashtra
+Registrant Country: IN
+Name Server: ns1.slcbpune.bank.in
+Name Server: ns2.slcbpune.bank.in
+DNSSEC: unsigned
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf
