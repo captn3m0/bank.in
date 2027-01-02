@@ -1,14 +1,14 @@
 Domain Name: snsbl.bank.in
 Registry Domain ID: DO_0a5a76b49f4203be5f674b028fd89050-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-17T11:09:10.684Z
+Updated Date: 2027-01-01T11:10:05.195Z
 Creation Date: 2025-11-17T11:08:54.805Z
 Registry Expiry Date: 2027-11-17T11:08:54.805Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization:  SHIHORI NAGARIK SAHAKARI BANK LIMITED
 Registrant State/Province: GUJARAT
 Registrant Country: IN

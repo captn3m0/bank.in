@@ -1,14 +1,14 @@
 Domain Name: jskbkhandwa.bank.in
 Registry Domain ID: DO_1e36c52a39827484deb7309ee4439761-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-12T07:44:10.208Z
+Updated Date: 2026-12-27T07:45:05.292Z
 Creation Date: 2025-11-12T07:43:11.279Z
 Registry Expiry Date: 2027-11-12T07:43:11.279Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: JILA SAHAKARI KENDRIYA BANK MARYADIT KHANDWA
 Registrant State/Province: MADHYA PRADESH
 Registrant Country: IN

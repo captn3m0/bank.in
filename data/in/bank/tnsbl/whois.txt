@@ -1,14 +1,14 @@
 Domain Name: tnsbl.bank.in
 Registry Domain ID: DO_ded9cb97d6bf15b267fd79b6301836ed-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-11-11T08:44:10.405Z
+Updated Date: 2026-12-26T08:45:05.156Z
 Creation Date: 2025-11-11T08:43:41.166Z
 Registry Expiry Date: 2027-11-11T08:43:41.166Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
+Domain Status: ok https://icann.org/epp#ok
 Registrant Organization: SHREE TALAJA NAGRIK SAHAKARI BANK LTD
 Registrant State/Province: GUJARAT
 Registrant Country: IN

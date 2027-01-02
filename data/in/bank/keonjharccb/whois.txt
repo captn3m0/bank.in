@@ -1,7 +1,7 @@
 Domain Name: keonjharccb.bank.in
 Registry Domain ID: DO_0314c6df3f1372c5aba84d17e64f2ff8-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-15T07:17:24.754Z
+Updated Date: 2026-12-29T04:26:34.210Z
 Creation Date: 2026-04-07T12:18:38.670Z
 Registry Expiry Date: 2029-04-07T12:18:38.670Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)

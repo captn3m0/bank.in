@@ -1,14 +1,14 @@
 Domain Name: gccb.bank.in
 Registry Domain ID: DO_586f8e77b2b3434b65c0ffec0d0413bf-NIXI
 Registrar URL: https://registry.in
-Updated Date: 2026-07-13T10:15:07.365Z
+Updated Date: 2026-12-30T12:09:19.722Z
 Creation Date: 2026-01-02T04:26:13.091Z
-Registry Expiry Date: 2027-01-02T04:26:13.091Z
+Registry Expiry Date: 2028-01-02T04:26:13.091Z
 Registrar: Institute for Development and Research in Banking Technology (IDRBT)
 Registrar IANA ID: 810064
 Registrar Abuse Contact Email: registrar@idrbt.ac.in
 Registrar Abuse Contact Phone: +1.5551234567
-Domain Status: ok https://icann.org/epp#ok
+Domain Status: renewPeriod https://icann.org/epp#renewPeriod
 Registrant Organization: THE GODHRA CITY CO OPERATIVE BANK LTD
 Registrant State/Province: GUJARAT
 Registrant Country: IN

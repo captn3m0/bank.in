@@ -146,6 +146,7 @@ acrretrac.pnb.bank.in
 acrretrac.pnbuat.bank.in
 acs.bankofindia.bank.in
 acs.jkb.bank.in
+acs.unionbankofindia.bank.in
 acs3ds.cub.bank.in
 acs3ds.tmbdigital.bank.in
 acs3ds1.cub.bank.in
@@ -913,6 +914,7 @@ arihantucb.bank.in
 armsapi.indusind.bank.in
 armsapiuat.indusind.bank.in
 armsuat.indusind.bank.in
+arrive.axis.bank.in
 arunachalapexbank.bank.in
 arvindsahakari.bank.in
 aryapuram.bank.in
@@ -1886,6 +1888,7 @@ careers.ktk.bank.in
 careers.ktkuat.bank.in
 careers.tmb.bank.in
 careeruat.icici.bank.in
+casa.unionbankofindia.bank.in
 casabranch.unionbankofindia.bank.in
 casemanagement-ops-plaza.etoll-prod.idfcfirst.bank.in
 cashplusprod.icici.bank.in
@@ -2231,6 +2234,7 @@ charge.dev2.ecomm.deutsche.bank.in
 charge.ecomm.deutsche.bank.in
 charteredsahakari.bank.in
 chat-ryabotuat.bankofindia.bank.in
+chat.au.bank.in
 chat.rbl.bank.in
 chatbot-admin.indusind.bank.in
 chatbot-api.indusind.bank.in
@@ -2593,7 +2597,10 @@ connectperfect.indianbank.bank.in
 connectperfect.indianbankuat.bank.in
 connectperfect.karnatakagb.bank.in
 connectperfectuat.karnatakagb.bank.in
+consent-collector.unionbankofindia.bank.in
+consent-gateway.unionbankofindia.bank.in
 consent-sandbox.yesuat.bank.in
+consent-sdk.unionbankofindia.bank.in
 consent.csb.bank.in
 consent.iob.bank.in
 consent.paytm.bank.in
@@ -2604,6 +2611,9 @@ consentdataprd.axis.bank.in
 consentdatauat.axis.bank.in
 consenthub.canarabank.bank.in
 consentsettings.hdfc.bank.in
+consentuat-collector.unionbankofindia.bank.in
+consentuat-gateway.unionbankofindia.bank.in
+consentuat-sdk.unionbankofindia.bank.in
 console.yes.bank.in
 console.yesuat.bank.in
 consolecms.yonobusiness.sbi.bank.in
@@ -3961,6 +3971,7 @@ dms.hdfc.bank.in
 dms.jijaubank.bank.in
 dms.kvb.bank.in
 dms.kvbuat.bank.in
+dms2.ktk.bank.in
 dmsops.kvb.bank.in
 dmsops.kvbuat.bank.in
 dnc.appaccess.hdfc.bank.in
@@ -3989,6 +4000,7 @@ doku.stg.ecomm.deutsche.bank.in
 doorstepbanking.icici.bank.in
 dormant.rcms.bank.in
 downtime.hdfc.bank.in
+dp.ktk.bank.in
 dpapi.equitas.bank.in
 dpapiuat.equitasuat.bank.in
 dpconsent.sbi.bank.in
@@ -4171,6 +4183,7 @@ edp-be.ideal-uat.dbs.bank.in
 edp-be.ideal.dbs.bank.in
 edrsoc.bankofindia.bank.in
 education-loans.idfcfirst.bank.in
+educationloan.unionbankofindia.bank.in
 edvportal.dcb.bank.in
 edvweb.dcbuat.bank.in
 eenadu.bank.in
@@ -4235,6 +4248,7 @@ ekycinweb.dcb.bank.in
 ekycinweb.dcbuat.bank.in
 ekycprodmig.kotak.bank.in
 ekycuat-npci.southindianbank.bank.in
+ekycuat.federal.bank.in
 ekycuat.indusind.bank.in
 ekycuat.karnatakagb.bank.in
 ekycuat.southindianbank.bank.in
@@ -4541,6 +4555,7 @@ equitas.bank.in
 equitasuat.bank.in
 erecb.bank.in
 erekyc.shahu.bank.in
+eremit.unionbankofindia.bank.in
 erodedccb.bank.in
 erupee-uat3.idfcfirst.bank.in
 erupee.canarabank.bank.in
@@ -5213,6 +5228,7 @@ gems.icici.bank.in
 gemsahay.pnb.bank.in
 gemsahay.pnbuat.bank.in
 genai.dccbgopalganj.bank.in
+genai.dccbkatihar.bank.in
 genai.dccbpurnea.bank.in
 genai.dccbrohika.bank.in
 genai.dccbsiwan.bank.in
@@ -5886,6 +5902,8 @@ icc.centralbank.bank.in
 icc.suryoday.bank.in
 iccint.suryoday.bank.in
 iccuat.axis.bank.in
+iccwprod.centralbank.bank.in
+iccwuat.centralbank.bank.in
 iccwuat.icici.bank.in
 icegate.kvb.bank.in
 icegate.kvbuat.bank.in
@@ -6161,6 +6179,7 @@ indusforex.indusind.bank.in
 indusforexuat.indusind.bank.in
 indusfxuat.indusind.bank.in
 indusind.bank.in
+indusindbankspeedremit.indusind.bank.in
 indusinsure.indusind.bank.in
 indusinsureuat.indusind.bank.in
 induslas.indusind.bank.in
@@ -6680,6 +6699,7 @@ kccbdharwad.bank.in
 kccbhp.bank.in
 kccbservices.kalupur.bank.in
 kccdigireview.pnb.bank.in
+kccnew.unionbankofindia.bank.in
 kccrenewal.pnb.bank.in
 kcdccb.bank.in
 kcp.stg.ecomm.deutsche.bank.in
@@ -7143,6 +7163,7 @@ m2g.suryoday.bank.in
 m2g.suryodayuat.bank.in
 m2i-preprod.icici.bank.in
 m2inet.icici.bank.in
+m2inrisruat.icici.bank.in
 m2istagingweb.icici.bank.in
 m2p.tmbdigital.bank.in
 m3.email.kotakalert.bank.in
@@ -7433,6 +7454,7 @@ mail.mettupalayamcub.bank.in
 mail.miecb.bank.in
 mail.mizoapex.bank.in
 mail.mjpk.bank.in
+mail.modelbank.bank.in
 mail.moradabaddcb.bank.in
 mail.mpgb.bank.in
 mail.mpsc.bank.in
@@ -7910,6 +7932,7 @@ mf.kvb.bank.in
 mf.kvbuat.bank.in
 mf.unity.bank.in
 mfa.axis.bank.in
+mfaauth.dccbkatihar.bank.in
 mfaauth.patliputradccb.bank.in
 mfaauth.vaishalidccb.bank.in
 mfadmin.canarabank.bank.in
@@ -7918,6 +7941,7 @@ mfadmin.cherry.kotakuat.bank.in
 mfadmin.dcbuat.bank.in
 mfapi.unity.bank.in
 mfapns.pnb.bank.in
+mfaportal.dccbkatihar.bank.in
 mfaportal.patliputradccb.bank.in
 mfaportal.vaishalidccb.bank.in
 mfiapi.au.bank.in
@@ -8152,6 +8176,7 @@ msme.suryoday.bank.in
 msme.unionbankofindia.bank.in
 msmedigi.canarabank.bank.in
 msmedigiloans.sbi.bank.in
+msmeloan.unionbankofindia.bank.in
 msmelow.unionbankofindia.bank.in
 msmesuite.bankofmaharashtra.bank.in
 msr.centralbank.bank.in
@@ -8337,6 +8362,7 @@ nbpguat.axis.bank.in
 nbuat.kotakuat.bank.in
 nccbank.bank.in
 ncpiservices.pgb.bank.in
+ncrp.dccbkatihar.bank.in
 ncrp.dccbsiwan.bank.in
 ncrp.gooty.bank.in
 ncrp.gsmahanagar.bank.in
@@ -9186,6 +9212,7 @@ outsys1.rbl.bank.in
 outwardremitmto.yes.bank.in
 outwardremitmto.yesuat.bank.in
 ovcp.idbi.bank.in
+overseaseducationloan.unionbankofindia.bank.in
 owa.hdfc.bank.in
 owa.icici.bank.in
 owa.kvb.bank.in
@@ -9585,6 +9612,7 @@ ppims.bankofmaharashtra.bank.in
 pprd-igateway.icici.bank.in
 pps.acab.bank.in
 pps.anscb.bank.in
+pps.faridkotccb.bank.in
 pps.janakalyan.bank.in
 pps.jkscb.bank.in
 pps.ludhianaccb.bank.in
@@ -9875,6 +9903,7 @@ quiz.pgb.bank.in
 qwww.americanexpress.bank.in
 r-yabot-api.ktk.bank.in
 r-yabot-api.ktkuat.bank.in
+r-yabot-reports.ktk.bank.in
 r-yabot-reports.ktkuat.bank.in
 r-yabot.ktk.bank.in
 r-yabot.ktkuat.bank.in
@@ -15190,6 +15219,7 @@ www.hrms.sbiuat.bank.in
 www.hrms.tripuragramin.bank.in
 www.hrms.wbgb.bank.in
 www.hrms1.centralbank.bank.in
+www.hrmsdev1.canarabank.bank.in
 www.hrmslogin.sbi.bank.in
 www.hrmsmobile.bankofindia.bank.in
 www.hrmsportal.hdfc.bank.in
@@ -15197,6 +15227,7 @@ www.hrmspreprod-mservices.sbiuat.bank.in
 www.hrmspreprod-next.sbiuat.bank.in
 www.hrmspreprod.sbiuat.bank.in
 www.hrmstest.indianbankuat.bank.in
+www.hrmsuat.canarabank.bank.in
 www.hsbc.bank.in
 www.hsm.airtelpayments.bank.in
 www.htmlfl.hdfc.bank.in
@@ -15276,6 +15307,8 @@ www.ibullion.icici.bank.in
 www.ibus.idbi.bank.in
 www.icace.icici.bank.in
 www.icartvendor.hdfc.bank.in
+www.iccwprod.centralbank.bank.in
+www.iccwuat.centralbank.bank.in
 www.icegatepayments.cub.bank.in
 www.icici.bank.in
 www.iciciwebchat.icici.bank.in
@@ -15423,6 +15456,7 @@ www.induseasywheels.indusind.bank.in
 www.indusfastremit.indusind.bank.in
 www.indusforex.indusind.bank.in
 www.indusind.bank.in
+www.indusindbankspeedremit.indusind.bank.in
 www.indusmeeting.indusind.bank.in
 www.indusms.indusind.bank.in
 www.indusone.indusind.bank.in
@@ -15828,6 +15862,7 @@ www.m.enet.hdfc.bank.in
 www.m.enet.uat.hdfcuat.bank.in
 www.m2i-preprod.icici.bank.in
 www.m2inet.icici.bank.in
+www.m2inrisruat.icici.bank.in
 www.m2istagingweb.icici.bank.in
 www.m2p.tmbdigital.bank.in
 www.macobank.bank.in
@@ -16348,6 +16383,7 @@ www.ns2.indusind.bank.in
 www.ns2.sibuat.bank.in
 www.ns3.axis.bank.in
 www.ns3.axisuat.bank.in
+www.ns3.hdfcuat.bank.in
 www.ns3.tjsbuat.bank.in
 www.ns4.axis.bank.in
 www.ns4.axisuat.bank.in
@@ -17434,6 +17470,7 @@ www.turnvkyc.mpgb.bank.in
 www.tvcbltd.bank.in
 www.tvmalaidccb.bank.in
 www.twzuat.indusind.bank.in
+www.u003epayout.bank.in
 www.uaapibkg.bankofindia.bank.in
 www.uam.hdfc.bank.in
 www.uat-api-cal360.hdfcuat.bank.in
@@ -17664,6 +17701,7 @@ www.vishwas.bank.in
 www.visitor.centralbank.bank.in
 www.vitamerchants.bank.in
 www.vizianagaramdccb.bank.in
+www.vjsbl.bank.in
 www.vkyc.bandhan.bank.in
 www.vkyc.burdwanccb.bank.in
 www.vkyc.centralbank.bank.in
